@@ -1,0 +1,2669 @@
+/* Kobalt UI strings. Edit values; keep keys and Arguments comments unchanged. */
+"reader.book_beautifier" = "Normalisation du livre";
+
+/* acknowledgments */
+"common.save" = "Enregistrer";
+"bookmarks.pin" = "Épingler le signet";
+"bookmarks.modify" = "Modifier le signet épinglé";
+"bookmarks.pin_title" = "Épingler le signet";
+"bookmarks.modify_title" = "Modifier le signet épinglé";
+"bookmarks.unpin" = "Détacher le signet";
+"bookmarks.actions" = "Actions du signet";
+"bookmarks.remove_this" = "Retirer ce signet";
+"bookmarks.edit_pin" = "Modifier le signet épinglé";
+"bookmarks.pin_name" = "Nom du signet";
+"bookmarks.custom_missing" = "Icône manquante : %1";
+"bookmarks.custom_help_action" = "Aide";
+"bookmarks.custom_help_title" = "Icônes de signet personnalisées";
+"bookmarks.custom_help_kobo" = "Copiez vos fichiers SVG dans .adds/kobalt/userdata/custom-pins/ par USB.";
+"bookmarks.custom_help_android" = "Dans la bibliothèque, ouvrez Plus > Dossiers de ressources et choisissez votre dossier d'icônes.";
+"bookmarks.custom_help_desktop" = "Copiez vos fichiers SVG dans :\n%1";
+"bookmarks.custom_help_reload" = "Fermez puis rouvrez votre livre pour les charger. Vos icônes apparaissent en premier.";
+"bookmarks.custom_help_limits" = "Vous pouvez ajouter jusqu'à 120 icônes. Selon leur format, certaines peuvent ne pas se charger correctement.";
+"bookmarks.custom_errors_title" = "Icônes non chargées";
+"bookmarks.custom_errors_count" = "Fichiers impossibles à charger : %1";
+"bookmarks.custom_errors_more" = "et %1 de plus";
+"bookmarks.custom_errors_limit" = "Certains fichiers n'ont pas été vérifiés. Kobalt charge jusqu'à 120 icônes et analyse jusqu'à 256 éléments dans le dossier.";
+"bookmarks.pin_limit" = "Vous pouvez épingler jusqu'à huit signets dans ce livre. Détachez ou supprimez un signet épinglé pour en ajouter un autre.";
+"bookmarks.icon_map" = "Carte";
+"bookmarks.icon_star" = "Étoile";
+"bookmarks.icon_bookmark" = "Signet";
+"bookmarks.icon_compass" = "Boussole";
+"bookmarks.icon_dictionary" = "Dictionnaire";
+"bookmarks.icon_chapters" = "Chapitres";
+"bookmarks.icon_home" = "Accueil";
+"bookmarks.icon_link" = "Lien";
+"bookmarks.icon_flag" = "Drapeau";
+"bookmarks.icon_heart" = "Cœur";
+"bookmarks.icon_note" = "Note";
+"bookmarks.icon_lightbulb" = "Ampoule";
+"bookmarks.icon_globe" = "Globe";
+"bookmarks.icon_mountains" = "Montagnes";
+"bookmarks.icon_tree" = "Arbre";
+"bookmarks.icon_sun" = "Soleil";
+"bookmarks.icon_moon" = "Lune";
+"bookmarks.icon_clock" = "Horloge";
+"bookmarks.icon_calendar" = "Calendrier";
+"bookmarks.icon_person" = "Personne";
+"bookmarks.icon_people" = "Personnes";
+"bookmarks.icon_crown" = "Couronne";
+"bookmarks.icon_key" = "Clé";
+"bookmarks.icon_sword" = "Épée";
+"bookmarks.icon_pencil" = "Crayon";
+"bookmarks.icon_quotes" = "Citations";
+"bookmarks.icon_question" = "Question";
+"bookmarks.icon_check" = "Coche";
+"bookmarks.icon_warning" = "Alerte";
+"bookmarks.icon_chat" = "Discussion";
+"bookmarks.icon_scroll" = "Parchemin";
+"bookmarks.icon_image" = "Image";
+"bookmarks.icon_search" = "Recherche";
+"bookmarks.icon_eye" = "Œil";
+"bookmarks.icon_lock" = "Cadenas";
+"bookmarks.icon_books" = "Livres";
+"bookmarks.icon_castle" = "Château";
+"bookmarks.icon_anchor" = "Ancre";
+"bookmarks.icon_paw" = "Patte";
+"bookmarks.icon_flower" = "Fleur";
+"bookmarks.icon_coffee" = "Café";
+"bookmarks.icon_music" = "Musique";
+"bookmarks.icon_rocket" = "Fusée";
+"bookmarks.icon_planet" = "Planète";
+"bookmarks.icon_lightning" = "Éclair";
+"bookmarks.icon_flame" = "Flamme";
+"bookmarks.icon_skull" = "Crâne";
+"bookmarks.icon_diamond" = "Diamant";
+"acknowledgments.acknowledgments" = "Remerciements";
+"acknowledgments.kobalt_is_distributed_under_the_gnu_agpl_v3_without_any_warranty" = "Kobalt est distribué sous licence GNU AGPL v3, sans aucune garantie.";
+"acknowledgments.group_author" = "Également par l'auteur";
+"acknowledgments.group_engine" = "Moteur";
+"acknowledgments.group_fonts" = "Polices";
+"acknowledgments.group_icons" = "Icônes";
+"acknowledgments.group_kobalt" = "Kobalt";
+"acknowledgments.group_nickel" = "Nickel";
+"acknowledgments.license_text_is_unavailable" = "Le texte de la licence n'est pas disponible.";
+"acknowledgments.thanks_to_the_open_source_projects_that_make_this_reader_possible" = "Merci aux projets open source qui rendent cette liseuse possible. Sélectionnez un projet pour lire ses mentions et licences.";
+
+/* kosync */
+"kosync.title" = "Synchronisation";
+"kosync.welcome" = "Synchronisez votre lecture";
+"kosync.description" = "Reprenez votre lecture sur un autre appareil. Connectez-vous à votre compte de synchro.";
+"kosync.configuration" = "Configuration";
+"kosync.account_device" = "Compte et appareil";
+"kosync.account" = "Compte";
+"kosync.options" = "Appareil et options";
+"kosync.advanced" = "Avancé";
+"kosync.back" = "Synchro";
+"kosync.undo_edit" = "Annuler les modifs";
+"kosync.connected" = "Vous êtes connecté";
+"kosync.change" = "Modifier";
+"kosync.progress" = "Progression de lecture";
+"kosync.included" = "Toujours incluse";
+"kosync.start" = "Activer la synchro";
+"kosync.finish" = "Finaliser";
+"kosync.later" = "Plus tard";
+"kosync.unfinished" = "Finaliser la configuration";
+/* Arguments: %1 is the username and %2 is the sync server. */
+"kosync.paused" = "Connecté en tant que %1 sur %2. Rien ne sera synchronisé avant confirmation.";
+"kosync.first_auto" = "La première synchro démarrera à la confirmation. Vous pourrez modifier la fréquence plus tard.";
+"kosync.first_manual" = "Kobalt ne synchronisera que lorsque vous toucherez Synchroniser.";
+"kosync.success" = "Dernière synchro réussie";
+"kosync.ready" = "Prêt à synchroniser";
+"kosync.no_sync_yet" = "Pas encore synchronisé.";
+"kosync.first_sync" = "Touchez Synchroniser pour lancer la première synchro.";
+"kosync.attention" = "Synchro à vérifier";
+"kosync.running" = "Synchronisation…";
+"kosync.choose" = "Choisir une position";
+"kosync.compare_again" = "Touchez Synchroniser pour comparer les positions.";
+"kosync.automatic_short" = "Automatique";
+"kosync.manual_summary" = "Manuelle · Demander avant de déplacer";
+"kosync.smart_summary" = "Manuelle intelligente · Garder la position la plus avancée";
+"kosync.no_times" = "Aucun moment de synchro sélectionné";
+"kosync.open_short" = "Ouverture";
+"kosync.close_short" = "Fermeture";
+"kosync.sleep_short" = "Veille / réveil";
+"kosync.read_short" = "Lecture";
+"kosync.page_short" = "Chaque page";
+/* Arguments: %1 is the number of minutes. */
+"kosync.minutes_short" = "%1 min";
+/* Arguments: %1 is a sync moment. */
+"kosync.off_short" = "%1 désactivé(s)";
+"crosspoint.unsupported" = "Disponible uniquement avec un serveur CrossPoint Sync.";
+"kosync.not_set" = "Toucher pour saisir";
+"kosync.server" = "URL du serveur";
+"kosync.server_type" = "Type de serveur";
+"kosync.auto_detect" = "Détection auto";
+"kosync.auto_description" = "Vérifie quelles fonctions de synchro votre serveur prend en charge.";
+"kosync.crosspoint_description" = "Utiliser CrossPoint Sync même si Kobalt ne le détecte pas.";
+"kosync.standard" = "KOSync standard";
+"kosync.standard_description" = "Synchronise uniquement la progression. Désactive la synchro des annotations.";
+"kosync.system_koreader" = "KOReader Sync officiel";
+"kosync.system_cwa" = "Calibre-Web Automated (détection auto)";
+"kosync.system_cwng" = "Calibre-Web NextGen (détection auto)";
+"kosync.system_grimmory" = "Grimmory (détection auto)";
+"kosync.system_bookorbit" = "BookOrbit (détection auto)";
+"kosync.system_compatible" = "Compatible KOSync";
+"kosync.basic_https_required" = "Ce serveur de synchronisation exige une URL HTTPS pour se connecter.";
+"kosync.basic_invalid_credentials" = "Ces identifiants ne peuvent pas être utilisés avec ce serveur.";
+"kosync.username" = "Nom d'utilisateur";
+"kosync.password" = "Mot de passe";
+"kosync.login" = "Connexion";
+"kosync.logout" = "Déconnexion";
+"kosync.logout_title" = "Se déconnecter de KOSync ?";
+"kosync.logout_description" = "Kobalt cessera de synchroniser cet appareil, sans supprimer votre progression locale.";
+"kosync.mode" = "Mode de synchro";
+"kosync.automatic" = "Sync. automatique";
+"kosync.automatic_description" = "Choisissez quand Kobalt synchronise et s'il avance automatiquement.";
+"kosync.manual" = "Entièrement manuelle";
+"kosync.manual_description" = "Touchez pour synchroniser. Kobalt demande avant d'avancer ou de reculer.";
+"kosync.manual_smart_sync" = "Manuelle intelligente";
+"kosync.manual_smart_sync_description" = "Touchez pour garder la position la plus avancée, comme CrossPoint.";
+/* Arguments: %1 is the automatic sync schedule summary. */
+"kosync.automatic_caption_wait" = "%1 · Si le Wi-Fi est actif";
+/* Arguments: %1 is the automatic sync schedule summary. */
+"kosync.automatic_caption_wake" = "%1 · Active le Wi-Fi";
+"kosync.automatic_caption_never" = "Pas pendant la lecture";
+"kosync.when_heading" = "Réglages de synchro auto";
+"kosync.when_open" = "À l'ouverture d'un livre";
+"kosync.when_open_description" = "Récupère votre dernière progression depuis vos autres appareils.";
+"kosync.when_reading" = "Pendant la lecture";
+"kosync.when_reading_description" = "Synchronise votre progression périodiquement.";
+"kosync.when_sleep_wake" = "À la mise en veille ou au réveil";
+"kosync.when_sleep_wake_description" = "Synchronise avant la veille si vous êtes connecté, et récupère votre progression au réveil.";
+"kosync.when_close" = "À la fermeture du livre";
+"kosync.when_close_description" = "Synchronise votre progression si vous êtes connecté.";
+"kosync.auto_apply_forward" = "Avancer automatiquement";
+"kosync.auto_apply_forward_description" = "En synchro auto, Kobalt demande toujours avant de vous faire reculer.";
+"kosync.interval_description" = "Choisissez la fréquence de synchronisation pendant la lecture. Une fréquence élevée consomme plus de batterie.";
+"kosync.interval_0" = "À chaque page";
+"kosync.interval_1" = "Chaque minute";
+"kosync.interval_5" = "Toutes les 5 min";
+"kosync.interval_15" = "Toutes les 15 min";
+"kosync.interval_30" = "Toutes les 30 min";
+"kosync.interval_60" = "Toutes les heures";
+"kosync.interval_never" = "Jamais";
+"kosync.wifi_heading" = "Pendant la lecture, Wi-Fi désactivé";
+"kosync.wifi_wait" = "Attendre";
+"kosync.wifi_wait_picture" = "Garder la progression ici\njusqu'au Wi-Fi";
+"kosync.wifi_wait_outcome" = "Meilleure autonomie";
+"kosync.wifi_wake" = "Activer le Wi-Fi";
+"kosync.wifi_wake_picture" = "Activer le Wi-Fi le temps de synchroniser.";
+"kosync.wifi_wake_outcome" = "Autres appareils à jour";
+"kosync.sync_now" = "Synchroniser";
+/* Arguments: %1 = server, %2 = username */
+/* Arguments: %1 = server, %2 = username */
+/* Arguments: %1 = sent, %2 = received, %3 = skipped */
+"kosync.manual_prompt" = "Voulez-vous synchroniser votre progression avec KOSync ?";
+"kosync.manual_prompt_description" = "Synchronise uniquement lorsque vous touchez ce bouton. La sync. automatique étant désactivée, Kobalt ne synchronisera ni à l'ouverture, ni à la fermeture, ni en veille. Les prochains appuis synchroniseront immédiatement.";
+"kosync.show_password" = "Afficher";
+"kosync.hide_password" = "Masquer";
+"kosync.show_password_accessible" = "Afficher le mot de passe";
+"kosync.hide_password_accessible" = "Masquer le mot de passe";
+"kosync.signed_in" = "Connecté.";
+"kosync.account_changed" = "Connectez-vous pour appliquer le changement de serveur ou d'identifiant.";
+"kosync.signed_out" = "Non connecté.";
+"kosync.signing_in" = "Connexion…";
+"kosync.opening" = "Synchronisation…";
+"kosync.completed" = "Synchronisation terminée";
+"kosync.cancel_sync" = "Annuler la sync.";
+"kosync.opening_description" = "Kobalt synchronise votre progression. Veuillez patienter…";
+"kosync.skipped" = "Synchronisation ignorée. Votre position est enregistrée localement.";
+"kosync.saved_locally" = "Synchronisation impossible. Votre position est enregistrée localement.";
+"kosync.syncing" = "Synchronisation en cours…";
+"crosspoint.system" = "CrossPoint Sync";
+"crosspoint.fallback_title" = "Basculé en KOSync standard";
+"crosspoint.fallback" = "Kobalt n'a pas pu synchroniser les annotations. Seule la progression sera synchronisée. Pour réessayer, choisissez CrossPoint Sync dans Réglages > Synchro > Compte > Type de serveur.";
+"crosspoint.title" = "Synchroniser les annotations ?";
+"crosspoint.include" = "Surlignages, notes et signets";
+"crosspoint.description" = "Modifications et suppressions dans les deux sens.";
+"crosspoint.confirm" = "Les surlignages, notes et signets des EPUB et KEPUB importés seront synchronisés dans les deux sens, suppressions comprises. Les soulignements apparaîtront comme des surlignages sur les autres liseuses, et les épingles restent dans Kobalt.";
+"crosspoint.enable" = "Activer";
+"crosspoint.account" = "Connectez-vous d'abord à CrossPoint Sync.";
+"crosspoint.busy" = "Les annotations ont changé ou sont illisibles. Relancez la synchro.";
+"crosspoint.result_one" = "1 élément ignoré. Vérifiez les notes, noms ou passages trop longs ou sans correspondance avec ce livre.";
+/* Arguments: %1 is the number of skipped items. */
+"crosspoint.result" = "%1 éléments ignorés. Vérifiez les notes, noms ou passages trop longs ou sans correspondance avec ce livre.";
+"crosspoint.conflict_one" = "1 élément ignoré en conflit. Comparez les versions dans Vérifier les changements.";
+/* Arguments: %1 is the number of skipped items. */
+"crosspoint.conflict" = "%1 éléments ignorés en conflit. Comparez les versions dans Vérifier les changements.";
+"crosspoint.review" = "Vérifier les changements";
+"crosspoint.review_notice" = "Vérifier dans Réglages > Synchro";
+"crosspoint.later" = "Plus tard";
+/* Arguments: %1 is a note or bookmark name. */
+"crosspoint.quoted" = "« %1 »";
+"crosspoint.diverged_one" = "1 élément ignoré car déplacé ou supprimé. Vérifiez cet appareil et le serveur pour vos modifications.";
+/* Arguments: %1 is the number of skipped items. */
+"crosspoint.diverged" = "%1 éléments ignorés car déplacés ou supprimés. Vérifiez cet appareil et le serveur pour vos modifications.";
+/* Items skipped for more than one reason. Arguments: %1 is the number of skipped items, %2 lists the count for each reason. */
+"crosspoint.mixed" = "%1 éléments ignorés : %2.";
+/* Follows crosspoint.mixed when Review changes has items. */
+"crosspoint.mixed_compare" = "Comparez les versions dans Vérifier les changements.";
+/* Part of crosspoint.mixed. Arguments: %1 is a number of items. */
+"crosspoint.mixed_conflicts" = "%1 en conflit";
+/* Part of crosspoint.mixed. Arguments: %1 is a number of items. */
+"crosspoint.mixed_diverged" = "%1 déplacé(s) ou supprimé(s)";
+/* Part of crosspoint.mixed. Arguments: %1 is a number of items. */
+"crosspoint.mixed_unsupported" = "%1 trop long(s) ou sans correspondance";
+"crosspoint.stale" = "Cette note a changé sur le serveur ; votre modification n'a pas été écrasée. Touchez Synchroniser pour comparer les deux versions.";
+"crosspoint.choose_note" = "Quelle note voulez-vous garder ?";
+"crosspoint.choose_name" = "Quel nom de signet voulez-vous garder ?";
+"crosspoint.compare" = "Comparer en entier";
+"crosspoint.keep" = "Garder";
+"crosspoint.keep_server" = "Version du serveur";
+"crosspoint.keep_local" = "Garder ma version";
+"crosspoint.empty" = "(Vide)";
+"crosspoint.local" = "Sur cet appareil";
+"crosspoint.server" = "Sur le serveur";
+"crosspoint.success" = "Progression et annotations sont à jour.";
+/* Arguments: %1 is the reason why the annotations did not sync. */
+"crosspoint.partial" = "Progression synchronisée. %1";
+"crosspoint.size" = "Cette annotation restera locale. Raccourcissez le passage ou la note pour la synchroniser.";
+"crosspoint.name_size" = "Raccourcissez ce nom pour synchroniser le signet. Il restera enregistré ici.";
+"kosync.up_to_date" = "La progression de lecture est à jour.";
+"kosync.jump_pending" = "Retournez dans votre livre pour avancer.";
+"kosync.pending" = "Retournez à la lecture pour choisir la position à conserver.";
+"kosync.retry_later" = "La liseuse est occupée. Nouvel essai plus tard.";
+"kosync.busy" = "Une synchronisation est déjà en cours.";
+"kosync.storage_error" = "Impossible de lire ou d'enregistrer votre compte. Les paramètres existants n'ont pas été modifiés.";
+"kosync.auth_error" = "Identifiants refusés par le serveur. Vérifiez votre nom d'utilisateur, votre mot de passe et l'existence du compte.";
+"kosync.network_error" = "Échec de la requête. Vérifiez l'URL du serveur et la connexion réseau, puis réessayez.";
+"kosync.no_connection" = "Aucune connexion réseau disponible. Connectez-vous au Wi-Fi et réessayez. Votre position est enregistrée localement.";
+"kosync.connection_timeout" = "Délai de connexion réseau dépassé. Connectez-vous au Wi-Fi et réessayez. Votre position est enregistrée localement.";
+"kosync.dns_error" = "Impossible de résoudre le nom du serveur. Vérifiez l'URL et la configuration DNS.";
+"kosync.connection_refused" = "Connexion refusée par le serveur. Vérifiez l'URL, le port et que le service est actif.";
+"kosync.connection_closed" = "La connexion a été fermée avant la fin. Vérifiez le serveur et le réseau, puis réessayez.";
+"kosync.tls_error" = "Impossible de vérifier la connexion sécurisée. Vérifiez le certificat SSL, le nom d'hôte et la date/heure de l'appareil.";
+"kosync.timeout_error" = "Délai de synchronisation dépassé. Vérifiez le serveur et le Wi-Fi, puis réessayez. Votre position n'a pas changé.";
+"kosync.interrupted" = "La connexion a été interrompue. Veuillez réessayer ; votre position n'a pas changé.";
+"kosync.forbidden" = "Accès refusé par le serveur. Vérifiez les droits du compte et que l'URL pointe vers un point de terminaison KOSync.";
+"kosync.redirect_error" = "Le serveur a redirigé la requête. Kobalt n'a pas transmis vos identifiants. Vérifiez l'URL et le chemin.";
+"kosync.route_error" = "Aucun point de terminaison KOSync trouvé à cette URL. Vérifiez l'adresse et le chemin.";
+"kosync.rate_limited" = "Le serveur limite les requêtes. Patientez avant de réessayer.";
+"kosync.server_error" = "Le serveur a renvoyé une erreur. Réessayez plus tard ou vérifiez ses journaux.";
+"kosync.http_error" = "Erreur inattendue du serveur. Vérifiez que l'URL pointe vers un service KOSync.";
+"kosync.response_too_large" = "La réponse du serveur est trop volumineuse. Vérifiez que l'URL pointe vers un service KOSync.";
+"kosync.reader_timeout" = "La synchronisation n'a pas pu se terminer car la liseuse était occupée. Réessayez ; votre position n'a pas changé.";
+"kosync.connecting" = "Connexion au Wi-Fi…";
+"kosync.invalid_response" = "Réponse KOSync invalide. Vérifiez l'URL et le chemin, puis réessayez.";
+"kosync.invalid_server" = "Saisissez une URL http:// ou https:// simple, sans identifiant, mot de passe ni paramètres.";
+"kosync.invalid_username" = "Saisissez un nom d'utilisateur KOSync valide.";
+"kosync.missing_password" = "Saisissez votre mot de passe KOSync.";
+"kosync.native_sync" = "Ce livre utilise la synchronisation intégrée de l'appareil. KOSync n'est pas disponible pour cet exemplaire.";
+"kosync.native_sync_title" = "Synchronisé via le système intégré";
+"kosync.kobo_cloud" = "Synchronisé via Kobo Cloud";
+"kosync.native_sync_disabled" = "La synchronisation intégrée gère déjà ce livre automatiquement ; KOSync est donc désactivé.";
+"kosync.kobo_local_data" = "Vos annotations, signets et mots enregistrés restent uniquement sur cet appareil car leur format n'est pas compatible avec la base Kobo.";
+"kosync.native_local_data" = "Vos annotations, signets et mots enregistrés restent uniquement sur cet appareil.";
+"kosync.unavailable" = "La synchronisation n'est pas disponible pour ce livre ou ce compte.";
+"kosync.position_error" = "Impossible d'atteindre la position synchronisée. Vous restez sur la page actuelle et la synchro auto est désactivée.";
+"kosync.resume_title" = "Reprendre à la position synchronisée ?";
+/* Arguments: %1 percentage read; %2 device name. */
+"kosync.resume_description" = "Un autre appareil a enregistré une position à %1 (%2). Choisissez celle à conserver.";
+"kosync.use_remote" = "Aller à cette position";
+"kosync.kept_local" = "Position actuelle conservée. Elle sera envoyée à la prochaine synchronisation.";
+"kosync.resumed" = "Lecture reprise à la position synchronisée.";
+
+/* app */
+"app.name" = "Kobalt";
+"app.wordmark" = "Kobalt";
+
+/* kindle */
+"kindle.starting_kobalt" = "DÉMARRAGE, VEUILLEZ PATIENTER";
+"kindle.returning_to_home" = "RETOUR À KINDLE";
+"kindle.restarting_home" = "Redémarrage de l'accueil Kindle. Cela peut prendre quelques minutes.";
+
+/* android */
+
+/* library */
+"library.title" = "Bibliothèque";
+"library.about" = "À propos de Kobalt";
+"library.restore_appearance_detail" = "Réinitialise le thème, les polices de l'interface et l'affichage à la fermeture des Réglages. Vos livres gardent leurs réglages de texte.";
+"library.debug_mode_description" = "À l'ouverture d'un livre, affiche l'onglet Débogage, ses champs d'en-tête/pied de page et le moteur Rapide.";
+"library.settings_hint" = "Certains réglages nécessitent un livre ouvert.";
+"library.sync_hint" = "Ouvrez un livre pour synchroniser sa progression.";
+/* Arguments: %1 */
+"library.count" = "%1 livres";
+"library.count_one" = "1 livre";
+"library.show_results" = "Voir les résultats";
+"library.search" = "Rechercher dans la bibliothèque";
+"library.search_placeholder" = "Titre, auteur ou série";
+"pocketbook.starting" = "Démarrage de Kobalt…";
+"pocketbook.integration" = "Intégration PocketBook";
+"pocketbook.integration_intro" = "Choisissez comment ouvrir vos livres et où les parcourir.";
+"pocketbook.show_kobalt_library_description" = "Ouvre la bibliothèque Kobalt depuis Applications et à la fermeture d'un livre.";
+"pocketbook.change_default" = "Pour modifier ce choix plus tard, ouvrez Kobalt depuis le menu Applications de PocketBook.";
+"pocketbook.change_library" = "Pour modifier ce choix plus tard : Plus (⋯) > Intégration PocketBook dans la bibliothèque Kobalt.";
+"pocketbook.continue" = "Continuer";
+"pocketbook.finish" = "Terminer";
+"pocketbook.integration_restore_error" = "Impossible de changer le lecteur EPUB par défaut ou de restaurer le réglage de la bibliothèque. Vérifiez les deux choix et réessayez.";
+"pocketbook.integration_error" = "Impossible de mettre à jour les lecteurs EPUB. Vérifiez que le stockage est accessible en écriture et que les entrées EPUB de extensions.cfg sont valides.";
+"pocketbook.default_reader" = "Utiliser Kobalt comme lecteur EPUB par défaut";
+"pocketbook.default_reader_description" = "Ouvrir les livres EPUB et EPUB3 depuis PocketBook dans Kobalt.";
+"pocketbook.default_reader_off_title" = "Restaurer les anciens lecteurs EPUB ?";
+"pocketbook.default_reader_off_description" = "PocketBook reprendra le lecteur précédent pour chaque extension. Vous pourrez toujours choisir Kobalt via Ouvrir avec.";
+"pocketbook.default_reader_off" = "Rétablir par défaut";
+"pocketbook.no_book" = "PocketBook a ouvert Kobalt sans EPUB lisible. Sélectionnez de nouveau le livre dans la bibliothèque PocketBook.";
+"library.close_search" = "Fermer la recherche";
+"library.add_folder" = "Ajouter un dossier";
+"library.more" = "Plus";
+"library.exit_to_library" = "Bibliothèque";
+"library.view_home" = "Accueil";
+"library.view_list" = "Liste";
+"library.view_grid" = "Grille";
+"library.sort_opened" = "Ouverts récemment";
+"library.sort_added" = "Ajoutés récemment";
+"library.sort_title" = "Titre";
+"library.sort_author" = "Auteur";
+"library.sort_series" = "Série";
+"library.sort_heading" = "Trier par";
+"library.show_heading" = "Afficher";
+"library.show_all" = "Tous les livres";
+"library.hide_finished" = "Masquer les lus";
+"library.cover_heading" = "Taille des couvertures";
+"library.cover_small" = "Petite";
+"library.cover_medium" = "Moyenne";
+"library.cover_large" = "Grande";
+/* Arguments: %1, %2 */
+"library.series_number" = "%1 #%2";
+"library.progress_heading" = "Progression";
+"library.title_heading" = "Titre";
+"library.status_new" = "Nouveau";
+"library.status_done" = "Lu";
+"library.status_unavailable" = "Indisponible";
+/* Arguments: %1 */
+"library.scanning" = "Analyse · %1 trouvé(s)";
+"library.no_matches" = "Aucun livre ne correspond à votre recherche.";
+"library.nothing_shown" = "Tous les livres ici sont terminés.";
+"library.home_empty" = "Les livres en cours de lecture apparaissent ici.";
+/* Arguments: %1 */
+"library.browse_all" = "Parcourir les %1 livres";
+"library.browse_one" = "Parcourir 1 livre";
+"library.now_reading" = "En cours";
+"library.empty_title" = "Ajoutez votre premier livre";
+"library.empty_body" = "Ouvrez un livre pour lire, ou choisissez un dossier pour trouver vos livres et ceux des sous-dossiers.";
+"library.empty_folders" = "Aucun livre trouvé dans vos dossiers pour l'instant.";
+"library.add_folder_description" = "Ajoutez un dossier pour détecter les livres qu'il contient et ses sous-dossiers.";
+"library.check_books" = "Vérifier les livres";
+"library.open_book" = "Ouvrir un seul livre";
+"library.folders" = "Dossiers de bibliothèque";
+/* Arguments: %1 */
+"library.folders_summary" = "Dossiers · %1";
+"library.books_heading" = "Livres";
+"library.remove_folder" = "Retirer le dossier";
+"library.check_at_start" = "Vérifier les nouveaux livres au démarrage";
+"library.check_at_start_description" = "Détecte les fichiers ajoutés, modifiés et retirés.";
+"library.rescan" = "Réanalyser tous les dossiers";
+"library.rescan_books" = "Réanalyser les livres";
+"library.fixed_folder_body" = "Copiez vos livres dans %1, puis relancez l'analyse.";
+"library.folders_description" = "Retirer un dossier retire ses livres de la bibliothèque sans supprimer les fichiers ni votre progression.";
+"library.continue_reading" = "Continuer la lecture";
+"library.start_reading" = "Commencer la lecture";
+"library.mark_finished" = "Marquer comme lu";
+"library.mark_unread" = "Marquer comme non lu";
+"library.remove_book" = "Retirer de la bibliothèque";
+/* Arguments: %1 */
+"library.remove_book_title" = "Retirer « %1 » de la bibliothèque ?";
+"library.remove_book_description" = "Le fichier et votre progression ne seront pas supprimés. Comme ce livre se trouve dans un dossier suivi, il réapparaîtra à la prochaine analyse.";
+"library.remove_single_book_description" = "Ce livre sera retiré de votre bibliothèque, sans supprimer votre progression ni le fichier EPUB.";
+"library.remove_copy_description" = "Retire ce livre de votre bibliothèque et supprime la copie importée par Kobalt. Votre EPUB d'origine et votre progression sont conservés.";
+"library.remove_copy_failed" = "Kobalt n'a pas pu supprimer la copie importée. Réessayez.";
+"library.remove" = "Retirer";
+"library.back" = "Retour à la bibliothèque";
+"library.folder_unavailable" = "Ce dossier est illisible. Ajoutez-le de nouveau pour autoriser l'accès.";
+
+/* about */
+"about.update_recovered" = "La nouvelle version n'a pas pu démarrer. L'ancienne version et vos données de lecture ont été restaurées.";
+"about.build_number" = "Build %1";
+"about.providers" = "Fournisseurs";
+"about.update_title" = "Mise à jour Kobalt";
+"about.update_download_failed" = "Impossible de terminer le téléchargement. Vérifiez votre connexion Wi-Fi et réessayez.";
+"about.cancel_update" = "Annuler la mise à jour";
+"about.retry_download" = "Réessayer";
+"about.update_prepare" = "Préparation…";
+"about.update_storage" = "Vérification du stockage…";
+"about.update_storage_failed" = "Kobalt n'a pas pu vérifier le stockage. Sauvegardez vos livres et vérifiez-le avant de réessayer.";
+"about.update_space" = "Espace insuffisant pour la mise à jour et la sauvegarde. Libérez de l'espace et réessayez.";
+"about.update_recovery" = "Kobalt a arrêté la mise à jour et ne redémarrera pas l'appareil. Sauvegardez vos livres et vérifiez le stockage avant de redémarrer.";
+"about.update_download" = "Téléchargement…";
+"about.update_verify" = "Vérification…";
+"about.update_unpack" = "Extraction…";
+"about.update_backup" = "Sauvegarde des données…";
+"about.update_install" = "Installation…";
+"about.update_restart_detail" = "Kobalt redémarre votre appareil. Cela peut prendre quelques secondes, veuillez patienter…";
+"about.update_close" = "Fermer";
+"about.update_cancelled" = "Mise à jour annulée. Ouvrez votre livre et réessayez.";
+"about.manage_updates_button" = "Gérer les mises à jour…";
+"about.manage_updates" = "Gérer les mises à jour";
+"about.update_save_failed" = "Impossible d'enregistrer les réglages de mise à jour. Réessayez.";
+"about.automatic_updates" = "Vérification automatique";
+"about.automatic_updates_short" = "Vérification auto des mises à jour";
+"about.daily" = "Quotidienne";
+"about.automatic_updates_off_detail" = "Vérifie uniquement lorsque vous touchez « Rechercher maintenant ».";
+"about.automatic_updates_detail" = "Vérifie une fois par jour à l'ouverture d'un livre si le Wi-Fi est déjà actif. Kobalt n'active jamais le Wi-Fi pour cela.";
+"about.available_title" = "Une mise à jour est disponible";
+"about.available_notice" = "Kobalt %1 est disponible. Votre progression sera enregistrée avant le redémarrage de l'appareil.";
+"about.android_update_offer" = "Kobalt build %1 est disponible. Téléchargez l'APK et confirmez la mise à jour dans Android.";
+/* Arguments: %1 = release version */
+"about.reader_update_offer" = "Télécharger Kobalt %1 ? Il faudra quitter puis rouvrir Kobalt pour terminer la mise à jour.";
+/* Arguments: %1 = release version */
+"about.reader_restart_offer" = "Mettre à jour vers Kobalt %1 ? Votre progression sera enregistrée et Kobalt se rouvrira automatiquement.";
+"about.reader_update_ready" = "La mise à jour est prête. Quittez puis rouvrez Kobalt pour l'appliquer.";
+"about.reader_restarting" = "Redémarrage de Kobalt…";
+"about.reader_update_success_title" = "Mise à jour réussie";
+/* Arguments: %1 = installed version */
+"about.reader_update_success" = "Kobalt a été mis à jour vers la version %1.";
+/* Arguments: %1 = release version */
+"about.pocketbook_update_offer" = "Mettre à jour vers Kobalt %1 ? Votre progression sera enregistrée et Kobalt redémarrera automatiquement.";
+"about.reader_update_failed" = "Kobalt n'a pas pu préparer la mise à jour. Vérifiez votre connexion et l'espace libre, puis réessayez.";
+"about.update_not_now" = "Plus tard";
+"about.update_now" = "Mettre à jour";
+"about.update_channel" = "Canal de mise à jour";
+"about.ota_trial" = "ESSAI OTA";
+"about.channel_trial" = "Essai";
+"about.channel_stable" = "Stable";
+"about.channel_stable_detail" = "Versions considérées comme stables.";
+"about.channel_beta" = "Bêta";
+"about.channel_beta_detail" = "Préversions considérées comme stables.";
+"about.channel_nightly" = "Nightly";
+"about.channel_nightly_detail" = "Versions expérimentales les plus récentes.";
+"about.check_update_now" = "Rechercher maintenant";
+"about.check_update" = "Rechercher des mises à jour";
+"about.checking_update" = "Recherche d'une nouvelle version…";
+"about.installing_update" = "Installation…";
+"about.update_current" = "Aucune mise à jour : vous utilisez la dernière version !";
+"about.update_wifi_failed" = "Connexion Wi-Fi impossible. Connectez-vous à un réseau et réessayez.";
+"about.update_failed" = "Impossible de vérifier les mises à jour. Veuillez réessayer.";
+"about.install_update" = "Installer %1";
+"about.install_restart" = "Installer %1 et redémarrer";
+"about.made_with" = "Fait avec";
+"about.by_author" = "par Nico Verbruggen";
+/* Arguments: %1, %2 */
+"about.version_stage" = "%1 (%2)";
+/* Arguments: Qt major version, platform name */
+"about.platform" = "Édition française basée sur Kobalt · Qt %1 pour %2";
+
+/* chapter_contents */
+"chapter_contents.additional_actions" = "Actions supplémentaires";
+"chapter_contents.enter_printed_page" = "Saisissez un numéro de page de l'édition imprimée.";
+"chapter_contents.other_labels" = "Autres libellés de page";
+"chapter_contents.more" = "Plus d'options de navigation";
+"chapter_contents.go_to_printed_page" = "Aller à la page imprimée";
+"chapter_contents.no_printed_pages" = "Ce livre ne contient pas de numéros de page imprimés.";
+"chapter_contents.view_landmarks" = "Voir les repères du livre";
+"chapter_contents.landmarks" = "Repères";
+"chapter_contents.landmark_count" = "Repères · %1";
+"chapter_contents.preview_image" = "Voir l'illustration pour %1";
+"chapter_contents.illustrated_entry" = "Entrée illustrée %1";
+"chapter_contents.printed_pages" = "Pages imprimées";
+"chapter_contents.printed_count" = "Pages imprimées · %1";
+"chapter_contents.mark_start" = "Marquer comme début";
+"chapter_contents.mark_end" = "Marquer comme fin";
+"chapter_contents.reset_start" = "Rétablir le début";
+"chapter_contents.reset_end" = "Rétablir la fin";
+"chapter_contents.start" = "Début";
+"chapter_contents.end" = "Fin";
+"chapter_contents.both" = "Début et fin";
+"chapter_contents.chapter_destination_unavailable" = "Destination du chapitre indisponible";
+"chapter_contents.current_chapter" = "Chapitre actuel";
+"chapter_contents.collapse_group" = "Réduire %1";
+"chapter_contents.expand_group" = "Développer %1";
+"chapter_contents.expanded" = "Développé";
+"chapter_contents.collapsed" = "Réduit";
+"chapter_contents.next_chapters" = "Chapitres suivants";
+"chapter_contents.no_chapters_available" = "Aucun chapitre disponible";
+"chapter_contents.previous_chapters" = "Chapitres précédents";
+
+/* chapter_graph */
+/* Arguments: %1 */
+"chapter_graph.book_progress" = "Progression du livre : %1";
+"chapter_graph.chapter_lengths_are_unavailable" = "Longueur des chapitres indisponible";
+/* Arguments: %1 */
+"chapter_graph.chapter_progress" = "Progression du chapitre : %1";
+/* Arguments: %1, %2, %3 */
+"chapter_graph.chapters_to_of" = "Chapitres %1 à %2 sur %3";
+/* Arguments: %1 */
+"chapter_graph.current_chapter" = "Chapitre actuel : %1";
+/* Arguments: %1, %2 */
+"chapter_graph.next_chapter" = "Chapitre suivant : %1 %2";
+"chapter_graph.no_chapter_lengths_available" = "Aucune longueur de chapitre disponible";
+"chapter_graph.show_more_chapters" = "Afficher plus de chapitres";
+"chapter_graph.show_wider_bars" = "Élargir les barres";
+
+/* common */
+"common.apply" = "Appliquer";
+"common.auto" = "Auto";
+"common.back" = "Retour";
+"common.cancel" = "Annuler";
+"common.ok" = "OK";
+"common.continue" = "Continuer";
+"common.image" = "Image";
+"common.next_page" = "Page suivante";
+/* Arguments: %1, %2 */
+"common.numbered_title" = "%1. %2";
+"common.off" = "Désactivé";
+"common.on" = "Activé";
+"common.page" = "page";
+"common.screen" = "écran";
+/* Arguments: %1, %2 */
+"common.page_fraction" = "%1 / %2";
+"common.estimated_total" = "~%1";
+"common.pages" = "pages";
+"common.screens" = "écrans";
+/* Arguments: %1 */
+"common.percent" = "%1";
+"common.previous_page" = "Page précédente";
+"common.size_large" = "Grand";
+"common.size_extra_large_short" = "TG";
+"common.size_large_short" = "G";
+"common.size_medium" = "Moyen";
+"common.size_medium_short" = "M";
+"common.size_small" = "Petit";
+"common.size_small_short" = "P";
+
+/* components */
+"components.battery_level_unavailable" = "Niveau de batterie indisponible";
+/* Arguments: %1, %2 */
+"components.battery_percent" = "Batterie %1 pour cent%2";
+"components.battery_unknown" = "--%";
+"components.charging" = ", en charge";
+"components.bluetooth_connected" = "Appareil Bluetooth connecté";
+"components.bluetooth_enabled" = "Bluetooth activé, non connecté";
+"components.wifi_off" = "Wi-Fi désactivé";
+"components.wifi_disconnected" = "Wi-Fi activé, non connecté";
+"components.wifi_connected" = "Wi-Fi connecté";
+"components.wifi_signal" = "Signal Wi-Fi : %1 sur 4";
+"connections.title" = "Connexions";
+"connections.open" = "Wi-Fi et Bluetooth";
+"connections.wifi" = "Wi-Fi";
+"connections.bluetooth" = "Bluetooth";
+"connections.turning_on" = "Activation…";
+"connections.turning_off" = "Désactivation…";
+"connections.wifi_connected" = "Connecté";
+"connections.wifi_not_connected" = "Activé, non connecté";
+"connections.bluetooth_connected" = "Connecté";
+"connections.bluetooth_not_connected" = "Activé, non connecté";
+"connections.bluetooth_turns_on_wifi" = "Désactivé. L'activer active aussi le Wi-Fi.";
+
+/* controls */
+"controls.currently" = "Actuellement :";
+/* Arguments: %1 */
+"controls.decrease" = "Diminuer %1";
+/* Arguments: %1 */
+"controls.increase" = "Augmenter %1";
+"controls.publisher_default" = "Par défaut (éditeur)";
+
+/* dictionary_panel */
+"dictionary_panel.search_in_book" = "Rechercher dans le livre";
+"dictionary_panel.search_web" = "Rechercher sur le Web";
+"dictionary_panel.search_wikipedia" = "Rechercher sur Wikipédia";
+"dictionary_panel.choose_dictionary" = "Choisir un dictionnaire";
+"dictionary_panel.close_definition" = "Fermer la définition";
+"dictionary_panel.edit_lookup" = "Modifier la recherche";
+"dictionary_panel.lookup_word" = "Mot ou expression à chercher";
+"dictionary_panel.update_lookup" = "Mettre à jour";
+"dictionary_panel.cancel_edit" = "Annuler la modification";
+"dictionary_panel.edit_hint" = "Modifiez le mot ou l'expression à chercher dans le dictionnaire.";
+/* Arguments: %1 */
+"dictionary_panel.definition_for" = "Définition de %1";
+"dictionary_panel.dictionary_unavailable" = "Dictionnaire indisponible";
+
+/* error */
+"error.a_book_resource_changed_during_reading" = "Une ressource du livre a changé pendant la lecture";
+"error.a_book_resource_exceeds_the_32_mib_limit" = "Une ressource du livre dépasse la limite de 32 MiB";
+"error.ambiguous_native_chapter_path" = "Chemin de chapitre natif ambigu";
+"error.ambiguous_publication_member_path" = "Chemin de fichier de la publication ambigu";
+"error.cannot_compare_the_reading_positions" = "Impossible de comparer les positions de lecture";
+"error.cannot_create_the_native_publication_service" = "Impossible de créer le service de publication natif";
+"error.cannot_read_publication_directory" = "Impossible de lire le répertoire de la publication";
+"error.cannot_read_the_publication" = "Impossible de lire la publication";
+"error.cannot_request_native_publication_resource" = "Impossible de demander une ressource native";
+"error.cannot_restore_the_retained_appearance" = "Impossible de restaurer l'apparence enregistrée";
+"error.cannot_restore_the_retained_position" = "Impossible de restaurer la position enregistrée";
+"error.cannot_select_the_native_text_position" = "Impossible de sélectionner la position de texte native";
+"error.cannot_start_the_native_publication_service" = "Impossible de démarrer le service de publication natif";
+"error.cannot_verify_persisted_nickel_progress" = "Impossible de vérifier la progression enregistrée dans Nickel";
+"error.could_not_find_that_passage" = "Passage introuvable";
+"error.could_not_isolate_the_current_section" = "Impossible d'isoler la section actuelle";
+"error.could_not_load_a_book_resource" = "Impossible de charger une ressource du livre";
+"error.could_not_locate_the_current_section" = "Impossible de localiser la section actuelle";
+"error.could_not_read_the_section_metadata" = "Impossible de lire les métadonnées de la section";
+"error.could_not_update_text" = "Impossible de mettre à jour le texte";
+"error.dictionary_lookup_could_not_connect" = "Connexion au dictionnaire impossible.";
+"error.dictionary_lookup_did_not_return_a_definition" = "Le dictionnaire n'a renvoyé aucune définition.";
+"error.dictionary_lookup_has_an_unsupported_thread" = "Thread non pris en charge pour le dictionnaire.";
+"error.dictionary_lookup_is_busy" = "Le dictionnaire est occupé.";
+"error.dictionary_lookup_is_unavailable_on_this_firmware" = "Le dictionnaire est indisponible sur ce firmware.";
+"error.dictionary_selection_is_unavailable" = "La sélection de dictionnaire est indisponible.";
+"error.dictionary_state_could_not_be_restored" = "Impossible de restaurer l'état du dictionnaire.";
+"error.encrypted_or_unsupported_epub" = "EPUB chiffré ou non pris en charge";
+"error.expanded_publication_is_too_large" = "Publication décompressée trop volumineuse";
+"error.explicit_native_bookmark_is_unsupported" = "Signet natif explicite non pris en charge";
+"error.incomplete_publication_directory" = "Répertoire de publication incomplet";
+"error.invalid_epub_directory" = "Répertoire EPUB invalide";
+"error.invalid_native_chapter_position" = "Position de chapitre native invalide";
+"error.invalid_publication_directory" = "Répertoire de publication invalide";
+"error.invalid_publication_resource_response" = "Réponse de ressource invalide";
+"error.invalid_source_element_offset" = "Décalage d'élément source invalide";
+"error.invalid_source_position" = "Position source invalide";
+"error.invalid_source_text_offset" = "Décalage de texte source invalide";
+"error.missing_epub_container" = "Conteneur EPUB manquant";
+"error.missing_publication_body" = "Corps de publication manquant";
+"error.missing_publication_container" = "Conteneur de publication manquant";
+"error.native_chapter_is_not_in_the_publication_spine" = "Le chapitre natif est absent du spine";
+"error.native_chapter_source_is_incomplete" = "Source du chapitre natif incomplète";
+"error.native_chapter_source_is_unavailable" = "Source du chapitre natif indisponible";
+"error.native_offset_splits_a_unicode_character" = "Le décalage natif coupe un caractère Unicode";
+"error.native_opening_position_cannot_be_converted" = "Position d'ouverture native non convertible";
+"error.native_progress_api_is_unavailable" = "API de progression native indisponible";
+"error.native_progress_writeback_is_unsupported_on_this_firmware_mode" = "Écriture de progression native non prise en charge dans ce mode";
+"error.native_publication_api_is_unavailable" = "API de publication native indisponible";
+"error.native_publication_directory_is_unavailable" = "Répertoire de publication natif indisponible";
+"error.native_publication_identity_is_unavailable" = "Identité de publication native indisponible";
+"error.native_publication_identity_is_unsupported" = "Identité de publication native non prise en charge";
+"error.native_publication_is_closed" = "La publication native est fermée";
+"error.native_publication_port_is_ambiguous" = "Port de publication natif ambigu";
+"error.native_publication_response_has_extra_data" = "La réponse native contient des données supplémentaires";
+"error.native_publication_response_header_is_too_large" = "En-tête de réponse native trop volumineux";
+"error.native_publication_service_is_not_listening" = "Le service de publication natif n'écoute pas";
+"error.native_publication_service_is_unavailable" = "Service de publication natif indisponible";
+"error.native_publication_transfer_failed" = "Échec du transfert de la publication native";
+"error.native_publication_transfer_timed_out" = "Délai dépassé lors du transfert natif";
+"error.native_text_anchor_cannot_be_mapped_without_changing_its_text" = "Ancre de texte native impossible à associer sans modifier son texte";
+"error.native_text_anchor_is_not_in_the_publication" = "Ancre de texte native absente de la publication";
+"error.native_text_offset_exceeds_its_anchor" = "Décalage de texte natif hors de son ancre";
+"error.native_text_position_was_not_found" = "Position de texte native introuvable";
+"error.nickel_cannot_store_this_reading_position" = "Nickel ne peut pas enregistrer cette position";
+"error.nickel_could_not_commit_progress_local_position_was_retained" = "Nickel n'a pas pu valider la progression ; position locale conservée";
+"error.nickel_database_is_busy_local_position_was_retained" = "Base Nickel occupée ; position locale conservée";
+"error.nickel_database_is_unavailable" = "Base de données Nickel indisponible";
+"error.nickel_did_not_supply_readable_publication_text" = "Nickel n'a pas fourni de texte lisible";
+"error.nickel_did_not_supply_readable_publication_xml" = "Nickel n'a pas fourni de XML lisible";
+"error.nickel_persistence_could_not_be_verified_local_position_was_retain" = "Persistance Nickel non vérifiée ; position locale conservée";
+"error.nickel_progress_changed_before_exit" = "La progression Nickel a changé avant la sortie";
+"error.nickel_progress_changed_before_saving" = "La progression Nickel a changé avant l'enregistrement";
+"error.nickel_reading_position_could_not_be_decoded" = "Position de lecture Nickel impossible à décoder";
+"error.nickel_rejected_the_exact_reading_position" = "Nickel a rejeté la position de lecture exacte";
+"error.nickel_s_cached_progress_is_not_current" = "La progression en cache de Nickel n'est pas à jour";
+"error.nickel_save_deferred_while_progress_or_device_state_is_unresolved" = "Enregistrement Nickel différé tant que la progression ou l'état est incertain";
+"error.no_definition_found" = "Aucune définition trouvée.";
+"error.no_dictionary_is_available_for_this_book" = "Aucun dictionnaire disponible pour ce livre.";
+"error.no_reading_position" = "Aucune position de lecture";
+"error.no_section_to_preview" = "Aucune section à prévisualiser";
+"error.no_supported_native_reading_position" = "Aucune position de lecture native prise en charge";
+"error.opening_interrupted" = "Ouverture interrompue";
+"error.position_has_no_source_chapter" = "La position n'a pas de chapitre source";
+"error.position_has_no_source_path" = "La position n'a pas de chemin source";
+"error.profile_already_in_use" = "Ce profil est ouvert dans une autre application Kobalt. Fermez-la et réessayez.";
+"error.database_backup" = "Kobalt n'a pas pu sauvegarder vos données de lecture et est désactivé jusqu'au redémarrage. Une réinitialisation d'usine peut effacer vos livres et vos données : faites-vous aider pour les récupérer avant de réinitialiser.";
+"error.database_fresh" = "Kobalt a sauvegardé vos données mais n'a pas pu créer une nouvelle base. Vérifiez le stockage et réessayez.";
+"error.database_write" = "Kobalt n'a pas pu mettre à jour vos données de lecture. Vérifiez l'espace libre et l'écriture des fichiers, puis réessayez.";
+"error.profile_storage_failed" = "Kobalt n'a pas pu accéder à vos données. Vérifiez que le stockage est disponible et a de l'espace libre, puis réessayez.";
+"error.publication_exceeds_the_memory_limit" = "La publication dépasse la limite de mémoire";
+"error.publication_package_xml_is_invalid" = "Le paquet EPUB contient du XML invalide.";
+"error.publication_session_resource_mismatch" = "Incohérence de ressource de session";
+"error.publication_transfer_is_incomplete" = "Transfert de publication incomplet";
+"error.reading_session_closed" = "Session de lecture fermée";
+"error.resource_exceeds_inspection_limit" = "Ressource dépassant la limite d'analyse";
+"error.saved_reading_position_no_longer_exists" = "La position enregistrée n'existe plus";
+"error.select_a_word_to_look_up" = "Sélectionnez un mot à chercher.";
+"error.source_position_is_outside_its_anchor" = "La position source est hors de son ancre";
+"error.that_dictionary_is_no_longer_installed" = "Ce dictionnaire n'est plus installé.";
+"error.the_book_is_no_longer_available" = "Le livre n'est plus disponible.";
+"error.the_current_section_is_not_in_the_manifest" = "La section actuelle est absente du manifeste";
+"error.the_dictionary_could_not_be_loaded" = "Impossible de charger le dictionnaire.";
+"error.the_publication_has_no_pages" = "La publication ne contient aucune page";
+"error.the_publication_is_not_an_epub" = "La publication n'est pas un EPUB";
+"error.the_publication_package_is_unavailable" = "Paquet de publication indisponible";
+"error.the_reading_engine_could_not_open_this_epub" = "Le moteur de lecture n'a pas pu ouvrir cet EPUB";
+"error.the_reading_font_is_unavailable" = "La police de lecture est indisponible";
+"error.the_section_resources_are_unavailable" = "Les ressources de la section sont indisponibles";
+"error.the_selected_dictionary_is_not_installed" = "Le dictionnaire sélectionné n'est pas installé.";
+"error.this_note_has_no_separate_preview" = "Cette note n'a pas d'aperçu séparé.";
+"error.this_note_has_no_text_to_preview" = "Cette note n'a aucun texte à prévisualiser.";
+"error.this_note_is_too_long_to_preview" = "Cette note est trop longue pour un aperçu.";
+"error.this_passage_is_unavailable" = "Ce passage est indisponible.";
+"error.this_publication_is_lcp_protected" = "Ce livre est protégé par LCP et s'ouvre dans le lecteur intégré";
+"error.this_publication_needs_unsupported_font_or_resource_handling" = "Cette publication nécessite une gestion de police ou ressource non prise en charge";
+"error.unsupported_epub_archive" = "Archive EPUB non prise en charge";
+"error.unsupported_epub_directory" = "Répertoire EPUB non pris en charge";
+"error.unsupported_native_publication_response" = "Réponse de publication native non prise en charge";
+"error.unsupported_native_text_offset" = "Décalage de texte natif non pris en charge";
+"error.unsupported_publication_directory" = "Répertoire de publication non pris en charge";
+"error.unsupported_publication_directory_size" = "Taille de répertoire de publication non prise en charge";
+"error.unsupported_publication_member" = "Fichier de publication non pris en charge";
+"error.unsupported_publication_size" = "Taille de publication non prise en charge";
+
+/* graph */
+
+/* header_footer */
+"header_footer.title" = "En-tête et pied de page";
+"header_footer.customize_title" = "Personnaliser l'en-tête et le pied";
+/* Arguments: %1 */
+"header_footer.customize_slot" = "Emplacement : %1";
+"header_footer.header_off_hint" = "Touchez un emplacement du pied de page pour le modifier. Activez l'en-tête pour modifier les siens.";
+"header_footer.footer_off_hint" = "Touchez un emplacement de l'en-tête pour le modifier. Activez le pied de page pour modifier les siens.";
+"header_footer.both_off_hint" = "Activez l'en-tête ou le pied de page ci-dessous, puis touchez un emplacement pour le modifier.";
+"header_footer.custom_hint" = "Touchez un emplacement pour le modifier. S'applique à tous les livres utilisant Personnalisé.";
+/* Arguments: %1, %2 */
+"header_footer.slot_value" = "%1 : %2";
+"header_footer.close" = "Fermer l'en-tête et le pied";
+"header_footer.close_fields" = "Fermer les champs";
+"header_footer.fields" = "Champs";
+"header_footer.previous_fields" = "Champs précédents";
+"header_footer.next_fields" = "Champs suivants";
+"header_footer.shows" = "Affiche";
+"header_footer.empty" = "Vide";
+"header_footer.unavailable" = "—";
+"header_footer.uppercase" = "Majuscules";
+"header_footer.uppercase_description" = "Afficher le texte en majuscules.";
+"header_footer.slot_options" = "Options d'emplacement";
+"header_footer.align_to_margin" = "Aligner sur la marge";
+"header_footer.align_to_margin_description" = "Aligner cet emplacement sur la marge du texte.";
+"header_footer.greyscale" = "Niveaux de gris";
+"header_footer.greyscale_description" = "Réduire le contraste du texte et des icônes.";
+"header_footer.progress_bar" = "Barre de progression";
+"header_footer.progress_bar_detail" = "% du livre";
+"header_footer.progress_bar_bottom" = "Bas";
+"header_footer.progress_bar_top" = "Haut";
+"header_footer.progress_ticks" = "Repères de chapitres";
+/* Arguments: %1 */
+"header_footer.time_left" = "%1 restant";
+"header_footer.learning_pace" = "Calcul de la vitesse de lecture";
+/* Arguments: %1, %2 */
+"header_footer.calculating" = "Calcul…";
+"header_footer.pages_left" = "%1 %2";
+/* Arguments: %1 */
+"header_footer.milliseconds" = "%1 ms";
+"header_footer.preset.default" = "Kobalt";
+"header_footer.preset.alternative_a" = "Littéraire";
+"header_footer.preset.alternative_b" = "Braise";
+"header_footer.preset.phone" = "Téléphone";
+"header_footer.preset.custom" = "Personnalisé";
+/* Arguments: %1, %2 */
+"header_footer.page_of" = "%1 sur %2";
+/* Arguments: %1 */
+"header_footer.preset.modified" = "%1 *";
+/* Arguments: %1 */
+"header_footer.preset.modified_name" = "%1, modifié";
+"header_footer.replace_custom_prompt" = "Remplacer la disposition personnalisée ?";
+/* Arguments: %1 */
+"header_footer.replace_custom_detail" = "Personnaliser %1 remplacera votre disposition personnalisée enregistrée.";
+"header_footer.replace_custom" = "Remplacer";
+"header_footer.slot.top_left" = "Haut gauche";
+"header_footer.slot.top_center" = "Haut centre";
+"header_footer.slot.top_right" = "Haut droite";
+"header_footer.slot.bottom_left" = "Bas gauche";
+"header_footer.slot.bottom_center" = "Bas centre";
+"header_footer.slot.bottom_right" = "Bas droite";
+"header_footer.field.nothing" = "Rien";
+"header_footer.field.title" = "Titre du livre";
+"header_footer.field.author" = "Auteur";
+"header_footer.field.chapter" = "Chapitre";
+"header_footer.field.chapter_page" = "Page du chapitre";
+"header_footer.field.book_page" = "Page du livre";
+"header_footer.field.chapter_pages_left" = "Pages restantes du chapitre";
+"header_footer.field.book_pages_left" = "Pages restantes du livre";
+"header_footer.field.chapter_and_page" = "Chapitre et page";
+"header_footer.field.chapter_screen" = "Écran du chapitre";
+"header_footer.field.chapter_screens_left" = "Écrans restants du chapitre";
+"header_footer.field.book_screens_left" = "Écrans restants du livre";
+"header_footer.field.chapter_and_screen" = "Chapitre et écran";
+"header_footer.field.title_and_page" = "Titre et page du livre";
+"header_footer.field.battery_percent" = "Batterie avec pourcentage";
+"header_footer.field.battery_percent_only" = "Pourcentage de batterie seul";
+"header_footer.field.battery" = "Batterie";
+"header_footer.field.time" = "Heure";
+"header_footer.field.chapter_time_left" = "Temps restant du chapitre";
+"header_footer.field.book_time_left" = "Temps restant du livre";
+"header_footer.field.chapter_percent" = "Pourcentage du chapitre";
+"header_footer.field.book_percent" = "Pourcentage du livre";
+"header_footer.field.battery_warning" = "Alerte de batterie";
+"header_footer.field.page_turn_time" = "Temps de tourne-page";
+"header_footer.field.chapter_load_time" = "Chargement du chapitre";
+"header_footer.field.book_status" = "État du livre";
+/* Arguments: %1 */
+"header_footer.field_description.battery_warning" = "Affiche la batterie uniquement sous %1.";
+"header_footer.field_description.time_left" = "Estimé selon votre rythme de lecture.";
+"header_footer.field_description.book_status" = "Affiche le dernier temps de tourne-page et l'état de mise en page (rapide pour un chapitre, complet une fois le livre prêt). Actualisé toutes les 5 s.";
+"header_footer.status.fast" = "rapide";
+"header_footer.status.full" = "complet";
+"header_footer.status.failed" = "échec";
+/* Arguments: %1 */
+"header_footer.status.seconds" = "%1s";
+/* Arguments: %1 the layout mode, %2 its progress, failure or time */
+"header_footer.status.with_detail" = "%1 (%2)";
+/* Arguments: %1 */
+"header_footer.status.layout" = "mise en page : %1";
+/* Arguments: %1 */
+"header_footer.status.turn" = "page : %1ms";
+/* Arguments: %1 the turn time, %2 the layout */
+"header_footer.status.parts" = "%1 | %2";
+
+/* image */
+"image.unavailable" = "Impossible de charger l'image";
+"image.title" = "Visionneuse d'image";
+"image.loading" = "Chargement de l'image…";
+"image.close" = "Fermer l'image";
+"image.fit" = "Ajuster l'image";
+"image.zoom_suggestion" = "Zoomer l'image";
+"image.dismiss_suggestion" = "Ignorer la suggestion";
+"image.zoom_in" = "Zoom avant";
+"image.zoom_out" = "Zoom arrière";
+
+/* light_panel */
+"light_panel.automatic_brightness" = "Luminosité automatique";
+"light_panel.system_brightness" = "Suivre la luminosité système";
+"light_panel.system_brightness_description" = "Utilise le réglage système. Les ajustements manuels sont mémorisés pour la lecture.";
+"light_panel.automatic_brightness_description" = "Utilise le capteur de lumière ambiante. Un ajustement manuel désactive cette option.";
+"light_panel.automatic_warmth" = "Suivre l'horaire de chaleur";
+"light_panel.automatic_warmth_description" = "Utilise l'heure du coucher réglée sur votre appareil. Un ajustement manuel désactive cette option.";
+"light_panel.brightness" = "Luminosité";
+"light_panel.warmth" = "Chaleur";
+"light_panel.swipe_hint" = "Balayez les bords verticalement pour un réglage rapide.";
+"light_panel.brightness_swipe_hint" = "Balayez le bord gauche verticalement pour la luminosité.";
+
+/* link_panel */
+"link_panel.unavailable" = "Passage indisponible";
+"link_panel.missing_anchor" = "Le passage lié est introuvable. Il peut s'agir d'une erreur de mise en forme du livre.\n\nVoulez-vous aller au début de la section correspondante ?";
+"link_panel.go_to_section" = "Aller à la section";
+"link_panel.close_footnote_or_link" = "Fermer la note ou le lien";
+"link_panel.footnote" = "Note de bas de page";
+"link_panel.link" = "Lien";
+/* Arguments: %1 = chapter title */
+"link_panel.in_chapter" = "Dans %1";
+
+/* reading_card */
+"reading_card.expand" = "Déplier le panneau";
+"reading_card.collapse" = "Replier le panneau";
+
+/* native_ui */
+/* Arguments: %1 is the installed Kobalt version. */
+"native_ui.missing_assets_message" = "Certains fichiers requis n'ont pas été copiés correctement. Veuillez réinstaller Kobalt.\n\nVersion installée : %1";
+"native_ui.missing_assets_title" = "Kobalt ne peut pas démarrer";
+"native_ui.validating" = "Vérification de Kobalt";
+"native_ui.validating_wait" = "Si cet écran reste affiché plus de 2 minutes, redémarrez l'appareil.";
+"native_ui.validation_timeout" = "La vérification de l'installation n'a pas pu se terminer à temps.";
+"native_ui.validation_book_failed" = "Kobalt n'a pas pu ouvrir le livre d'essai ni afficher sa première page.";
+"native_ui.validation_save_failed" = "Kobalt n'a pas pu enregistrer la vérification. Vérifiez le stockage de votre Kobo.";
+"native_ui.validation_restore" = "Votre Kobo va redémarrer et restaurer la version précédente de Kobalt.";
+"native_ui.validation_reinstall" = "Redémarrez votre Kobo pour réessayer. Si le problème persiste, réinstallez Kobalt.";
+"native_ui.startup_message" = "Un autre mod perturbe peut-être Kobalt, ou le firmware de votre Kobo est incompatible.\n\nVérifiez la compatibilité avec votre firmware, désactivez les autres mods et redémarrez. Si Kobalt ne démarre toujours pas, réinstallez-le. S'il est présent, l'onglet Plus > Gérer les mods permet aussi de relancer Kobalt.";
+"native_ui.startup_storage_message" = "Kobalt n'a pas pu enregistrer ses fichiers de démarrage. Vérifiez l'espace libre de votre Kobo, puis redémarrez.";
+"native_ui.could_not_save_reader_preference" = "Impossible d'enregistrer la préférence de lecture.";
+"native_ui.open_books_in_kobalt" = "Ouvrir les livres dans Kobalt";
+"native_ui.manage_kobalt" = "Gérer Kobalt";
+"native_ui.build" = "Build";
+"native_ui.read_with_kobalt" = "Lire avec Kobalt";
+"native_ui.read_with_nickel" = "Lire avec Nickel";
+
+/* opening */
+"opening.loading" = "Ouverture du livre";
+"opening.preparing" = "Préparation du livre";
+"opening.reopening" = "Réouverture du livre";
+"opening.may_take_a_while" = "Cela peut prendre un moment";
+"closing.failed" = "Progression non enregistrée";
+"closing.retry_failed" = "Progression toujours non enregistrée";
+"closing.failed_detail" = "Votre progression n'a pas pu être enregistrée, le livre reste donc ouvert. Veuillez réessayer. Si cela persiste, sauvegardez vos données.";
+"closing.timeout" = "L'enregistrement prend plus de temps que prévu";
+"closing.timeout_detail" = "L'enregistrement peut encore aboutir. Vous pouvez continuer à lire ou réessayer de fermer le livre.";
+"sleep.reading_time_failed" = "Temps de lecture non enregistré";
+"sleep.reading_time_failed_detail" = "Le temps de lecture avant la veille n'a pas pu être enregistré. Vous pouvez réessayer ici sans quitter cette page.";
+"sleep.reading_time_retry_failed" = "Le temps de lecture n'a toujours pas pu être enregistré. Vous pouvez réessayer ou continuer à lire.";
+"sleep.retry_save" = "Réessayer l'enregistrement";
+"closing.retry" = "Réessayer et fermer";
+"closing.quit" = "Quitter sans enregistrer";
+"closing.quit_warning" = "Quitter maintenant peut entraîner la perte de votre progression ou de vos annotations non enregistrées.";
+"closing.close_now" = "Fermer sans attendre";
+"closing.close_now_detail" = "Votre position dans ce livre est enregistrée.";
+"closing.close_now_detail_kobo" = "Votre position dans ce livre est enregistrée. Si vous fermez maintenant, le temps de lecture et la progression Kobo pourraient ne pas être mis à jour.";
+"closing.close_now_detail_tolino" = "Votre position dans ce livre est enregistrée. Si vous fermez maintenant, la progression du lecteur intégré pourrait ne pas être mise à jour.";
+"shutdown.shutting_down" = "Extinction";
+"shutdown.restarting" = "Redémarrage";
+"shutdown.saving" = "Enregistrement de votre progression…";
+"closing.sync_title" = "Votre appareil se synchronise";
+"closing.sync_title_brand" = "Votre %1 se synchronise";
+"closing.wait_for_sync" = "Attendre la fin de la synchronisation";
+"closing.waiting_for_sync" = "Attente de la fin de la synchronisation…";
+"closing.sync_detail" = "Kobalt se fermera à la fin de la synchronisation. Si la position synchronisée diffère de la vôtre, vous pourrez choisir laquelle garder. Touchez hors de ce message pour continuer à lire.";
+"closing.local_only" = "Quitter sans envoyer la progression";
+"closing.return" = "Continuer à lire";
+
+/* reader */
+"reader.align_left" = "Aligner à gauche";
+"reader.alignment" = "Alignement";
+"reader.applying_appearance_changes" = "Application des changements…";
+"reader.applying_theme" = "Application du thème…";
+"reader.enabling_bold_reading" = "Activation de la lecture en gras…";
+"reader.disabling_bold_reading" = "Désactivation de la lecture en gras…";
+"reader.auto_alignment" = "Alignement auto";
+"reader.automatic_rotation" = "Rotation automatique";
+"reader.book_marked_finished" = "Livre marqué comme terminé";
+"reader.book_position" = "Position dans le livre";
+"reader.zoom_in" = "Zoomer le curseur";
+"reader.zoom_out" = "Dézoomer le curseur";
+"reader.zoom_overview" = "Déplacer la plage zoomée dans le livre";
+"reader.whole_book" = "Tout le livre";
+"reader.expand_book_map" = "Déplier le plan du livre";
+"reader.collapse_book_map" = "Replier le plan du livre";
+/* Arguments: %1 */
+"reader.zoom_scale" = "Zoom %1×";
+/* Arguments: %1, %2, %3 */
+"reader.zoom_range" = "Pages %1 à %2 sur %3";
+"reader.zoom_screen_range" = "Écrans %1 à %2 sur %3";
+"reader.previous_chapter" = "Chapitre précédent";
+"reader.next_chapter" = "Chapitre suivant";
+/* Arguments: %1 */
+"reader.brightness" = "Luminosité %1";
+"reader.brightness_and_warmth" = "Luminosité et chaleur";
+"reader.built_in_fonts" = "Polices système";
+/* Arguments: %1, %2 */
+"reader.chapter_position" = "%1 · %2";
+"reader.could_not_change_dark_mode" = "Impossible de changer le mode sombre";
+"reader.settings_write_error" = "Erreur d'écriture disque";
+"reader.settings_write_error_description" = "Kobalt n'a pas pu enregistrer vos réglages. Vérifiez l'espace de stockage disponible et réessayez.";
+"reader.discard_changes" = "Ignorer les modifs";
+"reader.could_not_save_reading_position" = "Impossible d'enregistrer la position";
+"reader.debug_progress" = "Débogage de progression";
+"reader.defaults_selected" = "Valeurs par défaut sélectionnées";
+"reader.duplicate_current_update" = "Dupliquer la mise à jour actuelle";
+"settings.light_gesture_feedback" = "Indicateur du geste d'éclairage";
+"settings.light_gesture_feedback_description" = "Affiche le niveau lorsque vous interrompez le geste. Désactivez pour régler la lumière sans fenêtre ni rafraîchissement supplémentaire.";
+"reader.edge_light" = "Balayer les bords pour la luminosité";
+"reader.edge_light_short" = "Luminosité par glissement au bord";
+"reader.edge_brightness" = "Balayer le bord gauche pour la luminosité";
+"reader.edge_brightness_and_warmth" = "Régler la luminosité par balayage";
+"settings.brightness_gesture_feedback" = "Indicateur de luminosité";
+"settings.brightness_and_warmth_gesture_feedback" = "Indicateur de lumière";
+"reader.enable_page_animations" = "Animations de tourne-page";
+"reader.exit" = "Quitter Kobalt";
+"reader.home" = "Accueil";
+"reader.fail_next_native_save" = "Faire échouer la sauvegarde suivante";
+"reader.font" = "Police";
+"reader.choose_typeface" = "Choisir une police";
+"reader.close_fonts" = "Fermer les polices";
+"reader.default_font" = "Police par défaut";
+"reader.set_default_font" = "Définir par défaut";
+"reader.one_embedded_font" = "1 police intégrée";
+/* Arguments: %1 */
+"reader.embedded_fonts" = "%1 polices intégrées";
+"reader.no_embedded_fonts" = "Aucune police intégrée";
+/* Arguments: %1 */
+"reader.uses_default_font" = "Utilise %1";
+"reader.your_default_font" = "Votre police par défaut";
+/* Arguments: %1 */
+"reader.make_default_font" = "Définir %1 par défaut ?";
+"reader.make_default" = "Définir par défaut";
+"reader.default_font_instructions" = "Maintenez appuyé sur une police (y compris Polices de l'éditeur) pour en faire celle par défaut des nouveaux livres. Polices de l'éditeur utilise les polices intégrées au livre quand elles existent.";
+/* Arguments: %1 */
+"reader.already_default_font" = "%1 est déjà votre police par défaut.";
+"reader.make_default_font_description" = "Les nouveaux livres s'ouvriront avec cette police. Polices de l'éditeur utilise les polices intégrées à chaque livre quand elles existent.";
+"reader.restore_default_font_description" = "Les nouveaux livres utiliseront à nouveau Libron par défaut.";
+"reader.font_weight" = "Graisse variable :";
+"reader.font_thickness" = "Épaisseur : +";
+"reader.footer" = "Pied de page";
+"reader.front_matter" = "Pages liminaires";
+"reader.go_to_synced_position" = "Aller à la position synchronisée";
+"reader.header" = "En-tête";
+"reader.strip_padding" = "Marge interne";
+"reader.columns" = "Colonnes";
+"reader.column_spacing" = "Écart entre colonnes";
+"reader.hyphenation" = "Césure";
+"reader.justify" = "Justifier";
+"reader.keep_reading_here" = "Continuer à lire ici";
+"reader.landscape" = "Paysage";
+"reader.landscape_upside_down" = "Paysage inversé";
+"reader.line_spacing" = "Interligne : ";
+"reader.publisher_spacing" = "Éditeur";
+"settings.section_paragraphs" = "Paragraphes";
+"settings.paragraph_spacing" = "Ajustements des paragraphes";
+"settings.paragraph_spacing_summary" = "Ajuster l'espacement et l'alinéa.";
+"settings.paragraph_spacing_description" = "Éditeur conserve la mise en forme du livre ; les titres et blocs spéciaux restent inchangés. Les hachures indiquent l'espacement ajouté, et un alinéa de %1 équivaut à une hauteur de ligne (12 pt pour un texte de 12 pt). S'applique à tous les livres.";
+"settings.paragraph_gap" = "Espacement";
+"settings.paragraph_indent" = "Alinéa";
+"settings.paragraph_indent_skip_opening" = "Sans alinéa en début de chapitre ou section";
+"settings.paragraph_indent_skip_opening_description" = "Inclut les changements de scène. Le résultat dépend de la structure du fichier.";
+"settings.paragraph_adjustments_value" = "Espacement %1 · Alinéa %2";
+"reader.appearance_preview" = "Aperçu";
+"reader.text_preview_sample" = "Cette page ne contient pas de texte. Cet exemple montre le rendu de vos réglages.";
+"reader.text_preview_lifted" = "L'aperçu commence sous l'illustration pour montrer le rendu de vos réglages.";
+"reader.margins" = "Marges horizontales : ";
+"reader.vertical_margins" = "Marges verticales : ";
+/* Arguments: %1, %2 */
+"reader.menu_page_of" = "PAGE %1 SUR %2";
+"reader.menu_screen_of" = "ÉCRAN %1 SUR %2";
+"reader.new_synced_position" = "Nouvelle position synchronisée";
+"reader.older_synced_position" = "Ancienne position synchronisée";
+"reader.page_layout" = "Mise en page";
+"reader.portrait" = "Portrait";
+"reader.portrait_upside_down" = "Portrait inversé";
+"reader.publisher_fonts" = "Polices de l'éditeur";
+"reader.reader_settings" = "Réglages de lecture";
+"reader.reading" = "Lecture";
+"reader.recommended_fonts" = "Polices recommandées";
+"reader.refresh_the_screen" = "Rafraîchir l'écran";
+"reader.bookmarks" = "Annotations et signets";
+"reader.restore_appearance_defaults" = "Réinitialiser l'apparence";
+"reader.restore_appearance_defaults_prompt" = "Réinitialiser l'apparence par défaut ?";
+"reader.restore_defaults" = "Réinitialiser";
+"reader.restore_book_defaults" = "Réinitialiser le livre";
+"reader.restore_book_defaults_prompt" = "Réinitialiser les réglages du livre ?";
+"reader.restore_book_defaults_detail" = "Réinitialise police, taille, interligne, alignement, graisse et césure de ce livre selon vos réglages par défaut (ou ceux du livre si les nouveaux livres copient le précédent). Les autres livres ne changent pas. Appliqué à la fermeture des réglages.";
+"reader.book_defaults_selected" = "Réglages par défaut du livre";
+"reader.return_to_passage" = "Revenir au passage";
+"reader.follow_link" = "Suivre le lien";
+"reader.dismiss_link" = "Ignorer";
+"reader.stay_here" = "Rester ici et oublier la position";
+/* Arguments: %1 */
+"reader.return_page" = "Revenir à la page %1";
+"reader.return_screen" = "Revenir à l'écran %1";
+/* Arguments: %1 */
+"reader.jumped_from_chapter" = "Vous venez de %1";
+"reader.rotation" = "Rotation";
+"reader.search_book" = "Rechercher dans le livre";
+"reader.recent_books" = "Livres récents";
+"reader.close_recent_books" = "Fermer les livres récents";
+"reader.recent_remove_prompt" = "Retirer des livres récents ?";
+"reader.recent_remove_detail" = "« %1 » restera dans votre bibliothèque à votre position actuelle.";
+"reader.recent_remove" = "Retirer";
+"reader.recent_empty" = "Aucun autre livre à afficher.";
+"reader.recent_loading" = "Vérification des livres…";
+/* Arguments: %1 */
+"reader.counting_pages" = "Comptage des pages";
+"reader.counting_screens" = "Comptage des écrans";
+"reader.session_minutes" = "Vous lisez depuis %1 minutes";
+/* Arguments: %1 */
+"reader.today_minutes" = "Vous avez lu %1 minutes aujourd'hui";
+"reader.sideloaded_fonts" = "Polices importées";
+"reader.simulate_nickel_progress_these_controls_change_only_the_synthetic" = "Simuler la progression Nickel. Ces commandes ne modifient que le livre de test synthétique. Aucune synchronisation serveur n'est effectuée.";
+"reader.optical_size" = "Taille optique";
+"reader.text_size" = "Taille du texte : ";
+/* Arguments: %1 */
+"reader.text_size_value" = "%1 pt";
+"reader.strip_size_value" = "%1 px";
+"reader.the_orientation_sensor_is_unavailable" = "Le capteur d'orientation est indisponible";
+"reader.the_simulation_failed_no_successful_update_was_reported" = "Simulation échouée. Aucune mise à jour réussie n'a été signalée.";
+"reader.untitled_chapter" = "Chapitre sans titre";
+/* Arguments: %1 */
+"reader.warmth" = "Chaleur %1";
+/* Arguments: %1 */
+"reader.weight_value" = "+%1";
+"reader.your_reading_position_stays_the_same_the_defaults_apply_when_you_c" = "Réinitialise thème, polices d'interface, affichage et formatage de ce livre. Les autres livres conservent leurs réglages. Votre position de lecture reste inchangée. Appliqué à la fermeture des réglages.";
+
+/* reader_controller */
+"reader_controller.native_authorization_is_unavailable" = "L'autorisation native est indisponible";
+"reader_controller.native_publication_does_not_match_the_opening_request" = "La publication native ne correspond pas à la demande d'ouverture";
+"reader_controller.native_publication_service_closed" = "Le service de publication native est fermé";
+
+/* search_panel */
+"search_panel.clear_search" = "Effacer la recherche";
+"search_panel.find_a_word_or_phrase" = "Rechercher un mot ou une expression";
+/* Arguments: %1 */
+"search_panel.matches" = "%1 résultats";
+"search_panel.no_matches_found" = "Aucun résultat";
+/* Arguments: %1, %2 */
+"search_panel.page_detail" = "Page %1 : %2";
+"search_panel.screen_detail" = "Écran %1 : %2";
+"search_panel.chapter_detail" = "%1 : %2";
+"search_panel.back_to_results" = "Retour à la recherche";
+"search_panel.show_previous_results" = "Afficher les résultats précédents";
+"search_panel.return_to_original_position" = "Revenir à la position initiale";
+"search_panel.search" = "Rechercher";
+"search_panel.searching" = "Recherche…";
+
+/* settings */
+"settings.system_grayscale" = "Niveaux de gris sur toute la Kobo";
+"settings.system_grayscale_description" = "Affiche livres, couvertures, surlignages et menus en nuances de gris.";
+"settings.system_grayscale_title" = "Activer les niveaux de gris partout ?";
+"settings.system_grayscale_warning" = "Ce mode s'applique dans et hors de Kobalt jusqu'à sa désactivation, y compris l'Accueil, Mes livres et les couvertures.\n\nVos livres et couleurs de surlignage restent intacts. Le filtre couleur physique de l'écran demeure visible.";
+"settings.system_grayscale_confirm" = "Activer";
+"settings.animations_uncertain_description" = "Les animations peuvent ne fonctionner qu'en mode clair sur cet appareil. Désactivez cette option si l'affichage est incorrect.";
+"settings.animations_description" = "Les animations sont entièrement prises en charge sur cet appareil, en mode clair comme en mode sombre.";
+"settings.unsupported_caption" = "Désactivé : non pris en charge sur cet appareil.";
+"settings.unsupported_description" = "Désactivé car cette option n'est pas prise en charge sur cet appareil.";
+"settings.dark_mode" = "Mode sombre";
+"settings.night_mode_description" = "Aussi appelé mode nuit. Affiche un texte clair sur fond sombre et inverse certaines couleurs.";
+"settings.dark_mode_subtitle" = "Texte blanc sur fond noir.";
+"settings.section_opening" = "Ouverture des livres";
+"settings.section_developer" = "Développeur";
+"settings.section_power_savings" = "Économie d'énergie";
+"settings.power_savings_description" = "Choisissez comment Kobalt économise la batterie pendant la lecture.";
+"settings.power_battery" = "Batterie";
+"settings.power_optimizations" = "Optimisations d'énergie";
+"settings.power_standby" = "Veille légère";
+"settings.debug_mode" = "Mode débogage";
+"settings.debug_mode_description" = "Afficher l'onglet Débogage, les champs de débogage de l'en-tête et du pied de page, et le moteur Plus rapide.";
+"settings.opening_cover" = "Masquer la couverture à l'ouverture";
+"settings.opening_cover_description" = "Toujours afficher le logo Kobalt à l'ouverture d'un livre.";
+"settings.rendering" = "Moteur de rendu";
+"settings.rendering_description" = "Modifier cette option rechargera le livre à votre page actuelle à la fermeture des Réglages.";
+"settings.rendering_hybrid" = "Hybride";
+"settings.rendering_fast" = "Plus rapide";
+"settings.rendering_accurate" = "Plus précis";
+"settings.rendering_hybrid_description" = "Ouvre rapidement, puis met en page le reste du livre en arrière-plan.";
+"settings.rendering_fast_description" = "Met en page le chapitre actuel uniquement ; les numéros de page sont donc estimés.";
+"settings.rendering_accurate_description" = "Met en page tout le livre avant l'ouverture. Les longs livres s'ouvrent plus lentement.";
+"settings.display" = "Affichage";
+"settings.controls" = "Commandes";
+"settings.defaults" = "Valeurs par défaut";
+"settings.styling" = "Style";
+"settings.font_families" = "Polices de secours";
+/* Arguments: %1 */
+"settings.font_default_value" = "Défaut · %1";
+"settings.serif_font" = "Police serif";
+"settings.sans_font" = "Police sans-serif";
+"settings.mono_font" = "Police à chasse fixe";
+"settings.system" = "Système";
+"settings.automatic_book_opening" = "Ouvrir automatiquement dans Kobalt";
+"settings.automatic_book_opening_description" = "Utilise Kobalt par défaut pour ouvrir les livres pris en charge.";
+"settings.automatic_book_opening_off_title" = "Ouvrir les livres dans le\nlecteur intégré par défaut ?";
+"settings.automatic_book_opening_off_description" = "Les livres de Mes livres s'ouvriront dans le lecteur intégré. Pour ouvrir un livre dans Kobalt, faites un appui long dessus et choisissez Lire avec Kobalt.";
+"settings.automatic_book_opening_off" = "Utiliser le lecteur intégré";
+"settings.show_kobalt_library" = "Afficher la bibliothèque Kobalt";
+"settings.show_kobalt_library_description" = "Affiche l'onglet Kobalt et ouvre la bibliothèque à la fermeture d'un livre.";
+"settings.hide_book_on_sleep_screen" = "Masquer ce livre en veille";
+"settings.hide_book_on_sleep_screen_description" = "Masque la couverture et les infos du livre en veille ou à l'arrêt.";
+"settings.sleep_screen" = "Écran de veille et d'arrêt";
+"settings.session_timeout" = "Nouvelle session après veille";
+"settings.session_timeout_description" = "Réveiller l'appareil après ce délai démarre une nouvelle session de lecture. C'est automatique, sans fermer ni rouvrir le livre.";
+"settings.session_timeout_15" = "15 minutes";
+"settings.session_timeout_60" = "1 heure";
+"settings.session_timeout_240" = "4 heures";
+"settings.session_timeout_360" = "6 heures";
+"settings.session_timeout_720" = "12 heures";
+"settings.session_timeout_0" = "Jamais";
+"settings.session_timeout_never_description" = "Votre session en cours reprend toujours là où vous l'aviez laissée au réveil de l'appareil, même après une longue pause.";
+"settings.page_navigation" = "Navigation par page";
+"settings.long_press_duration" = "Durée d'appui long";
+"settings.long_press_hint" = "Durée de maintien sur la page pour déclencher un appui long. Augmentez-la si vous ouvrez le dictionnaire par erreur en tournant la page.";
+"settings.tap_zones" = "Zones tactiles";
+"settings.tap_left_right" = "Gauche / droite";
+"settings.tap_reversed" = "Inversé";
+"settings.tap_top_bottom" = "Haut / bas";
+"settings.tap_one_handed" = "Une main";
+"settings.tap_zones_hint" = "La zone marquée ouvre le menu.";
+"settings.tap_zones_tap_or_swipe_hint" = "Touchez la zone marquée ou balayez vers le haut ou le bas dans le tiers central de la page.";
+"settings.tap_zones_swipe_up_hint" = "Balayez vers le haut dans le tiers central pour ouvrir le menu. Les zones de tourne-page s'appliquent quand les appuis sont activés.";
+"settings.tap_zones_swipe_down_hint" = "Balayez vers le bas dans le tiers central pour ouvrir le menu. Les zones de tourne-page s'appliquent quand les appuis sont activés.";
+"settings.tap_one_handed_hint" = "Une main : touchez pour avancer, balayez pour reculer ou avancer.";
+"settings.navigation_needs_swipes" = "Choisissez un autre préréglage de zones tactiles pour désactiver les balayages.";
+"settings.section_modes" = "Modes";
+"settings.section_screen" = "Rafraîchissement d'écran";
+"settings.section_navigation" = "Navigation";
+"settings.section_links" = "Liens";
+"settings.section_annotations" = "Annotations";
+"settings.section_chapter_list" = "Liste des chapitres";
+"settings.secondary_numbers" = "Numéros de page secondaires";
+"settings.secondary_numbers_hint" = "Choisissez comment sont numérotées les pages avant et après le texte principal dans chaque livre.";
+"settings.secondary_roman" = "Romains minuscules";
+"settings.secondary_arabic" = "Chiffres arabes";
+"settings.secondary_letters" = "Lettres minuscules";
+"settings.secondary_prefixed" = "Numéros préfixés par section";
+"settings.secondary_upper_roman" = "Romains majuscules";
+/* Arguments: front-matter examples, back-matter examples */
+"settings.secondary_preview" = "Avant  %1   ·   Après  %2";
+"settings.chapter_groups" = "Chapitres repliables";
+"settings.chapter_groups_hint" = "Choisissez si les groupes de chapitres peuvent se replier et comment ils s'ouvrent.";
+"settings.chapter_groups_current" = "Section actuelle";
+"settings.chapter_groups_current_description" = "Déplier les groupes contenant le chapitre actuel (défaut).";
+"settings.chapter_groups_all" = "Tous les chapitres";
+"settings.chapter_groups_all_description" = "Déplier tous les groupes pour afficher toute la liste.";
+"settings.chapter_groups_off" = "Désactivé";
+"settings.chapter_groups_off_description" = "Afficher tous les chapitres sans boutons pour déplier ou replier.";
+"settings.section_frontlight" = "Éclairage frontal";
+"settings.section_new_books" = "Nouveau livre";
+"settings.section_book_content" = "Contenu du livre";
+"settings.section_words_letters" = "Mots et lettres";
+"settings.section_page_breaks" = "Sauts de page";
+"settings.styling_preview_same" = "Ces pages d'exemple restent identiques avec chaque option.";
+"settings.justification_tracking" = "Approche de justification";
+"settings.justification_tracking_off" = "Normale";
+"settings.justification_tracking_subtle" = "Subtile";
+"settings.justification_tracking_more" = "Marquée";
+"settings.widows_orphans" = "Veuves et orphelines";
+"settings.widows_orphans_description" = "Une ligne isolée peut apparaître en haut ou en bas d'une page. L'éviter peut laisser un espace en bas de la page précédente.";
+"settings.widows_orphans_publisher" = "Éditeur";
+"settings.widows_orphans_avoid" = "Éviter les deux";
+"settings.widows_orphans_allow" = "Autoriser les deux";
+"settings.section_reading_menu" = "Menu de lecture";
+"settings.section_feature_visibility" = "Affichage des fonctions";
+"settings.section_system_integration" = "Intégration système";
+"settings.publisher_page_numbers" = "Toujours afficher les pages de l'éditeur";
+"settings.publisher_page_numbers_description" = "Utiliser la pagination de l'édition imprimée quand elle est disponible.";
+"settings.sideloaded_fonts_first" = "Polices importées en premier";
+"settings.sideloaded_fonts_first_description" = "Afficher vos propres polices avant les polices recommandées dans chaque sélecteur.";
+"settings.fine_typography" = "Plus d'options taille et interligne";
+"settings.fine_typography_description" = "Ajustez la taille par pas de 0,25 pt et réduisez l'interligne jusqu'à 80 %.";
+"settings.section_nitpicks" = "Peaufinage";
+"settings.nitpicks_progress" = "Progression et temps restant";
+"settings.nitpicks_page_numbers" = "Numéros de page";
+"settings.nitpicks_startup" = "Démarrage";
+"settings.nitpicks_typography" = "Typographie";
+"settings.nitpicks_description" = "Réglez Kobalt exactement selon vos préférences.";
+"settings.menu_gesture" = "Ouvrir le menu de lecture";
+"settings.menu_gesture_hint" = "Commencez les balayages dans le tiers central de la page.";
+"settings.menu_gesture_tap" = "Appui";
+"settings.menu_gesture_tap_default" = "Appui (défaut)";
+"settings.menu_gesture_swipe_up" = "Balayer vers le haut";
+"settings.menu_gesture_swipe_down" = "Balayer vers le bas";
+"settings.menu_gesture_tap_or_swipe" = "Appui ou balayage";
+"settings.disable_warmth_swipes" = "Désactiver le réglage de chaleur";
+"settings.disable_warmth_swipes_description" = "Balayer le bord droit ne modifie plus la chaleur d'éclairage.";
+"settings.swipe_limits" = "Limites de balayage";
+"swipe_limits.title" = "Limites de balayage";
+"swipe_limits.description" = "Définissez où s'arrêtent les balayages sur les bords. Une fois la limite atteinte, balayez de nouveau pour la dépasser.";
+"swipe_limits.description_brightness" = "Définissez où s'arrête le balayage de luminosité. Une fois la limite atteinte, balayez de nouveau pour la dépasser.";
+"swipe_limits.lowest" = "Min";
+"swipe_limits.highest" = "Max";
+"swipe_limits.lowest_brightness" = "Luminosité minimale";
+"swipe_limits.highest_brightness" = "Luminosité maximale";
+"swipe_limits.lowest_warmth" = "Chaleur minimale";
+"swipe_limits.highest_warmth" = "Chaleur maximale";
+/* Arguments: %1 lowest allowed percentage; %2 highest allowed percentage. */
+"swipe_limits.enter_value" = "Saisissez un pourcentage entre %1 et %2.";
+"swipe_limits.set" = "Définir";
+"settings.ignore_inactive_reading_time" = "Ignorer le temps d'inactivité";
+"settings.ignore_inactive_reading_time_description" = "Met en pause le minuteur de Kobalt lorsque le menu de lecture ou les Réglages sont ouverts.";
+"settings.never_ask_to_finish" = "Ne pas demander si terminé";
+"settings.never_ask_to_finish_description" = "Garde tous les livres « en cours » en atteignant la dernière page ou à la fermeture.";
+"settings.immediately_save_highlight" = "Enregistrer le surlignage aussitôt";
+"settings.immediately_save_highlight_description" = "Levez le doigt pour enregistrer avec la dernière couleur et le dernier style.";
+"settings.section_sleep" = "Veille et énergie";
+"settings.section_power" = "Gestion de l'énergie";
+"settings.wifi_power_saver" = "Économie d'énergie Wi-Fi";
+"settings.wifi_power_saver_description" = "Désactive le Wi-Fi en veille, sauf si le Bluetooth est actif ou qu'une synchro en a besoin.";
+"settings.navigation_taps_and_swipes" = "Balayages et appuis";
+"settings.navigation_taps_and_swipes_description" = "Défaut";
+"settings.navigation_taps_only" = "Appuis seuls";
+"settings.navigation_taps_only_description" = "Touchez les zones de tourne-page pour changer de page.";
+"settings.navigation_swipes_only" = "Balayages seuls";
+"settings.navigation_swipes_only_description" = "Balayez vers la gauche ou la droite pour changer de page.";
+"settings.navigation_buttons_only" = "Boutons physiques seuls";
+"settings.navigation_buttons_only_description" = "Utilisez les boutons de tourne-page pour changer de page.";
+"settings.navigation_choice" = "Mode de navigation";
+"settings.swipe_direction" = "Sens de balayage";
+"settings.reverse_swipe_direction" = "Inverser le sens de balayage";
+"settings.reverse_swipe_direction_hint" = "S'applique quand les balayages de page sont activés. Ne modifie ni les appuis ni les boutons.";
+"settings.navigation_menu_hint" = "Ouvrez le menu depuis le centre de la page ou touchez le titre.";
+"settings.sleep_stock" = "Écran de veille Kobo";
+"settings.sleep_stock_description" = "Utilise l'écran de veille standard de Kobo.";
+"settings.sleep_cover" = "Kobalt avec couverture";
+"settings.sleep_cover_description" = "Affiche la couverture du livre et l'indicateur de veille choisi.";
+"settings.sleep_page" = "Kobalt avec page de lecture";
+"settings.sleep_page_description" = "Assombrit la page actuelle et affiche l'indicateur de veille choisi.";
+"settings.sleep_overlay" = "Kobalt avec PNG sur le texte";
+"settings.sleep_overlay_description" = "Assombrit la page et affiche votre PNG sous l'indicateur de veille. Ajoutez vos PNG transparents dans .adds/kobalt/screensaver ou .adds/screensaver.";
+"settings.sleep_tile" = "Indicateur de veille";
+"settings.sleep_tile_none" = "Aucun";
+"settings.sleep_tile_none_description" = "Affiche l'image de veille sans indicateur d'état.";
+"settings.sleep_tile_card" = "Carte";
+"settings.sleep_tile_card_description" = "Une carte en bas à gauche.";
+"settings.sleep_tile_bookmark" = "Signet";
+"settings.sleep_tile_bookmark_description" = "Un ruban suspendu en haut indiquant le pourcentage lu.";
+"sleep.sleeping" = "En veille";
+"sleep.powered_off" = "Éteint";
+"sleep.charging" = "En charge";
+"sleep.charged" = "Chargé";
+/* Arguments: %1 */
+"sleep.percent_read" = "%1 lu";
+/* Arguments: %1 */
+"sleep.time_left" = "%1 restant";
+"sleep.read" = "lu";
+/* Arguments: %1 status, %2 battery percentage */
+"sleep.state_with_battery" = "%1 (%2)";
+"sleep.goodnight" = "Bonne nuit";
+/* Arguments: %1 battery percentage */
+"sleep.battery_charged" = "Chargé à %1";
+"sleep.greeting_title" = "Message de nuit";
+"sleep.greeting_hint" = "Affiché sur l'écran de veille Nuit à la place de Bonne nuit. Laissez vide pour utiliser Bonne nuit.";
+/* Arguments: %1 percentage, %2 book title */
+"sleep.missing_cover" = "?";
+"sleep.private_book" = "votre livre";
+"sleep.percent_through" = "%1 de %2";
+"sleep.now_reading" = "En cours";
+"sleep.read_label" = "Lu";
+"sleep.today" = "Aujourd'hui";
+"sleep.battery" = "Batterie";
+"sleep.of_reading" = "de lecture";
+"sleep.time_remaining_in_book" = "Temps restant\ndans ce livre";
+/* Arguments: %1 */
+"sleep.today_minutes" = "%1 min";
+/* Arguments: %1 hours, %2 minutes */
+"sleep.today_hours" = "%1h %2m";
+"sleep.letter_heading" = "Coin lecture";
+"sleep.letter_greeting" = "Cher lecteur,";
+/* Arguments: %1 percentage with its sign, %2 book title, %3 the chapter clause or nothing */
+"sleep.letter_progress" = "Je me suis endormi. Vous en étiez à %1 de %2%3.";
+/* Arguments: %1 percentage with its sign, %2 book title, %3 the chapter clause or nothing */
+"sleep.letter_progress_off" = "Je me suis éteint. Vous en étiez à %1 de %2%3.";
+/* Arguments: %1 chapter title */
+"sleep.letter_chapter" = ", dans « %1 »";
+/* Arguments: %1 book title */
+"sleep.letter_finished" = "Je me suis endormi. Vous avez terminé %1.";
+/* Arguments: %1 book title */
+"sleep.letter_finished_off" = "Je me suis éteint. Vous avez terminé %1.";
+/* Arguments: %1 duration */
+"sleep.letter_remaining" = "Il vous reste environ %1 de lecture.";
+"sleep.letter_charging" = "Je recharge en attendant.";
+/* Arguments: %1 percentage with its sign */
+"sleep.letter_battery" = "La batterie est à %1.";
+"sleep.letter_wake" = "Appuyez sur le bouton marche/arrêt pour reprendre ce livre.";
+"sleep.letter_restart" = "Appuyez sur le bouton marche/arrêt pour me rallumer.";
+"sleep.letter_closing" = "Bien à vous,";
+"sleep.gallery_title" = "Écran de veille et d'arrêt";
+"sleep.design_stock" = "Origine";
+"sleep.design_bookmark" = "Signet";
+"sleep.design_card" = "Carte";
+"sleep.design_cover" = "Couverture seule";
+"sleep.design_seal" = "Sceau";
+"sleep.design_medallion" = "Tampon";
+"sleep.design_pill" = "Pastille";
+"sleep.design_caption" = "Légende";
+"sleep.design_widgets" = "Widgets";
+"sleep.design_framed" = "Encadré";
+"sleep.design_night" = "Nuit";
+"sleep.design_ring" = "Anneau";
+"sleep.design_lines" = "Lignes";
+"sleep.design_letter" = "Lettre";
+"sleep.design_page" = "Page de lecture";
+"sleep.design_overlay" = "PNG sur texte";
+"sleep.design_custom" = "Personnalisé";
+"sleep.edit_custom" = "Personnalisé…";
+"sleep.custom_title" = "Personnalisation";
+"sleep.custom_editing" = "Écran";
+"sleep.custom_background" = "Arrière-plan";
+"sleep.custom_status" = "État";
+"sleep.custom_same" = "Même écran pour la veille et l'arrêt";
+"sleep.custom_same_description" = "Désactivez cette option pour choisir un autre écran lorsque l'appareil est éteint.";
+"sleep.backdrop_cover" = "Couverture";
+"sleep.backdrop_page" = "Page de lecture";
+"sleep.backdrop_overlay" = "PNG sur page";
+"sleep.backdrop_wallpaper" = "Fond d'écran";
+"sleep.backdrop_plain" = "Uni";
+"sleep.status_none" = "Aucun";
+"sleep.status_random" = "État aléatoire";
+"sleep.wallpaper_random" = "Fond aléatoire";
+"sleep.wallpaper_help_title" = "Fonds d'écran";
+"sleep.wallpaper_help" = "Copiez des images PNG ou JPEG dans .adds/kobalt/wallpapers sur votre appareil. Choisissez-en une dans Arrière-plan, ou sélectionnez Fond aléatoire pour changer à chaque mise en veille.";
+/* Arguments: %1 choice, %2 position, %3 count */
+"sleep.step_count" = "%1 (%2 sur %3)";
+/* Arguments: %1 sleep screen name */
+"sleep.arrange_title" = "Position (%1)";
+/* Arguments: %1 sleep screen name in lowercase */
+"sleep.arrange_hint" = "Touchez une zone en pointillés pour déplacer : %1.";
+"sleep.arrange_book_only" = "Uniquement pour ce livre";
+"sleep.arrange_book_only_description" = "S'applique uniquement à ce livre.";
+"sleep.place_top_left" = "En haut à gauche";
+"sleep.place_top_right" = "En haut à droite";
+"sleep.place_bottom_left" = "En bas à gauche";
+"sleep.place_bottom_right" = "En bas à droite";
+"sleep.place_left" = "À gauche";
+"sleep.place_right" = "À droite";
+"sleep.place_top" = "En haut";
+"sleep.place_bottom" = "En bas";
+"settings.about" = "À propos";
+"settings.debug" = "Débogage";
+"debug.section_caches" = "Caches";
+"debug.evict_cache" = "Vider le cache du livre";
+"debug.evict_cache_description" = "Supprime la mise en page en cache de ce livre et le ferme. Votre position, vos signets et vos annotations restent intacts.";
+"debug.evict_cache_title" = "Vider le cache du livre ?";
+"debug.evict_cache_confirm_description" = "Le livre va se fermer. Kobalt l'analysera et le remettra en page à la prochaine ouverture.";
+"debug.evict" = "Vider";
+"debug.clear_caches" = "Vider tous les caches";
+"debug.clear_caches_description" = "Supprime les mises en page en cache et les vignettes, puis ferme le livre actuel. Vos données de lecture ne sont pas effacées.";
+"debug.clear_caches_title" = "Vider tous les caches ?";
+"debug.clear_caches_confirm_description" = "Le livre va se fermer. Chaque livre sera de nouveau analysé et mis en page à sa prochaine ouverture.";
+"debug.clear" = "Vider";
+"debug.section_diagnostics" = "Diagnostics";
+"debug.detailed_diagnostics" = "Diagnostics détaillés";
+"debug.detailed_diagnostics_description" = "Enregistre les temps d'exécution et les tâches en arrière-plan dans le journal. Prend effet aussitôt et reste actif après redémarrage.";
+"debug.detailed_diagnostics_fixed" = "Cette version enregistre toujours les temps d'exécution et les tâches en arrière-plan dans le journal.";
+"debug.clear_log" = "Effacer le journal";
+"debug.section_device" = "Appareil";
+"debug.version" = "Version";
+"debug.qt" = "Qt";
+"debug.firmware" = "Micrologiciel";
+"debug.cores" = "Cœurs du processeur";
+"debug.cores_value" = "%1 sur %2 actifs";
+"debug.storage" = "Espace libre";
+"debug.storage_value" = "%1 libre, caches %2";
+"settings.battery_information" = "Informations batterie";
+"settings.battery_information_description" = "Voyez ce qui consomme votre batterie et son autonomie estimée.";
+"debug.battery_since_start" = "Depuis le démarrage";
+"debug.battery_since_unplug" = "Depuis le débranchement";
+"debug.battery_history" = "Utilisation globale";
+"debug.battery_timeline" = "24 dernières heures";
+"debug.battery_less_than" = "<%1";
+"debug.battery_now" = "Maintenant";
+/* Argument: elapsed time */
+"debug.battery_ago" = "Il y a %1";
+"debug.battery_used" = "Utilisé";
+"debug.battery_per_hour" = "Par heure";
+"debug.battery_home" = "Écran d'accueil";
+"debug.battery_builtin" = "Lecteur intégré";
+"debug.battery_store" = "Boutique";
+"debug.battery_other" = "Autre";
+"debug.battery_estimates" = "Estimations d'autonomie";
+"debug.battery_estimate_intro" = "Selon votre utilisation sur les…";
+"debug.battery_observed" = "Sur batterie";
+/* Average daily battery drain. Argument: %1 percentage */
+"debug.battery_daily" = "%1 par jour";
+/* Remaining time on this charge. Argument: %1 duration */
+"debug.battery_left" = "%1 restants";
+/* Reading time within the remaining charge. Argument: %1 duration */
+"debug.battery_reading_left" = "%1 de lecture";
+"debug.battery_day" = "48 heures";
+"debug.battery_week" = "7 jours";
+"debug.battery_month" = "30 jours";
+/* Forecast detail title. Argument: %1 time period */
+"debug.battery_period" = "Derniers %1";
+/* Days and hours of battery use. Arguments: %1, %2 */
+"debug.battery_days" = "%1j %2h";
+/* Hours of battery use. Argument: %1 hours */
+"debug.battery_hours" = "%1h";
+"debug.battery_standby" = "Veille légère";
+"debug.battery_sleep" = "Veille";
+"debug.battery_mixed" = "Usage mixte";
+"debug.battery_empty" = "En attente de mesures";
+"debug.battery_kobalt_detail" = "Inclut le lecteur Kobalt, la bibliothèque et les réglages, écran visible. Un tiret indique qu'aucune baisse n'a pu être mesurée.";
+"debug.battery_home_detail" = "Temps passé sur l'Accueil de votre Kobo, y compris les livres récents et les recommandations.";
+"debug.battery_builtin_detail" = "Temps passé dans le lecteur intégré de la Kobo. Les livres ouverts avec Kobalt sont comptés sous Kobalt.";
+"debug.battery_store_detail" = "Temps passé dans la Boutique Kobo ou Découvrir. Les écrans non reconnus comptent sous Autre.";
+"debug.battery_other_detail" = "Temps passé ailleurs sur la Kobo (Mes livres, Réglages) ou sur des écrans non reconnus par Kobalt.";
+"debug.battery_standby_detail" = "Votre Kobo peut se mettre en pause entre deux pages, écran visible. Ce temps compte pour l'écran actif. Les anciens relevés le comptaient à part.";
+"debug.battery_sleep_detail" = "Temps entre l'écran de veille et le réveil, pauses comprises, afin de ne compter cette durée qu'une seule fois.";
+"debug.battery_mixed_detail" = "Si aucune activité ne représente au moins 95 % du temps entre deux baisses, la perte est comptée ici. Le temps reste réparti par activité.";
+/* Arguments: %1 time period, %2 total time left, %3 reading time */
+"debug.battery_estimate_detail" = "Au rythme des derniers %1, il vous reste environ %2, dont %3 de lecture.";
+/* Arguments: %1 time period, %2 total time left */
+"debug.battery_runtime_detail" = "Au rythme des derniers %1, il vous reste environ %2. Davantage de lecture est nécessaire pour affiner cette part.";
+"debug.battery_estimate_empty" = "Pas encore assez de temps écoulé pour des estimations fiables.";
+"debug.battery_reading_detail" = "Inclut tout temps passé livre ouvert dans les deux lecteurs, pauses comprises. La veille et la charge ne comptent pas.";
+/* Arguments: %1 duration on battery, %2 average percentage per day */
+"debug.battery_observations" = "%1 sur batterie · %2 par jour";
+"debug.battery_overall" = "Global";
+"debug.battery_previous" = "Sessions précédentes";
+/* Battery use in one period. Arguments: %1 period, %2 percentage, %3 duration */
+"debug.battery_period_usage" = "%1 · %2 utilisés en %3";
+/* Battery use without an activity duration. Arguments: %1 period, %2 percentage */
+"debug.battery_period_drop" = "%1 · %2 utilisés";
+"debug.unknown" = "Inconnu";
+"debug.section_radios" = "Radios simulées";
+"debug.radio_host" = "Hôte radio";
+"debug.radio_host_description" = "Simule les radios d'un appareil. Versions bureau uniquement.";
+"debug.radio_none" = "Aucun contrôle radio";
+"debug.radio_none_description" = "Comme Android. Le bouton Wi-Fi et Bluetooth est masqué.";
+"debug.radio_kobo4" = "Kobo 4.x";
+"debug.radio_kobo4_description" = "Activer le Bluetooth active le Wi-Fi.";
+"debug.radio_kobo4_no_bluetooth" = "Kobo 4.x sans Bluetooth";
+"debug.radio_kobo4_no_bluetooth_description" = "Wi-Fi uniquement.";
+"debug.radio_kobo6" = "Kobo 6.x";
+"debug.radio_kobo6_description" = "Le Wi-Fi et le Bluetooth sont séparés.";
+"debug.slow_radios" = "Changements radio lents";
+"debug.slow_radios_description" = "Ajoute un délai de 3 secondes aux bascules radio pour tester l'état de chargement.";
+"settings.edge_light_description" = "Balayez vers le haut ou le bas sur le bord gauche pour la luminosité, et sur le bord droit pour la chaleur.";
+"settings.edge_brightness_description" = "Balayez vers le haut ou le bas sur le bord gauche pour la luminosité.";
+
+/* finish */
+"finish.dont_ask_again" = "Ne plus demander pour ce livre";
+"finish.prompt" = "Avez-vous terminé ce livre ?";
+"finish.still_reading" = "En cours de lecture";
+"finish.mark_finished" = "Marquer comme terminé";
+
+/* sync */
+"sync.title" = "Position synchronisée";
+"sync.after" = "La synchronisation est terminée. La dernière fois, vous étiez plus loin dans ce livre. Voulez-vous y aller ?";
+"sync.before" = "La synchronisation est terminée. La dernière fois, vous étiez moins loin dans ce livre. Voulez-vous y revenir ?";
+"sync.finished" = "L'état synchronisé indique ce livre comme terminé.";
+"sync.position_unavailable" = "La position synchronisée est introuvable. Votre position de lecture n'a pas changé.";
+"sync.same" = "La position synchronisée correspond à votre page actuelle. Voulez-vous quand même appliquer l'état synchronisé ?";
+"sync.unlocated" = "Une position synchronisée plus récente est disponible, mais elle n'a pas pu être comparée à votre position actuelle.";
+
+
+"navigation.chapters" = "CHAPITRES";
+"navigation.seek" = "NAVIGUER";
+"navigation.text" = "TEXTE";
+"navigation.layout" = "MISE EN PAGE";
+"navigation.light" = "LUMINOSITÉ";
+"navigation.stats" = "STATS";
+"navigation.search" = "RECHERCHER";
+"navigation.annotate" = "ANNOTER";
+"navigation.bookmarks" = "SIGNETS";
+"navigation.annotations" = "ANNOTATIONS";
+"navigation.zen" = "ZEN";
+"zen.reading_stats" = "Statistiques de lecture";
+"zen.this_session" = "Cette session";
+"zen.pages_turned" = "Pages tournées";
+"zen.chapter_left" = "Reste du chapitre";
+"zen.hours" = "h";
+"zen.minutes" = "min";
+
+/* Arguments: %1, %2 */
+"navigation.page_count" = "%1 sur %2";
+
+/* search_panel */
+/* Arguments: %1 */
+"search_panel.empty_query" = "Aucun résultat pour « %1 »";
+/* Arguments: %1 */
+"search_panel.page_number" = "Page %1";
+"reader.screen_number" = "Écran %1";
+
+"settings.asks_first" = "CONFIRMATION";
+"bookmarks.title" = "Signets";
+"bookmarks.close" = "Fermer les signets";
+"bookmarks.empty" = "Aucun signet";
+"bookmarks.empty_hint" = "Touchez le coin supérieur droit d'une page pour y placer un signet.";
+"bookmarks.load_failed" = "Impossible de charger vos signets. L'édition est désactivée. Rouvrez ce livre pour réessayer.";
+"bookmarks.save_failed" = "Impossible d'enregistrer les signets. Ils n'ont pas changé. Vérifiez l'espace libre et réessayez.";
+"bookmarks.previous" = "Signets précédents";
+"bookmarks.next" = "Signets suivants";
+"bookmarks.remove" = "Retirer le signet";
+"bookmarks.remove_prompt" = "Retirer le signet ?";
+"bookmarks.remove_pinned_prompt" = "Retirer le signet épinglé ?";
+"bookmarks.remove_description" = "Le signet sera retiré de ce livre.";
+"bookmarks.remove_pinned_description" = "Le signet et son raccourci seront retirés de ce livre.";
+"bookmarks.add_current" = "Ajouter un signet ici";
+"bookmarks.remove_current" = "Retirer le signet actuel";
+/* Arguments: %1, %2 */
+"bookmarks.remove_detail" = "Page %1 · %2";
+"bookmarks.remove_screen_detail" = "Écran %1 · %2";
+"settings.page_turn_refresh_strength" = "Intensité du rafraîchissement";
+"settings.refresh_strength_standard" = "Standard";
+"settings.refresh_strength_strong" = "Forte";
+"settings.refresh_strength_standard_description" = "Utiliser le rafraîchissement habituel au tourne-page.";
+"settings.refresh_strength_strong_description" = "Utiliser un rafraîchissement plus marqué quand c'est pris en charge. L'écran peut clignoter plus souvent.";
+"settings.refresh_smart" = "Intelligent";
+/* Arguments: %1 */
+"settings.refresh_smart_description" = "En début de chapitre, au plus une fois tous les %1 tourne-pages.";
+"settings.refresh_every_page" = "Chaque page";
+"settings.refresh_every_chapter" = "Chaque chapitre";
+/* Arguments: %1 */
+"settings.refresh_every_pages" = "Toutes les %1 pages";
+"settings.refresh_manually" = "Manuellement";
+"settings.refresh_manually_description" = "Touchez le milieu de la page deux fois : une pour ouvrir le menu, une pour le fermer.";
+
+/* Kobalt views. Captions are drawn in capitals, so these values use sentence case. */
+/* Arguments: %1 */
+"bookmarks.summary" = "Signets · %1";
+/* Arguments: %1 */
+"acknowledgments.projects" = "%1 projets";
+/* Arguments: %1 */
+"chapter_contents.summary" = "Sommaire · %1 chapitres";
+"chapter_contents.summary_one" = "Sommaire · 1 chapitre";
+"chapter_contents.page" = "Page";
+"chapter_contents.location" = "Position";
+"chapter_contents.chapters" = "Chapitres";
+"chapter_contents.close" = "Fermer les chapitres";
+/* Arguments: %1 */
+"dictionary_panel.no_definition_for" = "Aucune définition trouvée pour « %1 ».";
+"dictionary_panel.try_another_dictionary" = "Modifiez la recherche ci-dessus ou choisissez un autre dictionnaire.";
+"dictionary_panel.try_another_word" = "Modifiez la recherche ci-dessus pour essayer un autre mot.";
+"dictionaries.download" = "Télécharger";
+"dictionaries.download_title" = "Télécharger %1 ?";
+"dictionaries.wifi_title" = "Se connecter au Wi-Fi ?";
+"dictionaries.wifi_description" = "Le téléchargement du dictionnaire n'a pas pu se connecter.";
+"dictionaries.wifi_download" = "Activer le Wi-Fi et télécharger";
+"dictionaries.wifi_failed" = "Impossible de se connecter au Wi-Fi. Vérifiez que le mode avion est désactivé et qu'un réseau enregistré est disponible.";
+"dictionaries.download_description" = "Téléchargement de %1.\nCe dictionnaire est sous licence %2.";
+"search_panel.search_this_book" = "Rechercher dans ce livre";
+"search_panel.search_hint" = "Touchez Rechercher sur le clavier pour lancer.";
+"search_panel.options" = "Options de recherche";
+"search_panel.whole_words" = "Mots entiers uniquement";
+"search_panel.match_case" = "Respecter la casse";
+"search_panel.no_matches_hint" = "Vérifiez l'orthographe ou essayez plus court.";
+/* Arguments: %1, %2 */
+"search_panel.page_chapter" = "Page %1 · %2";
+"search_panel.screen_chapter" = "Écran %1 · %2";
+/* Arguments: %1, %2 */
+"stats.contents_position" = "Sommaire · %1 sur %2";
+/* Arguments: %1, %2 */
+"stats.page_of" = "Page %1 sur %2";
+"stats.screen_of" = "Écran %1 sur %2";
+"stats.chapter" = "Chapitre";
+"stats.book" = "Livre";
+"stats.session" = "Session";
+"stats.pages_left" = "pages restantes";
+"stats.screens_left" = "écrans restants";
+"stats.page_left" = "page restante";
+"stats.screen_left" = "écran restant";
+"stats.minutes" = "min";
+/* %1: Page turns in the current reading session. */
+"stats.page_turn" = "%1 tourne-page";
+"stats.page_turns" = "%1 tourne-pages";
+/* Arguments: %1 */
+"stats.words" = "%1 mots";
+/* The current chapter's word total below the Stats chart. %1 is its number in the contents, %2 the total such as "6,500 words". Arguments: %1, %2 */
+"stats.chapter_words" = "Chapitre %1 · %2";
+/* The same, for a position before the contents. %1 is the total. Arguments: %1 */
+"stats.this_chapter_words" = "Ce chapitre · %1";
+/* The book's word total below the Stats chart. Arguments: %1 */
+"stats.count_words_in" = "Statistiques pour";
+"stats.count_words_in_title" = "Statistiques du livre";
+"stats.scope_hint" = "Choisissez les parties incluses dans les totaux de pages, de mots et de temps de lecture. S'applique à tous les livres.";
+"stats.scope_main" = "Texte principal";
+"stats.scope_main_hint" = "Du début à la fin marqués dans Chapitres ou fournis par le livre.";
+"stats.scope_volume" = "Volume entier";
+"stats.scope_volume_hint" = "Inclure les pages liminaires, les annexes et tous les livres du volume.";
+"stats.main_words" = "Texte principal · %1";
+"stats.volume_words" = "Volume · %1";
+"stats.last_chapter" = "Dernier chapitre";
+"stats.counting" = "Comptage des mots…";
+/* Arguments: %1 */
+"stats.time_left" = "≈ %1 restant";
+/* Arguments: %1 */
+"stats.duration_minutes" = "%1 min";
+/* Arguments: %1 */
+"stats.approximate_time" = "≈ %1";
+/* Arguments: %1, %2 */
+"stats.duration_hours" = "%1 h %2 min";
+/* Arguments: %1, %2 */
+"stats.duration_clock" = "%1:%2";
+/* Activity: the reading history behind Stats. */
+"activity.title" = "Activité";
+/* The page of one book in Activity. */
+"activity.book_title" = "Activité du livre";
+"activity.copies" = "Exemplaires du livre";
+"activity.copies_count" = "%1 exemplaires";
+"activity.hidden_title" = "Livres masqués";
+/* The row at the end of Books that opens the hidden books. */
+"activity.hidden_books" = "Livres masqués";
+/* The band over the hidden books' list. */
+"activity.hidden" = "Masqué";
+"activity.hide_book" = "Masquer des livres";
+"activity.show_book" = "Afficher dans Livres";
+"activity.delete_book" = "Supprimer l'activité";
+"activity.delete_title" = "Supprimer l'activité de lecture ?";
+/* Arguments: %1 is the book's title. */
+"activity.delete_detail" = "Toutes les sessions de « %1 » seront supprimées et leur durée retirée de vos totaux quotidiens et séries. Cette action est irréversible.";
+"activity.delete_confirm" = "Supprimer";
+"activity.close" = "Fermer l'activité";
+/* The alert the first time Activity opens. */
+"activity.welcome_title" = "Bienvenue dans Activité";
+"activity.welcome_description" = "Activité mesure uniquement le temps de lecture dans Kobalt sur cet appareil. Vos séries et totaux reposent sur ces sessions. L'historique ne se synchronise pas entre appareils.";
+"activity.loading" = "Chargement de l'historique…";
+"activity.unavailable" = "L'historique de lecture est indisponible pour le moment.";
+"activity.change_not_saved" = "Impossible d'enregistrer la modification de votre historique.";
+"activity.empty" = "Votre temps de lecture apparaîtra ici après votre première session.";
+"activity.no_books" = "Les livres que vous lisez apparaissent ici.";
+"activity.tab_overview" = "APERÇU";
+"activity.tab_calendar" = "CALENDRIER";
+"activity.tab_books" = "LIVRES";
+"activity.tab_records" = "RECORDS";
+/* The Activity row in Stats: today's reading. */
+"activity.row_started" = "Lecture commencée";
+/* Arguments: %1 */
+"activity.row_minutes" = "%1 min aujourd'hui";
+/* Hours and minutes read today. Arguments: %1, %2 */
+"activity.row_hours" = "%1h %2m aujourd'hui";
+/* Today's reading and the streak in days. Arguments: %1, %2 */
+"activity.row_streak" = "%1 · série de %2 j";
+/* Hours and minutes in a small place, such as "1 h 04". Arguments: %1, %2 */
+"activity.duration_short" = "%1 h %2";
+"activity.hours_unit" = "h";
+/* Minutes in a narrow calendar day. Arguments: %1 */
+"activity.duration_compact_minutes" = "%1m";
+/* Hours and minutes in a narrow calendar day, such as "1h04". Arguments: %1, %2 */
+"activity.duration_compact_hours" = "%1h%2";
+/* Whole hours on a chart scale, such as "2 h". Arguments: %1 */
+"activity.duration_hours" = "%1 h";
+/* The unit beside a number of hours when minutes follow, such as "h 10 min". Arguments: %1 */
+"activity.hours_minutes_unit" = "h %1 min";
+"activity.hours" = "heures";
+"activity.today" = "Aujourd'hui";
+"activity.streak" = "Série";
+"activity.day" = "jour";
+"activity.days" = "jours";
+/* Arguments: %1 */
+"activity.best_streak" = "Record : %1 jours";
+/* Arguments: %1 */
+"activity.best_streak_one" = "Record : %1 jour";
+"activity.best_yet" = "Votre record";
+"activity.no_reading_today" = "Aucune lecture aujourd'hui";
+/* Arguments: %1 */
+"activity.session_count" = "%1 session";
+/* Arguments: %1 */
+"activity.sessions_count" = "%1 sessions";
+/* Arguments: %1 */
+"activity.book_count" = "%1 livre";
+/* Arguments: %1 */
+"activity.books_count" = "%1 livres";
+"activity.this_week" = "Cette semaine";
+"activity.all_time" = "Depuis le début";
+/* Arguments: %1 */
+"activity.since" = "Depuis le %1";
+"activity.reading" = "En cours";
+/* The average reading time per day. Arguments: %1 */
+"activity.per_day" = "≈ %1 / jour";
+"activity.finished" = "Terminé";
+"activity.book" = "livre";
+"activity.books_unit" = "livres";
+/* Arguments: %1 */
+"activity.in_progress" = "%1 en cours";
+"activity.sessions" = "Sessions";
+/* Arguments: %1 */
+"activity.average" = "%1 en moyenne";
+"activity.days_read" = "Jours lus";
+/* Arguments: %1 */
+"activity.of_days" = "sur %1 jours";
+/* Arguments: %1 */
+"activity.of_days_one" = "sur %1 jour";
+"activity.saved_words" = "Mots enregistrés";
+/* Arguments: %1 */
+"activity.this_week_count" = "%1 cette semaine";
+"activity.books" = "Livres";
+/* Arguments: %1 */
+"activity.this_month_count" = "%1 ce mois-ci";
+"activity.longest" = "Plus longue";
+"activity.this_month" = "Ce mois-ci";
+/* Reading days of the days in the month so far. Arguments: %1, %2 */
+"activity.days_of" = "%1 sur %2 jours";
+/* Arguments: %1, %2 */
+"activity.days_of_one" = "%1 sur %2 jour";
+"activity.less" = "Moins";
+"activity.more" = "Plus";
+/* Arguments: %1 */
+"activity.day_read" = "%1 jour lu";
+/* Arguments: %1 */
+"activity.days_read_count" = "%1 jours lus";
+"activity.finished_mark" = "Terminé";
+"activity.time_read" = "Temps de lecture";
+"activity.to_finish" = "Pour finir";
+"activity.last_read" = "Dernière lecture";
+/* The date the book may be finished at the recent pace. Arguments: %1 */
+"activity.around" = "≈ vers le %1";
+"activity.estimate" = "≈ à votre rythme";
+"activity.finish_needs_reading" = "Lisez davantage pour estimer la fin";
+"activity.progress" = "Progression";
+/* Arguments: %1 */
+"activity.started" = "Commencé le %1";
+/* Chart label and value. Arguments: %1, %2 */
+"activity.chart_value" = "%1 : %2";
+/* Dates with the same reading time. Arguments: %1, %2 */
+"activity.chart_dates" = "Du %1 au %2";
+/* Reading time below one minute. */
+"activity.under_minute" = "Moins d'une minute";
+/* Estimated finish date on the book progress chart. Arguments: %1 */
+"activity.projected_finish" = "Fin estimée : %1";
+"activity.time_per_day" = "Temps par jour";
+"activity.at_recent_pace" = "à votre rythme récent";
+/* A session's progress, such as "21% → 22%". Arguments: %1, %2 */
+"activity.range" = "%1 → %2";
+/* Arguments: %1 */
+"activity.today_at" = "Aujourd'hui, %1";
+/* Arguments: %1 */
+"activity.yesterday_at" = "Hier, %1";
+"activity.when_you_read" = "Quand vous lisez";
+/* The busiest two hours of the day. Arguments: %1, %2 */
+"activity.mostly" = "Surtout %1 – %2";
+"activity.records" = "Records";
+"activity.longest_session" = "Plus longue session";
+"activity.most_in_day" = "Record quotidien";
+"activity.longest_streak" = "Plus longue série";
+"activity.milestones" = "Paliers";
+/* Arguments: %1, %2 */
+"activity.progress_of" = "%1 / %2";
+"activity.milestone_first_book" = "Premier livre";
+"activity.milestone_books" = "Livres";
+"activity.milestone_hours" = "Heures";
+"activity.milestone_streak" = "Jours de suite";
+"activity.milestone_days_read" = "Jours lus";
+"activity.all_milestones" = "Tous les paliers";
+/* The title of the screen with every milestone. */
+"activity.milestones_title" = "Paliers";
+/* Milestones reached of all. Arguments: %1, %2 */
+"activity.reached_of" = "%1 sur %2";
+"activity.milestones_books" = "Livres terminés";
+"activity.milestones_hours" = "Heures lues";
+"activity.milestones_streak" = "Séries";
+"activity.milestones_days" = "Jours de lecture";
+/* Under each kind on the Milestones screen: where the reader stands, then the next milestone. */
+"activity.phrase_books_none" = "Vous n'avez pas encore terminé de livre ici.";
+"activity.phrase_books_one" = "Vous avez terminé un livre.";
+/* Arguments: %1 */
+"activity.phrase_books" = "Vous avez terminé %1 livres.";
+"activity.phrase_hours_none" = "Vous n'avez pas encore cumulé une heure de lecture.";
+"activity.phrase_hours_one" = "Vous avez lu pendant une heure.";
+/* Arguments: %1 */
+"activity.phrase_hours" = "Vous avez lu pendant %1 heures.";
+"activity.phrase_streak_none" = "Lisez aujourd'hui pour démarrer une série.";
+"activity.phrase_streak_one" = "Votre plus longue série est d'un jour.";
+/* Arguments: %1 */
+"activity.phrase_streak" = "Votre plus longue série est de %1 jours.";
+/* The streak line while the longest streak is still going. Arguments: %1 */
+"activity.phrase_streak_ongoing" = "Votre série actuelle atteint %1 jours et continue.";
+"activity.phrase_streak_ongoing_one" = "Votre série actuelle est d'un jour et continue.";
+/* The longest streak's length and the day it ended. Arguments: %1, %2 */
+"activity.phrase_streak_ended" = "Votre plus longue série de %1 jours a pris fin le %2.";
+/* Arguments: %1 */
+"activity.phrase_streak_ended_one" = "Votre plus longue série d'un jour a pris fin le %1.";
+"activity.phrase_current_none" = "Vous n'avez aucune série active pour le moment.";
+"activity.phrase_current_one" = "Votre série actuelle est d'un jour.";
+/* Arguments: %1 */
+"activity.phrase_current" = "Votre série actuelle est de %1 jours.";
+"activity.phrase_days_none" = "Vous n'avez pas encore de jour de lecture.";
+"activity.phrase_days_one" = "Vous avez lu pendant un jour.";
+/* Arguments: %1 */
+"activity.phrase_days" = "Vous avez lu pendant %1 jours.";
+/* The distance to the next milestone and its target. Arguments: %1, %2 */
+"activity.phrase_next" = "Encore %1 pour atteindre %2.";
+"activity.phrase_all" = "Vous avez atteint tous les paliers.";
+
+"opening.native" = "Ouverture dans le lecteur intégré";
+"opening.native_brand" = "Ouverture via %1";
+"opening.protected" = "Ce livre est protégé";
+"opening.unsupported_format" = "Kobalt ne peut pas ouvrir ce format de fichier.";
+"opening.failed" = "Impossible d'ouvrir ce livre";
+"opening.damaged" = "Le fichier est peut-être endommagé ou incomplet.";
+"opening.resources_detail" = "Votre appareil est peut-être trop sollicité. Si une synchro est en cours, attendez sa fin et réessayez.";
+"opening.failed_detail" = "Kobalt n'a pas pu lire cet EPUB. Essayez de l'ouvrir dans le lecteur intégré.";
+"opening.failed_detail_brand" = "Kobalt n'a pas pu lire cet EPUB. Essayez de l'ouvrir dans le lecteur intégré de %1.";
+"opening.backup_failed" = "Sauvegarde des données impossible";
+"opening.storage_failed" = "Kobalt ne peut plus lire ses données";
+"opening.storage_failed_detail" = "Kobalt n'a pas pu accéder à vos données. Vérifiez que le stockage est disponible et a de l'espace libre, puis réessayez. Kobalt va se fermer.";
+"opening.try_native" = "Essayer le lecteur intégré";
+"opening.go_back" = "Retour";
+
+"opening.remembered" = "Ce livre utilise le lecteur intégré";
+"opening.remembered_brand" = "Ce livre utilise le lecteur %1";
+"recovery.not_now" = "Pas maintenant";
+"recovery.title" = "Données réinitialisées";
+"benchmark.finished" = "Test terminé";
+"benchmark.failed" = "Échec du test";
+/* Arguments: passed, failed and skipped device checks */
+"benchmark.checks" = "Contrôles : %1 réussis, %2 échoués, %3 ignorés.";
+/* Arguments: measured, failed and skipped timings */
+"benchmark.timings" = "Mesures : %1 faites, %2 échouées, %3 ignorées.";
+/* Arguments: the scenario identifier */
+"benchmark.stopped_in" = "Le dernier test s'est arrêté pendant %1 ; les résultats sont incomplets. Un nouveau test les remplacera.";
+"benchmark.stopped" = "Le dernier test s'est arrêté avant la fin. Un nouveau test remplacera les résultats.";
+"benchmark.start_again" = "Recommencer";
+"benchmark.first_failure" = "Premier échec : %1.";
+"benchmark.first_failure_reason" = "Premier échec : %1 (%2).";
+"benchmark.not_saved" = "Les résultats n'ont pas pu être enregistrés.";
+"benchmark.no_scenarios" = "Aucun scénario exécuté. Vérifiez le fichier de scénarios et son filtre.";
+"benchmark.connect" = "Connectez votre appareil à un ordinateur et ouvrez %1 pour voir les résultats.";
+"recovery.settings" = "Kobalt n'a pas pu lire son fichier de réglages. Vos réglages ont été réinitialisés.";
+"recovery.sync_account" = "Kobalt n'a pas pu lire vos identifiants de synchronisation. Reconnectez-vous pour reprendre.";
+"recovery.database" = "Kobalt n'a pas pu lire sa base de données (positions, signets, annotations). Une base vierge a été créée.";
+"recovery.backups" = "Vos données enregistrées ont été sauvegardées.";
+"recovery.import_title" = "Données partiellement importées";
+"recovery.import" = "Certaines données d'une ancienne bêta sont endommagées et n'ont pas pu être importées. Vos autres livres ne sont pas affectés.";
+
+"reader.international_supplemental_fonts" = "Polices supplémentaires (internationales)";
+"reader.supplemental_fonts" = "Collection Kobalt";
+"reader.ui_fonts" = "Polices d'interface";
+
+/* dictionaries */
+"settings.dictionaries" = "Dictionnaires";
+"settings.lookup" = "Consultation";
+"link_panel.browser_confirmation" = "Ouvrir ce lien dans le navigateur ?";
+"link_panel.browser_unavailable" = "Le navigateur est indisponible.";
+"link_panel.open_browser" = "Ouvrir";
+"dictionaries.remove" = "Retirer";
+"dictionaries.stop" = "Arrêter";
+"dictionaries.get" = "Obtenir";
+"dictionaries.section_installed" = "Installés";
+"dictionaries.section_available" = "Disponibles";
+/* Arguments: %1 */
+"dictionaries.installed_book" = "Installé pour ce livre · %1";
+"dictionaries.installed_other" = "Installés · autres langues";
+/* Arguments: %1 */
+"dictionaries.available_book" = "Disponible pour ce livre · %1";
+"dictionaries.available_other" = "Disponibles · autres langues";
+/* Arguments: %1 */
+"dictionaries.storage_used" = "%1 utilisés";
+/* Arguments: %1 */
+"dictionaries.storage_free" = "%1 libres";
+/* Arguments: %1 */
+"dictionaries.remove_title" = "Retirer %1 ?";
+/* Arguments: %1 */
+"dictionaries.remove_description" = "%1 seront libérés. Vous pourrez le télécharger à nouveau depuis cette liste.";
+/* Arguments: %1, %2 */
+"dictionaries.downloading" = "Téléchargement · %1 sur %2";
+"dictionaries.extracting" = "Extraction…";
+"dictionaries.indexing" = "Indexation…";
+"dictionaries.cannot_activate_installed_dictionary" = "Impossible d'activer le dictionnaire installé.";
+"dictionaries.cannot_create_dictionary_storage" = "Impossible de créer le stockage des dictionnaires.";
+"dictionaries.cannot_install_this_dictionary" = "Impossible d'installer ce dictionnaire.";
+"dictionaries.cannot_read_dictionary_index" = "Impossible de lire l'index du dictionnaire.";
+"dictionaries.cannot_remove_this_dictionary" = "Impossible de retirer ce dictionnaire.";
+"dictionaries.cannot_save_dictionary_files" = "Impossible d'enregistrer les fichiers du dictionnaire.";
+"dictionaries.cannot_save_dictionary_index" = "Impossible d'enregistrer l'index du dictionnaire.";
+"dictionaries.cannot_save_dictionary_metadata" = "Impossible d'enregistrer les métadonnées du dictionnaire.";
+"dictionaries.cannot_save_the_download" = "Impossible d'enregistrer le téléchargement.";
+"dictionaries.dictionary_archive_is_damaged" = "L'archive du dictionnaire est endommagée.";
+"dictionaries.dictionary_archive_is_missing_required_files" = "Des fichiers requis manquent dans l'archive du dictionnaire.";
+"dictionaries.dictionary_checksum_differs" = "La somme de contrôle du dictionnaire diffère.";
+"dictionaries.dictionary_checksum_or_size_differs" = "La somme de contrôle ou la taille du dictionnaire diffère.";
+"dictionaries.dictionary_definition_is_damaged" = "La définition du dictionnaire est endommagée.";
+"dictionaries.dictionary_download_is_incomplete" = "Le téléchargement du dictionnaire est incomplet.";
+"dictionaries.dictionary_index_is_damaged" = "L'index du dictionnaire est endommagé.";
+"dictionaries.dictionary_index_is_too_large" = "L'index du dictionnaire est trop volumineux.";
+"dictionaries.dictionary_index_points_outside_its_data" = "L'index du dictionnaire pointe hors de ses données.";
+"dictionaries.dictionary_installed" = "Dictionnaire installé.";
+"dictionaries.dictionary_removed" = "Dictionnaire retiré.";
+"dictionaries.download_cancelled" = "Téléchargement annulé.";
+"dictionaries.download_size_or_storage_error" = "Erreur de taille ou de stockage.";
+/* Arguments: %1 */
+"dictionaries.downloading_name" = "Téléchargement de %1";
+/* Arguments: %1, %2 */
+"dictionaries.downloading_progress" = "Téléchargement de %1 · %2";
+"dictionaries.installation_cancelled" = "Installation annulée.";
+"dictionaries.installed_dictionary_is_damaged" = "Le dictionnaire installé est endommagé.";
+"dictionaries.installed_inflection_index_is_damaged" = "L'index de flexion installé est endommagé.";
+/* Arguments: %1 */
+"dictionaries.installing_name" = "Installation de %1";
+"dictionaries.invalid_dictzip_data" = "Données dictzip non valides.";
+"dictionaries.invalid_stardict_index" = "Index StarDict non valide.";
+"dictionaries.invalid_stardict_metadata" = "Métadonnées StarDict non valides.";
+"dictionaries.missing_stardict_inflection_index" = "Index de flexion StarDict manquant.";
+"dictionaries.missing_stardict_metadata" = "Métadonnées StarDict manquantes.";
+"dictionaries.no_dictionary_installed" = "Aucun dictionnaire installé.";
+"dictionaries.not_enough_space_for_this_dictionary" = "Espace insuffisant pour ce dictionnaire.";
+"dictionaries.stardict_index_size_differs" = "La taille de l'index StarDict diffère.";
+"dictionaries.stardict_word_count_differs_from_its_index" = "Le nombre de mots StarDict ne correspond pas à son index.";
+"dictionaries.this_dictionary_is_not_available" = "Ce dictionnaire n'est pas disponible.";
+"dictionaries.this_dictionary_is_not_installed" = "Ce dictionnaire n'est pas installé.";
+"dictionaries.unsafe_download_redirect" = "Redirection de téléchargement non sécurisée.";
+"dictionaries.unsupported_stardict_format" = "Format StarDict non pris en charge.";
+"dictionaries.wait_for_this_download_to_finish" = "Attendez la fin de ce téléchargement.";
+"dictionaries.download_timed_out" = "Le téléchargement du dictionnaire a expiré.";
+"dictionaries.download_failed" = "Échec du téléchargement. Réessayez.";
+"dictionary_panel.built_in" = "Intégré";
+/* Arguments: %1 */
+"dictionary_panel.for_language" = "Pour %1";
+
+/* Arguments: %1 = number of links */
+"reader.highlight_links" = "Surligner les liens · %1";
+"reader.highlight_links_short" = "Surligner";
+"reader.tap_revealed_link" = "Touchez un lien surligné pour l'ouvrir";
+"reader.tap_revealed_link_short" = "Touchez un lien";
+"reader.tap_elsewhere_to_exit" = "Touchez ailleurs pour quitter";
+
+"reader.bold_reading" = "Mode gras";
+"reader.bionic_weight_locked" = "Lecture en gras";
+"settings.bold_mode_subtitle" = "Met les premières lettres en gras.";
+
+/* Arguments: %1 installed version */
+"native_ui.recovered_assets_message" = "Le système de fichiers est endommagé ou un fichier a été mal transféré. Veuillez réinstaller Kobalt et réessayer.\n\nVersion installée : %1";
+
+"native_ui.removing_kobalt" = "Suppression de Kobalt";
+"native_ui.restarting_device" = "Redémarrage de l'appareil…";
+"library_tab.tab" = "Kobalt";
+"library_tab.panel_body" = "Parcourez vos livres dans la bibliothèque Kobalt. Vous pouvez aussi les ouvrir depuis Mes livres.";
+"library_tab.open" = "Ouvrir la bibliothèque";
+
+"reader.lock_portrait" = "Verrouiller portrait";
+"reader.lock_landscape" = "Verrouiller paysage";
+
+"reader.both" = "Les deux";
+"reader.lock_current_rotation" = "Verrouiller la rotation";
+"reader.formatting_warning" = "Alerte de mise en forme";
+"reader.formatting_warning_description" = "Cette page utilise une mise en forme non prise en charge. Vous pouvez continuer à lire, mais l'affichage peut être altéré.";
+"reader.memory_limit_warning" = "Limite de mémoire";
+"reader.memory_limit_warning_description" = "Kobalt ne peut pas charger tout ce livre en mémoire sur votre appareil. Votre livre reste intact, avec deux limites :\n\n- Les chapitres se chargent un par un\n- Le nombre de pages est estimé\n\nCet avertissement ne s'affichera plus pour ce livre.";
+
+"reader.hide_nonlinear_fragments" = "Masquer les sections non linéaires";
+"settings.inpage_footnotes" = "Notes de bas de page";
+"settings.inpage_footnotes_description" = "Affiche les notes en bas de page, en reportant les plus longues sur la page suivante. Toucher un appel de note ouvre toujours la fenêtre.";
+"settings.hide_nonlinear_fragments_description" = "Ignore les sections non linéaires au tourne-page. Elles restent accessibles par les liens, Chapitres et numéros de page.";
+"settings.inherit_header_footer" = "Reprendre l'en-tête et pied de page";
+"settings.inherit_header_footer_description" = "Les nouveaux livres copient les réglages d'en-tête et de pied de page du dernier livre ouvert, sans modifier les livres déjà configurés.";
+
+
+"settings.minimal_annotation_mode" = "Mode annotation minimal";
+"settings.minimal_annotation_mode_description" = "Masque la barre d'annotation. Touchez le texte ou un espace vide, puis Arrêter le surlignage pour quitter.";
+
+/* annotations */
+"annotations.style" = "Style";
+"annotations.title" = "Annoter";
+"annotations.tab" = "Annotations";
+"annotations.close" = "Fermer les annotations";
+"annotations.mode_active" = "MODE SURLIGNAGE ACTIF";
+"annotations.tap_start" = "Touchez un mot, ou maintenez et glissez pour sélectionner.";
+"annotations.tap_end" = "Touchez un autre mot ou glissez une poignée.";
+"annotations.tap_boundary" = "Touchez le texte ou glissez une poignée pour ajuster.";
+"annotations.overlap" = "Les surlignages ne peuvent pas se chevaucher. Ajustez la sélection et réessayez.";
+"annotations.ready" = "Glissez les poignées pour ajuster. Touchez la sélection pour marquer.";
+"annotations.highlight_word" = "Surligner le mot";
+"annotations.mark_text" = "Marquer le texte";
+"annotations.apply_changes" = "Appliquer";
+"annotations.adjust_selection" = "Ajuster la sélection";
+"annotations.extend_next_page" = "Étendre à la page suivante";
+"annotations.end_on_previous_page" = "Arrêter à la page précédente";
+"annotations.page_action_failed" = "Impossible de déplacer la sélection vers cette page.";
+"annotations.end_here" = "Surligner jusqu'ici";
+"annotations.export" = "Exporter toutes les annotations";
+"annotations.more" = "Autres actions";
+"annotations.export_markdown" = "Exporter en Markdown…";
+"annotations.export_html" = "Exporter en HTML…";
+"annotations.export_compression" = "Les exports sont enregistrés au format ZIP. Décompressez l'archive pour ouvrir le fichier Markdown ou HTML.";
+/* Arguments: %1 */
+"annotations.export_format_title" = "Exporter en %1";
+"annotations.export_action" = "Exporter ZIP";
+"annotations.export_title" = "Exporter les annotations ?";
+"annotations.export_untitled" = "Livre sans titre";
+"annotations.export_replace_title" = "Remplacer l'export ?";
+"annotations.export_replace_action" = "Remplacer ZIP";
+/* Arguments: %1, %2 */
+"annotations.export_replace_description" = "Un export %2 existe déjà pour « %1 ». Le remplacer par vos annotations actuelles ? Décompressez l'archive pour ouvrir l'export %2.";
+/* Arguments: %1 */
+"annotations.export_destination" = "Enregistrer dans %1.";
+"annotations.export_complete" = "Annotations exportées.";
+/* Arguments: %1, %2 */
+"annotations.export_description" = "Exporter toutes les annotations de « %1 » au format %2 dans une archive ZIP ? Décompressez l'archive pour ouvrir l'export %2.";
+"annotations.export_failed" = "Export impossible. Vérifiez l'espace libre et réessayez.";
+"annotations.export_filter" = "Archives ZIP (*.zip)";
+/* Arguments: %1 */
+"annotations.export_saved" = "Annotations exportées vers %1";
+"annotations.cancel_selection" = "Effacer la sélection";
+"annotations.stop" = "Arrêter le surlignage";
+"annotations.empty" = "Aucune annotation";
+"annotations.loading" = "Recherche des pages…";
+"annotations.load_failed" = "Impossible de charger vos annotations. L'édition est désactivée. Rouvrez ce livre pour réessayer.";
+"annotations.empty_hint" = "Utilisez Annoter dans le menu de lecture pour enregistrer un passage.";
+"annotations.quick_empty_hint" = "Maintenez un mot et glissez pour sélectionner.";
+/* Arguments: %1 */
+"annotations.summary" = "%1 annotations";
+"annotations.edit" = "Ajuster";
+"annotations.remove" = "Supprimer";
+"annotations.save_failed" = "Impossible d'enregistrer le surlignage. Votre texte reste sélectionné.";
+"annotations.change_not_saved" = "Impossible d'enregistrer la dernière modification. Vos surlignages ont été restaurés.";
+"annotations.remove_prompt" = "Supprimer ce surlignage ?";
+"annotations.remove_noted_prompt" = "Supprimer ce surlignage et sa note ?";
+"annotations.remove_detail" = "Le passage enregistré sera retiré de ce livre.";
+"annotations.dismiss" = "Ignorer";
+"annotations.previous_matches" = "Surlignages précédents";
+"annotations.next_matches" = "Surlignages suivants";
+"annotations.save_then_edit" = "Enregistrer et modifier le surlignage";
+"annotations.discard_then_edit" = "Abandonner et modifier le surlignage";
+"annotations.add_note" = "Ajouter une note";
+"annotations.look_up" = "Définition";
+"annotations.edit_note" = "Modifier la note";
+"annotations.add_note_title" = "Ajouter une note";
+"annotations.edit_note_title" = "Modifier la note";
+"annotations.discard_note_prompt" = "Ignorer les modifications de cette note ?";
+"annotations.keep_editing" = "Continuer l'édition";
+"annotations.discard" = "Abandonner";
+"annotations.note_placeholder" = "Écrire une note";
+"annotations.note_save_failed" = "Impossible d'enregistrer la note. Votre texte est conservé pour réessayer.";
+"annotations.note_too_long" = "Cette note est trop longue pour être enregistrée.";
+"annotations.note" = "Note";
+
+"annotations.color_yellow" = "Jaune";
+"annotations.color_green" = "Vert";
+"annotations.color_blue" = "Bleu";
+"annotations.color_pink" = "Rose";
+"annotations.color_gray" = "Gris";
+"annotations.color" = "Couleur";
+
+"annotations.color_failed" = "Impossible d'enregistrer la couleur. Réessayez.";
+
+"settings.default_menu_view" = "Style de menu par défaut";
+"settings.default_menu_view_description" = "Choisissez la vue affichée à l'ouverture du menu de lecture.";
+"settings.menu_view_standard" = "Standard";
+"settings.menu_view_seek" = "Mode Naviguer";
+"settings.menu_view_stats" = "Mode Statistiques";
+"settings.menu_view_minimal" = "Minimal";
+"settings.menu_view_minimal_default" = "Minimal (par défaut)";
+"settings.menu_view_standard_description" = "Ouvre le menu avec la page, le chapitre et la progression du livre.";
+"settings.menu_view_seek_description" = "Affiche les miniatures de pages et les commandes de navigation avancées, comme l'onglet Naviguer.";
+"settings.menu_view_stats_description" = "Affiche les statistiques du chapitre et du livre au-dessus des onglets, comme l'onglet Statistiques.";
+"settings.menu_view_minimal_description" = "Laisse plus de place à la page en masquant le panneau de progression.";
+
+"settings.section_default_global_font" = "Police globale par défaut";
+"settings.section_user_interface" = "Interface";
+"settings.section_dictionary_ui" = "Dictionnaire";
+"settings.section_dictionary_and_footnotes" = "Dictionnaire et notes";
+"settings.section_advanced" = "Avancé";
+"settings.disable_reader_standby" = "Désactiver la veille";
+"settings.disable_reader_standby_description" = "Garde l'appareil actif pendant la lecture. Consomme plus de batterie ; déconseillé.";
+"settings.disable_reader_standby_title" = "Désactiver la veille en lecture ?";
+"settings.disable_reader_standby_warning" = "Désactiver la veille réduit fortement l'autonomie. Cela peut limiter certains gels ou tourne-pages manqués, mais reste déconseillé. Vous pourrez toujours mettre l'appareil en veille. Continuer ?";
+"settings.dictionary_font" = "Police";
+"settings.dictionary_weight_default" = "Utilise la police du livre, avec la graisse la plus forte entre celle du livre et celle de l'interface.";
+"settings.dictionary_weight_custom" = "Utilise la graisse définie dans Typographie principale.";
+/* Arguments: %1 is the book's thickness in steps. */
+"settings.dictionary_weight_minimum" = "Définitions et notes utilisent la graisse du livre (+%1). Choisissez une valeur supérieure pour les épaissir.";
+/* Arguments: %1 is the book's thickness in steps. */
+"settings.dictionary_weight_limit" = "Définitions et notes utilisent la graisse du livre (+%1). Ces options ne la modifieront pas.";
+"settings.dictionary_font_size" = "Taille";
+"settings.dictionary_alignment" = "Alignement du texte";
+"settings.dictionary_alignment_default" = "Par défaut";
+"settings.dictionary_alignment_left" = "Gauche";
+"settings.dictionary_alignment_center" = "Centré";
+"settings.dictionary_alignment_right" = "Droite";
+"settings.web_search_provider" = "Moteur de recherche web";
+"settings.web_search_provider_description" = "Utilisé par Rechercher sur le Web dans le dictionnaire.";
+"settings.web_search_duckduckgo" = "DuckDuckGo Lite";
+"settings.web_search_duckduckgo_description" = "Sans JavaScript. Recommandé pour l'encre électronique.";
+"settings.web_search_google" = "Google";
+"settings.web_search_google_description" = "Recherche Google standard. Peut être plus lente sur l'encre électronique.";
+"settings.dictionary_font_small" = "Petite";
+"settings.dictionary_font_standard" = "Standard";
+"settings.dictionary_font_large" = "Grande";
+"settings.dictionary_font_extra_large" = "Très grande";
+"settings.dictionary_font_sample" = "Une courte définition.";
+"settings.dictionary_font_small_short" = "P";
+"settings.dictionary_font_standard_short" = "M";
+"settings.dictionary_font_large_short" = "G";
+"settings.dictionary_font_extra_large_short" = "TG";
+"settings.theming" = "Apparence";
+"settings.theming_description" = "Personnalisez l'apparence de Kobalt.";
+"settings.theme_details" = "Style visuel";
+"settings.primary_typography" = "Typographie principale";
+"settings.secondary_typography" = "En-tête et pied de page";
+"settings.icon_default" = "Par défaut";
+"settings.icon_nickel_red" = "Rouge Nickel";
+"settings.icon_nickel_blue" = "Bleu Nickel";
+"settings.icon_monochrome" = "Monochrome";
+"settings.icon_color" = "Multicolore";
+"settings.icon_plain" = "Simple";
+"settings.icon_soft_disc" = "Disque doux";
+"settings.icon_keyline" = "Contour";
+"settings.icon_inset_badge" = "Badge encastré";
+"settings.icon_tiles" = "Tuiles";
+"settings.icon_colors" = "Couleur d'accent";
+"settings.icon_theme" = "Style d'icônes";
+"settings.icon_rings" = "Anneaux";
+"settings.palette" = "Thème couleur";
+"settings.palette_grayscale" = "Niveaux de gris";
+"settings.palette_blue" = "Bleu";
+"settings.palette_sage" = "Sauge";
+"settings.palette_sepia" = "Sépia";
+"settings.ui_font" = "Police UI (sans-serif)";
+"settings.header_footer_font" = "Police d'interface";
+"settings.ui_mono_font" = "Police UI (monospace)";
+"settings.font_too_large" = "Police désactivée (taille excessive).";
+
+"settings.ui_font_weight" = "Graisse de l'interface";
+"settings.ui_font_weight_sample" = "Exemple";
+"settings.header_footer_weight_sample" = "Exemple / EXEMPLE";
+
+"settings.header_footer_weight_lighter" = "Plus léger · 0";
+/* Arguments: %1 */
+"settings.header_footer_weight_heavier" = "Plus épais · +%1";
+
+"settings.hide_tab_labels" = "Masquer les noms d'onglets";
+"settings.hide_tab_labels_description" = "Les onglets en bas de l'écran n'affichent qu'une icône.";
+"settings.text_size_title" = "Taille du texte";
+"settings.reading_timeout" = "Maintenir l'écran allumé";
+"settings.reading_timeout_description" = "En lecture, garde l'écran allumé pendant cette durée après le dernier contact. Ensuite, Android gère la mise en veille.";
+"settings.reading_timeout_system" = "Délai du système";
+/* Arguments: %1 is the number of minutes. */
+"settings.reading_timeout_minutes" = "%1 minutes";
+"settings.text_size_sample_title" = "Titre de ligne";
+"settings.text_size_sample_description" = "Aperçu de la taille d'une description.";
+"settings.text_size_sample_second_title" = "Autre ligne";
+"settings.text_size_sample_second_description" = "Les descriptions plus longues passent sur une deuxième ligne, comme celle-ci.";
+/* Arguments: %1 the text size that Large Print starts at, such as 125%. */
+"settings.text_size_large_print" = "Grands caractères Kobo activés : le texte de l'interface commence à %1.";
+/* Arguments: %1 the text size that the larger system text size starts at, such as 125%. */
+"settings.text_size_system" = "La taille du texte système est agrandie : le texte de l'interface commence à %1.";
+"settings.softer_dividers" = "Séparateurs adoucis";
+"settings.softer_dividers_description" = "Réduit le contraste des séparateurs dans les menus et panneaux.";
+"settings.zen_mode" = "Mode Zen";
+"settings.zen_mode_subtitle" = "Restez concentré sur votre lecture.";
+"settings.zen_leave" = "Maintenir pour quitter le mode Zen";
+"settings.zen_leave_holding" = "Continuez à appuyer";
+"settings.zen_leave_note" = "Le menu complet et vos réglages réapparaîtront à la sortie du mode Zen.";
+"settings.zen_leave_release" = "Relâchez pour rester en mode Zen.";
+"settings.zen_light" = "Luminosité";
+"settings.zen_light_caption" = "Luminosité et chaleur";
+"settings.zen_light_brightness" = "Luminosité";
+"settings.zen_about" = "À propos de Kobalt";
+
+"settings.justification_tracking_summary" = "Ajuster l'interlettrage du texte justifié.";
+
+"settings.widows_orphans_summary" = "Éviter les lignes isolées en bord de page.";
+
+
+
+
+"settings.justification_tracking_off_description" = "Conserver l'espacement normal entre les lettres.";
+
+"settings.justification_tracking_subtle_description" = "Autoriser un léger espacement supplémentaire.";
+
+"settings.justification_tracking_more_description" = "Autoriser un espacement supplémentaire plus marqué.";
+
+"settings.widows_orphans_publisher_description" = "Suivre les règles du livre.";
+
+"settings.widows_orphans_avoid_description" = "Garder au moins deux lignes ensemble.";
+
+"settings.widows_orphans_allow_description" = "Autoriser les lignes isolées en bord de page.";
+"settings.word_spacing" = "Espacement des mots";
+"settings.word_spacing_summary" = "Ajuster l'espace entre les mots.";
+"settings.word_spacing_description" = "Ajuste la largeur des espaces par rapport à la police, ce qui peut modifier les retours à la ligne et le nombre de pages. Le texte justifié peut toujours étirer les espaces.";
+"settings.space_width" = "Largeur des espaces";
+"settings.close" = "Fermer les réglages";
+"settings.title" = "Réglages";
+"settings.search" = "Rechercher un réglage";
+"settings.search_marker" = "Le voici";
+"settings.search_hint" = "Tapez un mot du nom ou de la description du réglage.";
+"common.more_next_page" = "Suite sur la page suivante";
+"annotations.style_shaded" = "Grisé";
+"annotations.style_underline" = "Trait plein";
+"annotations.style_dotted" = "Pointillé";
+"annotations.help_title" = "Mode surlignage activé";
+"annotations.help_text" = "Maintenez un mot pour sélectionner du texte. Touchez la sélection pour la marquer.";
+
+
+"settings.justification_tracking_current_justified" = "Le texte est actuellement justifié : ce réglage peut affecter son interlettrage. Il s'applique à tous les livres.";
+"settings.justification_tracking_current_left" = "Le texte est actuellement aligné à gauche : ce réglage n'a pas d'effet pour l'instant, mais il s'applique à tous les livres.";
+"settings.justification_tracking_current_other" = "Le texte n'est pas justifié actuellement : ce réglage n'a pas d'effet pour l'instant, mais il s'applique à tous les livres.";
+"settings.justification_tracking_current_publisher" = "Le texte suit l'alignement du livre. Ce réglage ne concerne que le texte justifié et s'applique à tous les livres.";
+
+"reader.one_column" = "Une colonne";
+"reader.two_columns" = "Deux colonnes";
+
+"settings.column_spacing_default" = "1,5× (par défaut)";
+"settings.columns_description" = "L'espacement des colonnes se mesure en multiples de la taille du texte.";
+"settings.landscape_columns" = "Deux colonnes en paysage";
+"settings.landscape_columns_description" = "Le mode portrait utilise toujours une seule colonne.";
+"settings.landscape_column_layout" = "Colonnes en mode paysage";
+"settings.single_column" = "Une colonne";
+"settings.two_in_landscape" = "Deux en paysage";
+"settings.chapter_spread" = "Chapitres en nouvelle double page";
+"settings.chapter_spread_description" = "Lorsqu'un chapitre commence sur une nouvelle page, l'afficher dans la première colonne.";
+
+"annotations.mode" = "Mode annotation";
+"annotations.summary_one" = "1 annotation";
+"error.saved_data_unavailable" = "Impossible de charger les données enregistrées. Les fichiers d'origine ont été conservés.";
+"marks.sort_button" = "Trier";
+"marks.sort_newest" = "Plus récents";
+"marks.sort_newest_description" = "Les éléments les plus récents en premier.";
+"marks.sort_oldest" = "Plus anciens";
+"marks.sort_oldest_description" = "Les éléments les plus anciens en premier.";
+"marks.row_action" = "%1 : %2";
+"marks.page_range" = "Pages %1 à %2";
+"marks.location_range" = "%1 à %2";
+"marks.screen_range" = "Écrans %1–%2";
+"marks.screen_range_description" = "Écrans %1 à %2";
+"annotations.numbered_entry" = "Annotation %1";
+"bookmarks.numbered_entry" = "Signet %1";
+"marks.sort_position" = "Ordre du livre";
+"marks.sort_position_description" = "Les passages les plus tôt dans le livre en premier.";
+"marks.sort_title" = "Trier par";
+"marks.sort_dialog_title" = "Trier par";
+
+"settings.tappable_links" = "Liens tactiles";
+"settings.tappable_links_description" = "Choisissez comment ouvrir les notes et les liens pendant la lecture.";
+"settings.tappable_links_off" = "Appui long requis";
+"settings.tappable_links_footnotes" = "Notes uniquement";
+"settings.tappable_links_all" = "Notes et liens";
+"settings.tappable_links_off_description" = "Maintenez appuyé puis choisissez Suivre le lien pour éviter les ouvertures accidentelles.";
+"settings.tappable_links_footnotes_description" = "Touchez les notes pour les ouvrir. Maintenez les autres liens puis choisissez Suivre le lien.";
+"settings.tappable_links_all_description" = "Touchez les notes et les liens pour les ouvrir.";
+"settings.footnote_detection" = "Détection des notes";
+"settings.footnote_detection_description" = "Choisissez quels liens s'ouvrent dans un panneau.";
+"settings.footnote_detection_standard" = "Standard";
+"settings.footnote_detection_standard_description" = "Aperçu des notes marquées par l'éditeur ou par un chiffre, une lettre ou un symbole.";
+"settings.footnote_detection_more" = "Inclure plus de liens";
+"settings.footnote_detection_more_description" = "Affiche aussi un aperçu des passages courts comme les entrées d'index ou de glossaire.";
+"settings.annotation_interaction" = "Surlignage";
+"settings.annotation_interaction_description" = "Choisissez comment lancer un surlignage.";
+"settings.annotation_interaction_toggle" = "Mode annotation activable";
+"settings.annotation_interaction_toggle_description" = "Activez Annoter dans le menu de lecture, puis maintenez le texte pour le surligner. Hors de ce mode, un appui long ouvre le dictionnaire de votre choix.";
+"settings.annotation_interaction_quick" = "Mode annotation rapide";
+"settings.annotation_interaction_quick_description" = "Maintenez le texte pour le surligner, ajouter une note ou le chercher. Le bouton Annoter est masqué.";
+"settings.vertical_spacing" = "Espacement des pages";
+"settings.vertical_spacing_mode" = "Espacement de page";
+"settings.vertical_spacing_description" = "Ajuste l'espace vide sur les pages presque pleines.";
+"settings.vertical_spacing_off" = "Normal";
+"settings.vertical_spacing_off_description" = "Conserve l'interligne habituel et l'alignement en haut.";
+"settings.vertical_spacing_expand" = "Étendre l'interligne";
+"settings.vertical_spacing_expand_short" = "Étendre";
+"settings.vertical_spacing_expand_description" = "Répartit l'espace vertical restant entre les lignes sans déplacer la première.";
+"settings.vertical_spacing_center" = "Centrer les pages presque pleines";
+"settings.vertical_spacing_center_short" = "Centrer";
+"settings.vertical_spacing_center_description" = "Centre verticalement les pages remplies à au moins %1 sans modifier l'interligne.";
+"settings.vertical_spacing_scope" = "Pages à ajuster";
+"settings.vertical_spacing_scope_description" = "Choisissez quels espaces en bas de page ajuster.";
+"settings.vertical_spacing_scope_all" = "Toutes les pages adaptées";
+"settings.vertical_spacing_scope_all_short" = "Toutes";
+"settings.vertical_spacing_scope_all_description" = "Ajuste aussi l'espace normal en bas des pages presque pleines.";
+"settings.vertical_spacing_scope_protection" = "Veuves/orphelines uniquement";
+"settings.vertical_spacing_scope_protection_short" = "Veuve/orpheline";
+"settings.vertical_spacing_scope_protection_description" = "Ajuste uniquement quand la protection veuves/orphelines déplace des lignes qui tiendraient autrement.";
+
+"kosync.last_synced" = "Dernière synchro : %1";
+"kosync.never" = "Jamais";
+
+"kosync.device_name" = "Nom de l'appareil";
+"kosync.device_name_title" = "Nom de l'appareil";
+"kosync.device_name_saved" = "Nom de l'appareil enregistré.";
+
+"kosync.matching" = "Correspondance des fichiers";
+"kosync.matching_title" = "Correspondance des fichiers";
+"kosync.match_binary" = "Binaire (par défaut)";
+"kosync.match_filename" = "Nom du fichier";
+"kosync.match_binary_description" = "Associe les fichiers identiques, même renommés. Utilisez la même méthode sur chaque appareil.";
+"kosync.match_filename_description" = "Associe le nom de fichier exact, extension comprise. Des fichiers différents portant le même nom partagent la progression.";
+"kosync.matching_changed" = "Méthode de correspondance modifiée.";
+
+"kosync.filename_unavailable" = "Le nom de fichier d'origine est indisponible. Réimportez ce livre sur Android ou choisissez la correspondance binaire.";
+
+"kosync.comparing_positions" = "Comparaison des positions…";
+"kosync.chapter_unavailable" = "Chapitre indisponible";
+"kosync.device_unknown" = "Appareil inconnu";
+"kosync.time_unavailable" = "Heure de synchro indisponible";
+"kosync.ahead_title" = "Vous êtes plus loin sur un autre appareil";
+"kosync.behind_title" = "La position synchronisée est en retard";
+"kosync.stay_here" = "Rester ici";
+"kosync.jump_ahead" = "Avancer";
+"kosync.go_back" = "Revenir";
+"kosync.pages_ahead" = "%1 pages plus loin";
+"kosync.screens_ahead" = "%1 écrans plus loin";
+"kosync.pages_ahead_one" = "1 page plus loin";
+"kosync.screens_ahead_one" = "1 écran plus loin";
+"kosync.pages_back" = "%1 pages en arrière";
+"kosync.screens_back" = "%1 écrans en arrière";
+"kosync.pages_back_one" = "1 page en arrière";
+"kosync.screens_back_one" = "1 écran en arrière";
+"kosync.chapters_crossed" = "%1 chapitres";
+"kosync.chapters_crossed_one" = "1 chapitre";
+"kosync.jump_label" = "%1 · %2";
+"kosync.page_number" = "p. %1";
+"kosync.here" = "Ici";
+"kosync.synced_label" = "Synchronisé";
+"kosync.percent" = "%1";
+"kosync.from" = "De";
+"kosync.to" = "À";
+"kosync.device" = "Appareil";
+"kosync.synced" = "Synchronisé";
+"kosync.whole_book_percent" = "Les pourcentages couvrent tout le livre, pas seulement le texte principal.";
+"kosync.same_chapter" = "Même chapitre";
+"kosync.today_at" = "Aujourd'hui à %1";
+"kosync.send_metadata" = "Envoyer les métadonnées";
+"kosync.send_metadata_description" = "Envoie le nom du fichier, le titre et les auteurs au serveur.";
+"kosync.yesterday_at" = "Hier à %1";
+
+/* widget keyboard */
+"keyboard.shift" = "Maj";
+"keyboard.caps_lock" = "Verr. maj activé";
+"keyboard.symbols" = "Symboles";
+"keyboard.space" = "Espace";
+"keyboard.backspace" = "Effacer";
+"keyboard.done" = "Terminé";
+
+"settings.beautifier_summary" = "Choisissez un préréglage ou personnalisez l'ajustement du style éditeur.";
+"settings.beautifier_description" = "Les options cochées s'appliquent à tous vos livres sans modifier les fichiers EPUB d'origine.";
+"settings.beautifier_initials" = "Normaliser les lettrines";
+"settings.beautifier_initials_description" = "Transforme les lettrines stylisées en lettres ordinaires.";
+"settings.beautifier_spacing" = "Supprimer les espaces entre paragraphes";
+"settings.beautifier_spacing_description" = "Préserve les sauts de scène et les passages spéciaux reconnus.";
+"settings.beautifier_indent" = "Uniformiser les alinéas";
+"settings.beautifier_indent_description" = "Vos réglages de paragraphe restent prioritaires.";
+
+"common.done" = "Terminé";
+
+"settings.normalization_recommended" = "Recommandé";
+"settings.normalization_full" = "Complet";
+"settings.normalization_custom" = "Personnalisé";
+"settings.normalization_preset" = "Préréglage";
+"settings.normalization_section_page" = "Page";
+"settings.normalization_section_text" = "Texte";
+"settings.normalization_section_ink" = "Couleur et graisse";
+"settings.normalization_margins" = "Utiliser les marges de Kobalt";
+"settings.normalization_margins_description" = "Ignore les marges de l'éditeur pour appliquer vos réglages Kobalt.";
+"settings.normalization_wrapper_margins" = "Supprimer les marges de conteneur";
+"settings.normalization_wrapper_margins_description" = "Retire les marges latérales des conteneurs de chapitre. N'activez cette option que si un retrait indésirable persiste, car elle peut aussi supprimer des retraits voulus.";
+"settings.normalization_chapters" = "Réduire l'espace de début de chapitre";
+"settings.normalization_chapters_description" = "Conserve un espace au-dessus des illustrations d'ouverture de chapitre.";
+"settings.normalization_text_colors" = "Normaliser les couleurs du texte";
+"settings.normalization_text_colors_description" = "Affiche le texte en noir (ou en blanc en mode sombre) et retire les fonds colorés de l'éditeur.";
+"settings.normalization_light_weights" = "Normaliser les polices fines";
+"settings.normalization_light_weights_description" = "Utilise la graisse normale à la place des polices fines ou légères.";
+"settings.normalization_blank_pages" = "Ignorer les pages blanches";
+"settings.normalization_blank_pages_description" = "Omet les pages blanches de la mise en page du livre.";
+"settings.normalization_body_font_size" = "Normaliser la taille du corps";
+"settings.normalization_body_font_size_description" = "Affiche le corps du texte à votre taille de police tout en redimensionnant titres et notes proportionnellement. Désactivez si les tailles semblent incohérentes.";
+
+"settings.percentage_format" = "Pourcentages de progression";
+"settings.percentage_format_description" = "Choisissez l'affichage de la progression dans l'en-tête et le pied de page.";
+"settings.percentage_whole" = "Nombres entiers";
+"settings.percentage_decimal" = "Une décimale";
+"settings.percentage_whole_description" = "Par exemple, %1";
+"settings.percentage_decimal_description" = "Par exemple, %1";
+"settings.menu_reading_time" = "Temps de lecture dans la barre";
+"settings.menu_reading_time_description" = "Choisissez ce qui s'affiche au-dessus du menu après cinq minutes de lecture.";
+/* Arguments: %1 */
+"settings.menu_reading_time_preview" = "« %1 »";
+"settings.menu_reading_time_off" = "Masquer le temps de lecture dans la barre d'état.";
+"settings.pagination" = "Pagination du moteur hybride";
+"settings.pagination_description" = "Choisissez quand recalculer les pages après un changement de texte ou de mise en page.";
+"settings.pagination_default" = "Par défaut";
+"settings.pagination_default_description" = "Attend 15 secondes ou le prochain tourne-page, selon ce qui arrive d'abord.";
+"settings.pagination_battery_efficient" = "Économe en batterie";
+"settings.pagination_battery_efficient_description" = "Démarre après 60 secondes et au moins 3 tourne-pages.";
+"settings.pagination_quick" = "Rapide";
+"settings.pagination_quick_description" = "Démarre immédiatement.";
+"settings.time_remaining_format" = "Format du temps restant";
+"settings.time_remaining_format_description" = "S'applique aux estimations de l'en-tête, du pied de page et de l'écran de veille.";
+"settings.time_remaining_detailed" = "Détaillé";
+"settings.time_remaining_approximate" = "Approximatif";
+"settings.time_remaining_detailed_description" = "Utilise des estimations précises, comme « 83 min restantes ».";
+"settings.time_remaining_approximate_description" = "Utilise des estimations approximatives, comme « ~2 h restantes ».";
+/* Arguments: %1 */
+"time_remaining.about_minutes" = "environ %1 minutes";
+"time_remaining.about_hour" = "environ une heure";
+/* Arguments: %1 */
+"time_remaining.about_hours" = "environ %1 heures";
+
+"settings.hanging_punctuation" = "Ponctuation flottante";
+"settings.hanging_punctuation_summary" = "Laisser la ponctuation et les tirets déborder dans les marges.";
+"settings.hanging_punctuation_off" = "Désactivée";
+"settings.hanging_punctuation_on" = "Activée";
+"settings.hanging_punctuation_off_description" = "Garder la ponctuation alignée dans le texte.";
+"settings.hanging_punctuation_on_description" = "Laisser la ponctuation et les traits d'union dépasser des bords du texte.";
+"settings.hanging_punctuation_description" = "Les pointillés montrent les marges du texte sur un exemple justifié.";
+
+"settings.ruled_lines" = "Lignes sous le texte";
+"settings.ruled_lines_summary" = "Trace une ligne sous chaque ligne de texte, comme du papier réglé.";
+"settings.ruled_lines_style" = "Style";
+"settings.ruled_lines_off" = "Désactivé";
+"settings.ruled_lines_solid" = "Plein";
+"settings.ruled_lines_dotted" = "Pointillé";
+"settings.ruled_lines_shade" = "Teinte";
+"settings.ruled_lines_shade_lightest" = "Très claire";
+"settings.ruled_lines_shade_light" = "Claire";
+"settings.ruled_lines_shade_medium" = "Moyenne";
+"settings.ruled_lines_shade_dark" = "Foncée";
+"settings.ruled_lines_shade_black" = "Noire";
+"settings.ruled_lines_width" = "Largeur";
+"settings.ruled_lines_width_text" = "Texte";
+"settings.ruled_lines_width_column" = "Marges";
+"settings.ruled_lines_width_page" = "Page";
+"settings.ruled_lines_offset" = "Décaler vers le bas";
+"settings.ruled_lines_offset_0" = "Aucun";
+"settings.ruled_lines_offset_1" = "+1 pt";
+"settings.ruled_lines_offset_2" = "+2 pt";
+"settings.ruled_lines_offset_3" = "+3 pt";
+
+/* Physical button controls */
+"buttons.title" = "Commandes par boutons";
+"buttons.upper" = "Bouton 1";
+"buttons.upper_page" = "Bouton supérieur";
+"buttons.lower_page" = "Bouton inférieur";
+"buttons.left_page" = "Bouton gauche";
+"buttons.right_page" = "Bouton droit";
+"buttons.lower" = "Bouton 2";
+"buttons.volume_up" = "Volume +";
+"buttons.volume_down" = "Volume −";
+"buttons.description" = "Choisissez l'action de chaque bouton de tourne-page pendant la lecture.";
+"buttons.volume_description" = "Choisissez l'action des boutons de volume pendant la lecture.";
+"buttons.invert_landscape" = "Inverser les boutons en paysage";
+"buttons.invert_landscape_hint" = "Activez si les boutons sont inversés quand vous tenez l'appareil à l'horizontale.";
+"buttons.navigation_hint" = "Le sens des boutons dans les menus, listes et aperçus ne change pas.";
+"buttons.previous" = "Page précédente";
+"buttons.next" = "Page suivante";
+"buttons.none" = "Aucune action";
+"buttons.none_description" = "Ignorer ce bouton pendant la lecture.";
+"buttons.volume_title" = "Boutons de volume";
+"buttons.volume_note" = "Sur Android, ces réglages utilisent les boutons physiques de volume.";
+"buttons.while_reading" = "Choisissez l'action de ce bouton physique pendant la lecture.";
+
+"buttons.hardware_title" = "Boutons physiques";
+
+"settings.hidden_features" = "Fonctions masquées";
+"settings.hidden_features_none" = "Aucune";
+"settings.disable_features" = "Fonctions masquées";
+"settings.disable_features_description" = "Vous n'utilisez peut-être pas toutes les fonctions de Kobalt. Masquez celles dont vous n'avez pas besoin.";
+"features.recent_books" = "Livres récents";
+"features.recent_books_description" = "Masque le bouton Livres récents du menu de lecture sans effacer votre historique.";
+"features.navigate" = "Naviguer";
+"features.navigate_description" = "Masque l'onglet Naviguer et ses options. Si le mode Naviguer est votre menu par défaut, il revient au mode Minimal.";
+"features.activity" = "Activité";
+"features.activity_description" = "Masque la section Activité dans Statistiques. Kobalt continue d'enregistrer votre historique.";
+"features.stats" = "Statistiques";
+"features.stats_description" = "Masque l'onglet Statistiques et ses options. L'historique et le temps restant fonctionnent toujours en arrière-plan.";
+"features.menu_book_progress" = "Progression dans le menu";
+"features.menu_book_progress_description" = "Masque la barre de page et de progression au-dessus des onglets du menu de lecture.";
+"features.annotations" = "Annotations";
+"features.annotations_description" = "Masque les outils et la liste des annotations. Vos surlignages existants restent visibles dans vos livres.";
+"features.bookmarks" = "Signets";
+"features.bookmarks_description" = "Masque les commandes, rubans et raccourcis de signets. Aucun signet n'est supprimé.";
+"features.kosync" = "KOSync";
+"features.kosync_description" = "Désactive KOSync et masque ses commandes sans vous déconnecter.";
+"features.kosync_native_sync" = "La synchro native de %1 reste active.";
+"text_presets.title" = "Préréglages de texte";
+"text_presets.gallery_title" = "Préréglages de texte";
+"text_presets.example_kobalt" = "Kobalt";
+"text_presets.example_bookish" = "Littéraire";
+"text_presets.example_modern" = "Moderne";
+"text_presets.example_classic" = "Classique";
+"text_presets.example_editorial" = "Éditorial";
+"text_presets.none" = "Aucun";
+"text_presets.all" = "Tous";
+"text_presets.show" = "Afficher les préréglages";
+"text_presets.hide" = "Masquer les préréglages";
+/* Arguments: %1 */
+"text_presets.modified" = "%1*";
+/* Arguments: %1 */
+"text_presets.modified_name" = "%1, modifié";
+"text_presets.update" = "Mettre à jour le préréglage";
+"text_presets.save_as_new" = "Enregistrer comme nouveau…";
+"text_presets.save_title" = "Enregistrer le préréglage";
+"text_presets.rename_title" = "Renommer le préréglage";
+"text_presets.name" = "Nom du préréglage";
+"text_presets.name_taken" = "Un autre préréglage porte déjà ce nom.";
+/* Arguments: %1 */
+"text_presets.limit" = "Kobalt conserve jusqu'à %1 préréglages. Maintenez un préréglage dans la liste pour le supprimer, puis enregistrez-en un nouveau.";
+"text_presets.could_not_save" = "Impossible d'enregistrer les préréglages de texte.";
+"text_presets.rename" = "Renommer";
+"text_presets.update_from_current" = "Mettre à jour depuis le texte";
+"text_presets.delete" = "Supprimer le préréglage";
+/* Arguments: %1 */
+"text_presets.delete_prompt" = "Supprimer %1 ?";
+"text_presets.delete_detail" = "Seul le préréglage sera supprimé. Les livres qui l'utilisent ne changeront pas.";
+"text_presets.restore" = "Restaurer les préréglages par défaut";
+"text_presets.restore_prompt" = "Restaurer les préréglages par défaut ?";
+"text_presets.restore_detail" = "Réinitialise les préréglages intégrés de Kobalt sans supprimer les vôtres. Les changements s'appliquent à la fermeture des Réglages.";
+"text_presets.restore_confirm" = "Restaurer";
+"text_presets.restore_selected" = "Préréglages par défaut sélectionnés";
+"text_presets.gallery_hint" = "Touchez pour appliquer · maintenez pour les options";
+"text_presets.save_current" = "Enregistrer le style actuel";
+"settings.text_for_new_books" = "Texte des nouveaux livres";
+"settings.text_for_new_books_title" = "Texte des nouveaux livres";
+"settings.new_book_text_heading" = "Un nouveau livre démarre avec";
+"settings.new_book_book_default" = "Style du livre";
+"settings.new_book_last_used" = "Comme le dernier livre";
+"text_presets.used_for_new_books" = "Utilisé pour les nouveaux livres";
+
+"search_panel.scope" = "Rechercher dans";
+"search_panel.current_chapter" = "Chapitre actuel";
+"search_panel.up_to_here" = "Jusqu'à cette page";
+"search_panel.after_here" = "Après cette page";
+"search_panel.whole_book" = "Tout le livre";
+
+"search_panel.go_to_page" = "Aller à la page de résultats";
+/* %1 is the last results page. */
+"search_panel.page_range" = "Saisissez une page entre 1 et %1";
+"search_panel.go" = "Aller";
+"search_panel.clear_page" = "Effacer le numéro de page";
+"search_panel.erase_digit" = "Effacer le chiffre";
+
+/* %1 is the selected search scope. */
+"search_panel.now_searching" = "Recherche : %1";
+"search_panel.clear_number" = "Effacer";
+
+"search_panel.whole_book_description" = "Recherche votre terme dans tout le livre.";
+"search_panel.current_chapter_description" = "Recherche uniquement dans le chapitre actuel, pages non lues comprises.";
+"search_panel.up_to_here_description" = "Recherche du début du livre jusqu'à la page actuelle.";
+"search_panel.after_here_description" = "Recherche de la page suivante jusqu'à la fin du livre.";
+/* My Words */
+"words.tab" = "Mots";
+"words.title" = "Mes mots";
+"words.added" = "Ajouté à Mes mots !";
+"words.removed" = "Retiré de Mes mots";
+"words.update_failed" = "Impossible de mettre à jour Mes mots";
+/* Arguments: %1 */
+"words.count" = "%1 mots";
+"words.count_one" = "1 mot";
+"words.empty" = "Aucun mot pour l'instant";
+"words.empty_hint" = "Les mots cherchés dans le dictionnaire sont enregistrés ici.";
+"words.loading" = "Chargement des mots…";
+"words.remove" = "Retirer le mot";
+"words.all_books" = "Tous les livres";
+"words.untitled" = "Livre sans titre";
+"words.filter" = "Filtrer";
+"words.show_list" = "Afficher la liste détaillée";
+"words.show_grid" = "Afficher les grands libellés";
+"words.sort_alphabetical" = "A à Z";
+"words.sort_alphabetical_description" = "Mots par ordre alphabétique.";
+"words.definition" = "Définition";
+"words.in_context" = "En contexte";
+/* Arguments: %1 */
+"words.go_to_page" = "Aller à la page %1";
+"words.go_to_screen" = "Aller à l'écran %1";
+"words.open_passage" = "Ouvrir à ce passage";
+"words.book_missing" = "Livre absent de cet appareil";
+"words.open_book_first" = "Ouvrez ce livre pour accéder au passage.";
+"words.passage_missing" = "Ce passage n'est plus dans le livre.";
+/* Arguments: %1 */
+"words.looked_up" = "recherché %1×";
+/* Arguments: %1 */
+"words.first_looked_up" = "1re fois le %1";
+"dictionary_panel.save_to_words" = "Enregistrer dans Mes mots";
+"dictionary_panel.remove_from_words" = "Retirer de Mes mots";
+"dictionary_panel.word_saved" = "Ce mot est enregistré dans Mes mots.";
+"dictionary_panel.word_unsaved" = "Ce mot n'est pas encore enregistré.";
+"settings.save_words" = "Enregistrer les mots cherchés";
+"settings.save_words_description" = "Les mots ayant une définition sont ajoutés automatiquement à Mes mots.";
+"library.my_words" = "Mes mots";
+"words.remove_prompt" = "Retirer ce mot ?";
+/* Arguments: %1 */
+"words.remove_detail" = "« %1 » sera retiré de Mes mots.";
+"words.remove_confirm" = "Retirer";
+"dictionary_panel.actions" = "Actions de recherche";
+"features.words" = "Mes mots";
+"features.words_description" = "Masque l'onglet Mots, le bouton d'enregistrement du dictionnaire et Mes mots dans la Bibliothèque. Les nouvelles recherches ne sont plus enregistrées automatiquement, mais les mots déjà enregistrés sont conservés.";
+"features.highlight_links" = "Surligner les liens";
+"features.highlight_links_description" = "Masque le bouton Surligner les liens et le nombre de liens dans le menu de lecture. Les liens restent interactifs.";
+"words.no_entry" = "Pas d'entrée · Ajouté par vous";
+"words.no_entry_detail" = "Le dictionnaire n'avait pas d'entrée pour ce mot. Vous l'avez ajouté vous-même à Mes mots.";
+
+/* Android resource folders */
+"library.resource_folders" = "Dossiers de ressources";
+"library.resource_folders_description" = "Choisissez les dossiers pour les dictionnaires, polices et icônes personnalisées. Les changements s'appliquent à la prochaine ouverture d'un livre.";
+"library.dictionary_folder" = "Dictionnaires";
+"library.font_folder" = "Polices";
+"library.icon_folder" = "Icônes personnalisées";
+"library.folder_not_selected" = "Choisir un dossier";
+"library.clear_folder" = "Effacer le dossier choisi";
+
+/* Search match counts use localized numbers and the existing scope labels. */
+"search_panel.match" = "%1 résultat";
+"search_panel.matches_in_scope" = "%1 dans %2";
+"search_panel.matches_so_far_in_scope" = "%1 jusqu'ici dans %2";
+/* Arguments: %1 is the match count, %2 is “up to this page” or “after this page”. */
+"search_panel.matches_by_page" = "%1 %2";
+"search_panel.matches_so_far_by_page" = "%1 %2 jusqu'ici";
+"search_panel.search_complete" = "Recherche terminée";
+"search_panel.search_stopped" = "Recherche interrompue";
+/* These pages contain search results, not EPUB pages. */
+"search_panel.result_pages" = "Page %1 sur %2";
+"search_panel.result_pages_so_far" = "Page %1 sur au moins %2";
+
+"sleep.follow_orientation" = "Suivre l'orientation de lecture";
+"sleep.rotation_enabled" = "Votre écran de veille utilise désormais aussi le mode paysage.";
+"sleep.rotation_disabled" = "Votre écran de veille utilise uniquement le mode portrait.";

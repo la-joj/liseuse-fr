@@ -21,7 +21,7 @@ file(WRITE "${scratch}/used.cpp" [=[strings::get(
     "a.key"); strings::key("z.key");]=])
 kobalt_generate_strings("${scratch}/valid.strings" "${scratch}/generated.inc" "${scratch}/used.cpp")
 file(READ "${scratch}/generated.inc" actual)
-set(expected [=[// Generated from assets/en.strings. Do not edit.
+set(expected [=[// Generated from assets/fr.strings. Do not edit.
     {"a.key", "Élan; 1.5× @key@ ${key}"},
     {"z.key", "Quotes: \"yes\"; path: C:\\books\nnext\tcolumn\rreturn"},
 ]=])

@@ -186,7 +186,7 @@ void ActivityRecordsPage::setSummary(const activity::Summary &summary, const Act
                                           + day(summary.longest.last)
                                                : QString(),
                           0, QString::number(summary.longest.days),
-                          summary.longest.days == 1 ? strings::get("activity.day")
+                          summary.longest.days <= 1 ? strings::get("activity.day")
                                                     : strings::get("activity.days"));
     int reached = 0;
     for (const auto &milestone : summary.milestones)

@@ -48,7 +48,7 @@ void ActivityOverview::setSummary(const activity::Summary &summary, const Activi
                                          summary.todayBooks)
                                       : strings::get("activity.no_reading_today"));
     streakCell->set(QString::number(summary.current.days),
-                    summary.current.days == 1 ? strings::get("activity.day")
+                    summary.current.days <= 1 ? strings::get("activity.day")
                                               : strings::get("activity.days"),
                     summary.longest.days > summary.current.days
                             ? plural("activity.best_streak_one", "activity.best_streak",
@@ -74,7 +74,7 @@ void ActivityOverview::setSummary(const activity::Summary &summary, const Activi
                                       .arg(duration(summary.totalMilliseconds / summary.daysSince))
                             : QString());
     totals[1]->set(QString::number(summary.finished),
-                   summary.finished == 1 ? strings::get("activity.book")
+                   summary.finished <= 1 ? strings::get("activity.book")
                                          : strings::get("activity.books_unit"),
                    strings::get("activity.in_progress").arg(summary.inProgress));
     totals[2]->set(QString::number(summary.sessions), QString(),

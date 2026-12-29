@@ -145,10 +145,10 @@ QString nativeReaderTime(QTime time)
     static const auto twelveHour = symbol<bool (*)()>("_ZN8TimeUtil13is12HourClockEv");
     QSettings settings("/mnt/onboard/.kobo/Kobo/Kobo eReader.conf", QSettings::IniFormat);
     const bool use24 = section && twelveHour
-            ? settings.value(QString(section(nullptr)) + "/is24HourClock", !twelveHour()).toBool()
-            : !format.contains("AP", Qt::CaseInsensitive);
+            ? settings.value(QString(section(nullptr)) + "/is24HourClock", true).toBool()
+            : true;
     if (use24) {
-        format.remove(" AP", Qt::CaseInsensitive).remove("AP", Qt::CaseInsensitive);
+        return time.toString(QStringLiteral("HH:mm"));
     } else if (!format.contains("AP", Qt::CaseInsensitive)) {
         format.replace("HH", "h").replace("H", "h");
         format += " AP";

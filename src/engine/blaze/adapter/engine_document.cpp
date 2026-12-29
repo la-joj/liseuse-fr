@@ -1524,7 +1524,7 @@ void EngineDocument::configure(QSize size, const QJsonObject &settings)
     properties->setInt(PROP_TEXTLANG_HYPHENATION_ENABLED, 1);
     properties->setInt(PROP_TEXTLANG_HYPH_FORCE_ALGORITHMIC, 0);
     properties->setInt(PROP_TEXTLANG_EMBEDDED_LANGS_ENABLED, 1);
-    properties->setString(PROP_TEXTLANG_MAIN_LANG, lString8(TEXTLANG_DEFAULT_MAIN_LANG));
+    properties->setString(PROP_TEXTLANG_MAIN_LANG, lString8("fr"));
     // The ignore-font-names flag, then the generic families in the order of
     // css_font_family_t: serif, sans-serif, cursive, fantasy, monospace, math,
     // emoji and fangsong. Empty entries keep the engine's choice.

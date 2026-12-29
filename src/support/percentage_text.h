@@ -10,12 +10,11 @@ struct PercentParts
     QString after;
 };
 
-// One rule for numbers in interface text: the interface is English, so
-// numbers use English formatting on every device. When the interface is
-// translated, this locale follows the interface language.
+// One rule for numbers in interface text: this build is French, so numbers use
+// French formatting on every device.
 inline QLocale interfaceLocale()
 {
-    return QLocale(QLocale::English, QLocale::UnitedStates);
+    return QLocale(QLocale::French, QLocale::France);
 }
 
 // Display format for layouts that give the sign and number different type sizes.

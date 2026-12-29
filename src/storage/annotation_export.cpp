@@ -56,11 +56,11 @@ QString utcTimestamp(const QDateTime &value)
 QString stamp(const QDateTime &value, bool local = false)
 {
     return value.isValid()
-            ? QLocale(QLocale::English)
+            ? QLocale(QLocale::French, QLocale::France)
                       .toString(local ? value.toLocalTime() : value.toUTC(),
-                                local ? QStringLiteral("d MMMM yyyy 'at' HH:mm:ss t")
-                                      : QStringLiteral("d MMMM yyyy 'at' HH:mm:ss 'UTC'"))
-            : QStringLiteral("Unknown date");
+                                local ? QStringLiteral("d MMMM yyyy 'à' HH:mm:ss t")
+                                      : QStringLiteral("d MMMM yyyy 'à' HH:mm:ss 'UTC'"))
+            : QStringLiteral("Date inconnue");
 }
 
 struct Chapter
@@ -98,19 +98,19 @@ QByteArray document(const QString &title, const QString &author, const QVector<H
         chapters.last().rows.append(i);
     }
     const auto bookTitle =
-            title.simplified().isEmpty() ? QStringLiteral("Untitled book") : title.simplified();
+            title.simplified().isEmpty() ? QStringLiteral("Livre sans titre") : title.simplified();
     const auto bookAuthor = author.simplified();
     const auto entryName = QStringLiteral("Annotation ");
     const auto kind = QStringLiteral("annotations");
     const auto heading = QStringLiteral("Annotations");
     const auto counts = QString::number(rows.size())
-            + (rows.size() == 1 ? " annotation" : " annotations")
-            + (" · " + QString::number(notes) + (notes == 1 ? " note" : " notes"));
+            + (rows.size() <= 1 ? " annotation" : " annotations")
+            + (" · " + QString::number(notes) + (notes <= 1 ? " note" : " notes"));
     if (format == AnnotationExportFormat::Markdown) {
         QString md = "# " + markdown(bookTitle) + "\n\n";
         if (!bookAuthor.isEmpty())
             md += markdown(bookAuthor) + "\n\n";
-        md += counts + " · Exported " + stamp(exportedAt, true) + "\n\n";
+        md += counts + " · Exporté le " + stamp(exportedAt, true) + "\n\n";
         for (const auto &group : chapters) {
             md += "## " + markdown(group.label) + "\n\n";
             for (const auto index : group.rows) {

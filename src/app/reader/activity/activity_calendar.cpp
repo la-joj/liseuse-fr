@@ -56,13 +56,13 @@ void ActivityCalendar::setSummary(const activity::Summary &value, const Activity
     if (!shown.isValid() || shown > thisMonth || shown < firstMonth())
         shown = thisMonth;
     streak->set(QString::number(summary.current.days),
-                summary.current.days == 1 ? strings::get("activity.day")
+                summary.current.days <= 1 ? strings::get("activity.day")
                                           : strings::get("activity.days"),
                 summary.current.days
                         ? strings::get("activity.since").arg(day(summary.current.first))
                         : QString());
     longest->set(QString::number(summary.longest.days),
-                 summary.longest.days == 1 ? strings::get("activity.day")
+                 summary.longest.days <= 1 ? strings::get("activity.day")
                                            : strings::get("activity.days"),
                  summary.longest.days ? day(summary.longest.first) + QStringLiteral(" – ")
                                  + day(summary.longest.last)

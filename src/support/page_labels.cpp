@@ -10,8 +10,8 @@ QString screenLabel(const QString &label, bool useScreens)
 QString remainingScreenUnit(int count, bool useScreens)
 {
     if (useScreens)
-        return strings::get(count == 1 ? "stats.screen_left" : "stats.screens_left");
-    return strings::get(count == 1 ? "stats.page_left" : "stats.pages_left");
+        return strings::get(count <= 1 ? "stats.screen_left" : "stats.screens_left");
+    return strings::get(count <= 1 ? "stats.page_left" : "stats.pages_left");
 }
 
 static QString romanPage(int page)

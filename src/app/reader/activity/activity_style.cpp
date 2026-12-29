@@ -11,7 +11,7 @@
 namespace kobalt::activity_ui {
 const QLocale &english()
 {
-    static const QLocale locale(QLocale::English, QLocale::UnitedStates);
+    static const QLocale locale(QLocale::French, QLocale::France);
     return locale;
 }
 
@@ -29,7 +29,7 @@ QString duration(qint64 milliseconds)
 
 QString plural(const char *one, const char *many, qint64 count)
 {
-    return strings::get(count == 1 ? one : many).arg(count);
+    return strings::get(count <= 1 ? one : many).arg(count);
 }
 
 QColor mix(const QColor &paper, const QColor &ink, qreal amount)

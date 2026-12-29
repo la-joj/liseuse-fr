@@ -92,9 +92,11 @@ Layout presetLayout(Preset preset)
     switch (preset) {
     case Preset::Default:
     case Preset::Custom:
-        layout.slotFields = { Field::Time,    Field::Chapter,
-                              Field::Nothing, Field::ChapterPagesLeft,
-                              Field::Nothing, Field::BookPercent };
+        layout.slotFields = { Field::Time,     Field::Chapter,
+                              Field::BatteryWarning, Field::BookPage,
+                              Field::ChapterPagesLeft, Field::BookPercent };
+        layout.headerEnabled = true;
+        layout.footerEnabled = true;
         layout.uppercase.fill(false);
         layout.uppercase[1] = true;
         layout.progressBar = false;

@@ -134,7 +134,7 @@ QVector<Preset> examples()
         // Kobalt matches the book defaults. Modern uses the same text in Jost.
         // Bookish and Classic use slightly larger, heavier text.
         example("kobalt", "text_presets.example_kobalt", defaultFontFace, 44, defaultLineSpacing,
-                "left", "off"),
+                "left", "on"),
         example("bookish", "text_presets.example_bookish", "NV Ancizar Serif", 46, 140, "left",
                 "off", 2),
         example("modern", "text_presets.example_modern", "NV Jost", 44, defaultLineSpacing, "left",
