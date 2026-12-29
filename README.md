@@ -1,71 +1,169 @@
-<p align="center">
-  <img src="assets/kobalt.svg" alt="Kobalt" width="320" height="208">
-</p>
+# Liseuse FR
 
-**Kobalt is an EPUB reader with a Qt reading interface. Its rendering engine is [Blaze](doc/engines.md), Kobalt’s fork of CREngine, which is optimized for low-power, single core ARM chips.**
+> **Fork français de [Kobalt](https://github.com/nicoverbruggen/kobalt)** (développé par Nico Verbruggen), basé sur **`v1.0-RC.1`**.
+> Ce dépôt n'est pas affilié à Rakuten Kobo Inc. ni au projet Kobalt officiel. Les mises à jour automatiques officielles (OTA) sont désactivées pour éviter qu'une version anglaise n'écrase cette édition française.
 
-The reader UI is its own thing, and it comes with a library organization option for platforms where integration with existing library features isn't possible. On Android, for example, it runs as a standalone app, and on Kobo and PocketBook it runs somewhat integrated into the original OS.
+Édition **100 % en français** préconfigurée pour **Kobo Clara BW (2025 / P365)** sous **Kobo OS 6.x (Qt6)** (compatible aussi avec Kobo OS 5.18+ et les modèles listés par Kobalt).
 
-### Which platforms are currently supported?
+- **Téléchargement direct (release prête à installer)** : [`LiseuseFR-v1.0-RC.1-ClaraBW-qt6.zip`](https://github.com/la-joj/liseuse-fr/releases/latest/download/LiseuseFR-v1.0-RC.1-ClaraBW-qt6.zip)
+- **SHA-256** : `439592fb31c0ee2b155e32c52bed83b27d3c0f8d1d85d8481823368da1be2c60`
 
-- **Kobo** (the primary platform; Kobo OS 4.x and Kobo OS 6.x beta)
+---
 
-### Which platforms are currently experimental?
+## Pour la lectrice : ce qui change sur votre Kobo
 
-- **Android** (universal ARM, Android 9+)
-- **PocketBook** (universal ARM, 6.10+)
-- **Kindle** (jailbroken devices only, 5.12+)
+### Rien à retransférer
+Liseuse FR s'intègre directement dans votre Kobo : **tous vos livres déjà dans « Mes livres » s'ouvrent automatiquement** dans le nouveau lecteur, à la page où vous en étiez. Vos notes, surlignages et votre progression sont sauvegardés dans la Kobo.
+- **Livres sans DRM** (Calibre, copier-coller USB, Dropbox/Drive, achats sans DRM) : ouverts dans Liseuse FR.
+- **Livres protégés par DRM** ou PDF : bascule automatique dans le lecteur Kobo d'origine (aucune perte).
+- **Bonus anti-ralentissement** : coupe la tâche de fond de Kobo OS 6 qui faisait ramer la liseuse.
 
-Firmware compatibility varies by model. See the [device support list](doc/device-support.md) and [Kindle firmware table](doc/kindle-compatibility.md).
+### Réglé aux petits oignons dès le premier livre
+- **Interface 100 % française** (2 304 libellés traduits, calendrier d'activité en français, pluriels et dates FR).
+- **En-tête (en haut de l'écran)** : **heure 24 h** (`21:15`) à gauche | **nom du chapitre** au centre | **alerte batterie** (< 20 %) à droite.
+- **Pied de page (en bas de l'écran)** : **vraies pages écran du livre (`X / Y`)** à gauche | **pages restantes du chapitre** au centre | **pourcentage lu** à droite.
+- **Vrai nombre de pages écran** : quand vous grossissez la police ou l'interligne, le nombre de pages augmente immédiatement (fini le bug des pages du livre imprimé).
+- **Césure française activée par défaut** (`French.pattern` embarqué, même pour les EPUB sans balise de langue).
 
-### Which platforms are for development only?
+### Nouveautés de `v1.0-RC.1` incluses en français
+- **Livres récents** : icône en haut à gauche dans le menu de lecture pour basculer en un geste entre vos derniers livres ouverts (couvertures reprises de « Mes livres »).
+- **Recherche dans les réglages** : loupe dans *Réglages* pour retrouver instantanément n'importe quelle option.
+- **Statistiques de batterie sur Kobo** : suivi de consommation sur 24 h, temps en veille et temps de lecture.
+- **Lignes sous le texte** (*Réglages → Style → Mots et lettres*) pour un effet papier ligné.
+- **Réglages de texte ultra-précis** : pas de **0,25 pt** et interligne jusqu'à 80 %, jusqu'à 48 préréglages sauvegardables.
+- **Bibliothèque Liseuse FR** optionnelle (*Réglages → Système → Afficher la bibliothèque*) et support des fichiers **Markdown** (`.md`).
+- **Astuce geste** : dans *Réglages → Système → Peaufinage → Ouvrir le menu de lecture*, vous pouvez choisir **Glisser vers le bas** (ou *Toucher ou glisser*).
 
-- **macOS** (ARM)
-- **Linux** (AMD64)
+### Utiliser au quotidien
+- **Lire** : touchez un livre dans *Mes livres*.
+- **Ouvrir les menus** (police, taille, interligne, marges, en-tête/pied de page, stats, luminosité) : touchez le **centre de l'écran**.
+- **Forcer le lecteur Kobo d'origine sur un livre** : appui long sur le livre dans *Mes livres* → **Lire avec Nickel**.
+- **Mettre en pause sans désinstaller** : *Plus → Paramètres → Gérer Kobalt* → désactiver **Ouvrir les livres dans Kobalt**.
+- **Ajouter de nouveaux livres** : comme d'habitude via Calibre (des `.epub` classiques suffisent) ou copier-coller USB.
+- **Ajouter vos polices perso** : copiez vos fichiers `.ttf` / `.otf` dans un dossier `fonts` à la racine de la Kobo.
 
-### Desktop development
+---
 
-Follow the [macOS setup guide](doc/building.md#mac) or the [Linux setup guide](doc/building.md#linux). Once the prerequisites are installed, run `./start.sh` from the repository root and choose **Build and launch desktop**. The build guide also covers building and running tests from the terminal.
+## Instructions d'installation automatique pour Antigravity (macOS)
 
-## Installing and removing Kobalt
+Si tu es l'agent Antigravity exécuté sur le Mac de l'utilisatrice, suis **exactement** cette procédure sûre et idempotente :
 
-The easiest way to install Kobalt is via [the website](https://kobalt.nicoverbruggen.be). For manual installation, follow the instructions for [Kobo](doc/installation.md#manual-installation), [Android](doc/installation.md#install-on-android), [PocketBook](doc/installation.md#install-on-pocketbook) or [Kindle](doc/kindle-install.md).
+### Paramètres
+- URL directe du package : `https://github.com/la-joj/liseuse-fr/releases/latest/download/LiseuseFR-v1.0-RC.1-ClaraBW-qt6.zip`
+- SHA-256 attendu : `439592fb31c0ee2b155e32c52bed83b27d3c0f8d1d85d8481823368da1be2c60`
+- Point de montage Kobo : `/Volumes/KOBOeReader`
 
-> [!TIP]
-> On Kobo, Android, PocketBook and Kindle, open **Settings → About → Manage updates...** to check for updates. If your build doesn't show this option, download the latest version from the website.
+### Étapes (à exécuter dans l'ordre, en s'arrêtant en cas d'erreur)
 
-## Issues and contributions
+1. **Vérifier que la Kobo est branchée et montée** :
+   - Vérifie `test -d /Volumes/KOBOeReader`. Sinon, demande à l'utilisatrice de brancher sa Kobo en USB, de toucher **Connecter** sur l'écran de la liseuse, puis attends sa confirmation.
 
-This repository contains Kobalt's public source. Please use the [Discussions](https://github.com/nicoverbruggen/kobalt/discussions) tab here on GitHub to report bugs, share ideas, or ask questions. GitHub Issues are not used, and planned or in-progress work is tracked separately on the [public tracker](https://kobalt-dev.nicoverbruggen.be/tracker).
+2. **Vérifier la version du firmware Kobo (Qt6 requis)** :
+   - Lis `/Volumes/KOBOeReader/.kobo/version` (format CSV, le 3e champ est la version firmware, ex. `6.0.x` ou `5.18.x`).
+   - **Arrête tout** si le firmware est en `4.x` (ce package Qt6 est réservé à Kobo OS `5.18+` et `6.x`).
 
-If you have a sample book that exhibits an issue, please attach it if you are permitted to do so. This helps reproduce and fix issues more quickly. You may want to consider scrambling a book's text and having its images blacked out with my [scrambler](https://kobalt-dev.nicoverbruggen.be/scramble) or a similar plugin for Calibre to avoid sharing copyrighted content. Thank you!
+3. **Faire une sauvegarde complète avant toute modification** :
+   ```bash
+   set -euo pipefail
+   BACKUP_DIR="$HOME/Desktop/Backup_Kobo_Clara_$(date +%Y-%m-%d_%H%M)"
+   mkdir -p "$BACKUP_DIR"
+   cp "/Volumes/KOBOeReader/.kobo/KoboReader.sqlite" "$BACKUP_DIR/"
+   test -s "$BACKUP_DIR/KoboReader.sqlite"
+   if [ -d "/Volumes/KOBOeReader/.kobo/Kobo" ]; then
+     cp -R "/Volumes/KOBOeReader/.kobo/Kobo" "$BACKUP_DIR/"
+   fi
+   echo "Sauvegarde vérifiée dans : $BACKUP_DIR"
+   ```
+   *(Propose aussi à l'utilisatrice de sauvegarder ses dossiers de livres si elle le souhaite.)*
 
-### Pull request policy
+4. **Télécharger et vérifier le SHA-256 du ZIP** :
+   ```bash
+   set -euo pipefail
+   WORK="/tmp/liseuse-fr"
+   rm -rf "$WORK" && mkdir -p "$WORK"
+   ZIP="$WORK/LiseuseFR-v1.0-RC.1-ClaraBW-qt6.zip"
+   curl -fsSL -o "$ZIP" "https://github.com/la-joj/liseuse-fr/releases/latest/download/LiseuseFR-v1.0-RC.1-ClaraBW-qt6.zip"
+   EXPECTED="439592fb31c0ee2b155e32c52bed83b27d3c0f8d1d85d8481823368da1be2c60"
+   ACTUAL="$(shasum -a 256 "$ZIP" | awk '{print $1}')"
+   if [ "$ACTUAL" != "$EXPECTED" ]; then
+     echo "ERREUR SHA-256 : attendu=$EXPECTED obtenu=$ACTUAL" >&2
+     exit 1
+   fi
+   unzip -q "$ZIP" -d "$WORK/pkg"
+   test -d "$WORK/pkg/.adds/kobalt"
+   test -f "$WORK/pkg/.kobo/Kobo.tgz"
+   ```
 
-I do not accept pull requests on this repository, and unsolicited PRs will be closed. If you have a bug fix or feature idea, please open a thread in [Discussions](https://github.com/nicoverbruggen/kobalt/discussions) instead, or feel free to maintain your own fork (see [Publishing a fork](#publishing-a-fork) below).
+5. **Installer `.adds/kobalt` puis UNIQUEMENT `.kobo/Kobo.tgz` (sans jamais écraser `.kobo/`)** :
+   - **CRITIQUE** : ne **jamais** remplacer `/Volumes/KOBOeReader/.kobo/` et ne **jamais** décompresser `Kobo.tgz`.
+   - **CRITIQUE** : si `/Volumes/KOBOeReader/.adds/kobalt/userdata` existe déjà (mise à jour), le **préserver** intégralement.
+   ```bash
+   set -euo pipefail
+   export COPYFILE_DISABLE=1
+   WORK="/tmp/liseuse-fr/pkg"
 
-## Publishing a fork
+   # 1) Copier .adds/kobalt en préservant les autres dossiers de .adds et userdata
+   mkdir -p "/Volumes/KOBOeReader/.adds/kobalt"
+   if [ -d "/Volumes/KOBOeReader/.adds/kobalt/userdata" ]; then
+     mkdir -p "/tmp/liseuse-fr/userdata_bak"
+     cp -a "/Volumes/KOBOeReader/.adds/kobalt/userdata/." "/tmp/liseuse-fr/userdata_bak/"
+   fi
+   cp -R "$WORK/.adds/kobalt/." "/Volumes/KOBOeReader/.adds/kobalt/"
+   if [ -d "/tmp/liseuse-fr/userdata_bak" ]; then
+     mkdir -p "/Volumes/KOBOeReader/.adds/kobalt/userdata"
+     cp -a "/tmp/liseuse-fr/userdata_bak/." "/Volumes/KOBOeReader/.adds/kobalt/userdata/"
+   fi
 
-The name *Kobalt* is reserved for the original project. To avoid confusion, I ask you to give your app a different name before publishing a direct fork or another EPUB reader based on this project. If you are releasing a fork, please identify your app as a fork of Kobalt on its about screen and at the top of its README.
+   # 2) Copier UNIQUEMENT Kobo.tgz dans .kobo/ (après .adds !)
+   cp "$WORK/.kobo/Kobo.tgz" "/Volumes/KOBOeReader/.kobo/Kobo.tgz"
 
-Include a link to [the original Kobalt repository](https://github.com/nicoverbruggen/kobalt) in the README notice, too. This way people can find their way back to the original.
+   # 3) Nettoyer d'éventuels fichiers AppleDouble macOS (._*)
+   find "/Volumes/KOBOeReader/.adds/kobalt" -name "._*" -delete 2>/dev/null || true
+   rm -f "/Volumes/KOBOeReader/.kobo/._Kobo.tgz"
 
-## Acknowledgements
+   # 4) Vérifier que les fichiers clés sont bien en place
+   test -f "/Volumes/KOBOeReader/.kobo/Kobo.tgz"
+   test -f "/Volumes/KOBOeReader/.adds/kobalt/releases/current/package/libraries/kobalt.so"
+   test -f "/Volumes/KOBOeReader/.adds/kobalt/releases/current/package/assets/hyph/French.pattern"
+   test -s "/Volumes/KOBOeReader/.kobo/KoboReader.sqlite"
+   ```
 
-For a complete list, please check out [the acknowledgements](doc/acknowledgements.md) document.
+6. **Éjecter proprement la Kobo et nettoyer `/tmp`** :
+   ```bash
+   sync
+   diskutil eject /Volumes/KOBOeReader
+   rm -rf /tmp/liseuse-fr
+   ```
 
-### KOReader
+7. **Prévenir l'utilisatrice** qu'elle peut maintenant débrancher le câble USB et attendre quelques secondes que la Kobo se mette à jour et redémarre.
 
-[KOReader](https://koreader.rocks/) is an amazing piece of software, and some of its source is used (the renderer, for example) to make this project possible. A big thanks to the contributors of KOReader. If you feel like Kobalt is too limited in its features, you probably want to be using that instead of this.
+### Mise à jour
+La procédure ci-dessus gère déjà les mises à jour sans perte : elle préserve `.adds/kobalt/userdata` (réglages, stats, surlignages, presets) et remplace uniquement les binaires et `Kobo.tgz`.
 
-## Disclaimers
+### Désinstallation propre (si besoin un jour)
+```bash
+rm -f "/Volumes/KOBOeReader/.adds/kobalt/releases/uninstall"
+sync
+diskutil eject /Volumes/KOBOeReader
+```
+Débranche la Kobo et redémarre-la si elle ne redémarre pas automatiquement. Les livres, notes et progressions restent intacts.
 
-1. This project is not affiliated with Rakuten Kobo Inc., the tolino alliance, PocketBook International SA, Amazon, or Google LLC. Kobo, tolino, PocketBook, Kindle and Android are trademarks of their respective owners.
-2. The creator of Kobalt does not encourage or endorse the removal of DRM, and Kobalt does not allow for it. Kobalt only opens DRM-free books. Support your favorite author by purchasing their books.
-3. This project was made with the help of agentic engineering with models from OpenAI and Anthropic. I would not have been able to make this project otherwise. Instructions intended for agents are included in [AGENTS.md](AGENTS.md).
+---
 
-## License
+## Installation manuelle sur Mac (sans agent)
 
-Like KOReader, this project is available under an open source license. Kobalt's own source code uses the MIT license in [LICENSE](LICENSE). Blaze and its changes to CREngine use GNU GPL v2 or later, and Qt patches use Qt's licenses. Third-party code and assets retain their own licenses and notices.
+1. Branche la Kobo en USB, touche **Connecter**, ouvre **`KOBOeReader`** dans le Finder et appuie sur **`⌘ + ⇧ + .`** (point) pour afficher les fichiers cachés.
+2. Sauvegarde `.kobo/KoboReader.sqlite` et `.kobo/Kobo` dans un dossier sur le Bureau.
+3. Décompresse `LiseuseFR-v1.0-RC.1-ClaraBW-qt6.zip` (appuie aussi sur `⌘ + ⇧ + .` dans le dossier extrait).
+4. Copie le dossier **`.adds/kobalt`** dans `/Volumes/KOBOeReader/.adds/` (sans supprimer ce qui s'y trouve déjà).
+5. Copie **uniquement** le fichier **`.kobo/Kobo.tgz`** dans `/Volumes/KOBOeReader/.kobo/` (**ne remplace jamais le dossier `.kobo` entier** et ne décompresse pas `Kobo.tgz`).
+6. Éjecte `KOBOeReader` proprement (`⌘ + E`), débranche et laisse la Kobo redémarrer.
 
-The combined package includes GPL and AGPL code and is distributed under GNU AGPL v3, without warranty. Binary releases include the corresponding source and dependency sources.
+---
+
+## Licence et crédits
+
+**Liseuse FR** est un fork personnel en français de **[Kobalt](https://github.com/nicoverbruggen/kobalt)** (créé par **Nico Verbruggen**).
+- Le code source propre à Kobalt est sous licence **MIT** (voir [`LICENSE`](LICENSE)).
+- Le moteur de rendu **Blaze** (fork de CREngine utilisé aussi par KOReader) est sous licence **GNU GPL v2+**.
+- L'ensemble distribué inclut du code GPL/AGPL et est publié sous licence **GNU AGPL v3**, sans garantie. Les sources complètes de ce fork sont disponibles dans ce dépôt et dans le dépôt original [nicoverbruggen/kobalt](https://github.com/nicoverbruggen/kobalt).

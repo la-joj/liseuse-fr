@@ -305,7 +305,7 @@
 
 /* app */
 "app.name" = "Kobalt";
-"app.wordmark" = "Kobalt";
+"app.wordmark" = "Liseuse FR";
 
 /* kindle */
 "kindle.starting_kobalt" = "DÉMARRAGE, VEUILLEZ PATIENTER";
@@ -480,7 +480,7 @@
 /* Arguments: %1, %2 */
 "about.version_stage" = "%1 (%2)";
 /* Arguments: Qt major version, platform name */
-"about.platform" = "Édition française basée sur Kobalt · Qt %1 pour %2";
+"about.platform" = "Fork français de Kobalt (github.com/nicoverbruggen/kobalt) · Qt %1 pour %2";
 
 /* chapter_contents */
 "chapter_contents.additional_actions" = "Actions supplémentaires";
